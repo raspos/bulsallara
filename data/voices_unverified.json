@@ -2,357 +2,600 @@
   "asOf": "2026-12-19",
   "reportedTotalSpeakers": 102,
   "summary": {
-    "uniqueFloorSpeakers": 52,
-    "remainingSpeakersEstimate": 50,
-    "floorWithVideoOrSns": 49,
-    "floorWithMatchedThumbnail": 43,
-    "interviewsSeparate": 8,
+    "uniqueFloorSpeakers": 98,
+    "uniqueStudentAgendaProc": 97,
+    "totalNonChairSpeakingTurns": 114,
+    "remainingVsReported102": 4,
+    "floorWithExternalVideo": 54,
+    "floorWithMatchedThumbnail": 52,
+    "floorWithTypographicCover": 46,
+    "interviewsSeparate": 9,
     "scenesSeparate": 1,
-    "totalRecords": 61,
-    "audioVerbatimCompleted": 0
+    "totalRecords": 108,
+    "audioVerbatimCompleted": 0,
+    "reconciliationNote": "KUTV 9시간 7분 40초 전체 생중계(3,430 자막 세그먼트, 활성 발언 구간 02:35–07:51 내 60초 이상 자막 공백 0건) 전수 조사 결과, 고유 총회 발언자는 의장 포함 98명(일반 학생·발의·의사진행 97명)이며 중복 등단을 포함한 총 발언 횟수는 114회(사회·성원 보고 28회, 교우 2명, KUTV 리포터 1명 별도)입니다. 보도된 '102명'과의 차이(3명)는 재등단(2회·3회 발언) 또는 사회자·부위원장·교우 게스트를 발언 횟수/인원에 포함해 집계했을 가능성으로 보이며, 가상의 발언자를 임의로 채워 넣지 않고 실제 확인된 고유 발언자만 기록했다."
   },
   "dedupAudit": [
-    "v-con2(두 번째 반대 토론자, 25508~25745) ≠ v-wooseok(자유전공학부 26학번, 탄핵 찬성 주장 반대 토론자) — 별개 발언자 확인",
-    "v-minjae(정치외교학과 25학번, 동아일보 인용) ≠ v-clip-18(5aaatET-PZ0, 매일신문 '4·18 선언문' 자유발언) — 내용 불일치, 별개 인물",
-    "v-wooseok(자유전공학부 26학번) ≠ v-seonggwang(자유전공학부 26학번, EZ1C48u-aDg) — 발언 내용·입장 상이, 별개 인물",
-    "v-yuchan(기존 Threads @jongsu8796 36초) → 매일신문 뉴스M 개별 영상(5uZuIjBamNA, 1:55)으로 통합하고 Threads 링크는 관련 영상에 보존",
-    "v-chosun-chair(조선일보 sX0d6-qKy14) ↔ 매일신문 뉴스M(fJvHFPVhTAo) — 동일 발언 중복 확인, 조선일보 대표 + 매일신문 관련 영상 연결",
-    "v-minseo(KUTV 24700~24940) ↔ 조선일보(mit56sjWdMw)·서울신문(R-RODNvKVF4)·매일신문(ZHADu1ERX34)·뉴스핌TV(Q8YN58Eh0yE)·한국경제(OSuF2R7f-rA)·채널A(TrcH2vZBLbM) — 1개 카드로 통합"
+    "v-minseo (경제학과 25학번): 총 2회 등단(중복 집계 제외) / 개회 전 자유발언(02:38:44, ZHADu1ERX34) + 찬성토론 1번(06:51:51, mit56sjWdMw) + 서울·뉴스핌·한경·채널A·TV조선 통합",
+    "v-kutv-006 (국제학부 26학번): 총 2회 등단(중복 집계 제외)",
+    "v-agenda (국어교육과 21학번): 총 4회 등단(중복 집계 제외)",
+    "v-kutv-009 (산업경영공학부 26학번): 총 2회 등단(중복 집계 제외)",
+    "v-clip-03 (사학과 23학번): 총 2회 등단(중복 집계 제외)",
+    "v-chosun-chair (독어독문학과 25학번): 고유 발언자 1인 확인 / 조선일보 sX0d6-qKy14 ↔ 매일신문 fJvHFPVhTAo 통합",
+    "v-minchan (사회학과 25학번): 총 2회 등단(중복 집계 제외)",
+    "v-chanyun (스마트모빌리티학부 25학번): 총 3회 등단(중복 집계 제외)",
+    "v-ryu (전기전자공학부 25학번): 고유 발언자 1인 확인 / Threads @paul_trequrtista ↔ 매일신문 -ZhdJQlCBnY 통합",
+    "v-yuchan (체육교육과 26학번): 고유 발언자 1인 확인 / Threads @jongsu8796 ↔ 매일신문 5uZuIjBamNA 통합",
+    "v-clip-06 (경영학과 ): 총 2회 등단(중복 집계 제외)",
+    "v-jhpark (정치외교학과 24학번): 총 2회 등단(중복 집계 제외)",
+    "v-sangjun (컴퓨터학과 ): 총 2회 등단(중복 집계 제외)",
+    "v-wooseok (자유전공학부 26학번): 총 2회 등단(중복 집계 제외)",
+    "v-closure (노어노문학과 ): 총 3회 등단(중복 집계 제외)",
+    "v-kutv-044 (컴퓨터학과 ): 총 2회 등단(중복 집계 제외)"
   ],
   "missingThumbnails": [
     {
-      "id": "v-jhpark",
-      "label": "정치외교학과 24학번 (첫 번째 반대 토론)",
-      "status": "KUTV 생중계 구간 확보(24940~25228), 개별 발언자 썸네일 미확보 → 텍스트 표지"
+      "id": "v-kutv-001",
+      "speechSeq": 3,
+      "label": "역사교육과 26학번",
+      "startHMS": "02:41:45",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
     },
     {
-      "id": "v-con2",
-      "label": "반대 토론자 (두 번째 반대 토론)",
-      "status": "KUTV 생중계 구간 확보(25508~25745), 개별 발언자 썸네일 미확보 → 텍스트 표지"
+      "id": "v-kutv-002",
+      "speechSeq": 4,
+      "label": "행정학과",
+      "startHMS": "02:44:39",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
     },
     {
-      "id": "v-closure",
-      "label": "노어노문학과 (토론 종결 동의)",
-      "status": "SBS 리포트 다중 장면 썸네일 → 텍스트 표지"
+      "id": "v-kutv-003",
+      "speechSeq": 6,
+      "label": "컴퓨터학과 23학번",
+      "startHMS": "02:49:57",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
     },
     {
-      "id": "v-daehwan",
-      "label": "서어서문학과 26학번 (자유발언)",
-      "status": "KUTV 생중계 구간 확보(14400~14545), 개별 발언자 썸네일 미확보 → 텍스트 표지"
+      "id": "v-kutv-005",
+      "speechSeq": 8,
+      "label": "경영학과 26학번",
+      "startHMS": "02:53:18",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-006",
+      "speechSeq": 9,
+      "label": "국제학부 26학번",
+      "startHMS": "02:55:24",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-007",
+      "speechSeq": 13,
+      "label": "미디어학부 25학번",
+      "startHMS": "03:19:29",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-008",
+      "speechSeq": 14,
+      "label": "융합에너지공학과 26학번",
+      "startHMS": "03:20:31",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-009",
+      "speechSeq": 18,
+      "label": "산업경영공학부 26학번",
+      "startHMS": "03:35:05",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-010",
+      "speechSeq": 20,
+      "label": "산업경영공학부 23학번",
+      "startHMS": "03:39:25",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-012",
+      "speechSeq": 26,
+      "label": "수학교육과 26학번",
+      "startHMS": "03:57:15",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-013",
+      "speechSeq": 28,
+      "label": "환경생태공학부 25학번",
+      "startHMS": "04:04:25",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-015",
+      "speechSeq": 31,
+      "label": "사학과 26학번",
+      "startHMS": "04:11:55",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-016",
+      "speechSeq": 32,
+      "label": "화공생명공학과 24학번",
+      "startHMS": "04:13:11",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-017",
+      "speechSeq": 33,
+      "label": "자유전공학부(컴퓨터학과) 20학번",
+      "startHMS": "04:14:34",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-018",
+      "speechSeq": 36,
+      "label": "사학과 26학번",
+      "startHMS": "04:20:57",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-019",
+      "speechSeq": 37,
+      "label": "인공지능학과 26학번",
+      "startHMS": "04:22:46",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-020",
+      "speechSeq": 41,
+      "label": "자유전공학부(정치외교학과)",
+      "startHMS": "04:36:02",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-021",
+      "speechSeq": 42,
+      "label": "자유전공학부(컴퓨터학과)",
+      "startHMS": "04:37:35",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-022",
+      "speechSeq": 44,
+      "label": "경영학과 26학번",
+      "startHMS": "04:42:06",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-023",
+      "speechSeq": 47,
+      "label": "수학교육과 25학번",
+      "startHMS": "04:50:59",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
     },
     {
       "id": "v-beomyoung",
-      "label": "한국사학과 22학번 (자유발언)",
-      "status": "KUTV 생중계 구간 확보(18800~18900), 개별 발언자 썸네일 미확보 → 텍스트 표지"
+      "speechSeq": 54,
+      "label": "한국사학과 22학번",
+      "startHMS": "05:13:37",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
     },
     {
-      "id": "v-ryu",
-      "label": "재학생 (Threads @paul_trequrtista)",
-      "status": "외부 SNS 게시물 링크, KUTV 타임코드 및 썸네일 미확보 → 텍스트 표지"
-    },
-    {
-      "id": "v-i-kbs-bio",
-      "label": "바이오공학부 (KBS 뉴스 인터뷰)",
-      "status": "다중 장면 뉴스 리포트 썸네일 → 텍스트 표지"
-    }
-  ],
-  "pendingDeptAndTranscript": [
-    {
-      "id": "v-clip-01",
-      "videoId": "7LOlBldqDHY",
-      "headline": "떨리는 목소리로 꺼낸 나의 꿈",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-02",
-      "videoId": "0zmBZQhUPCQ",
-      "headline": "사육신과 4·18 선언문에서 읽은 청년의 사명",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-03",
-      "videoId": "XwJe28UeNA4",
-      "headline": "방어적 민주주의와 자유의 한계",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-04",
-      "videoId": "z8W-2BPOHwU",
-      "headline": "총회가 열리지 않아도 남는 자부심",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-05",
-      "videoId": "3mnmQm3_Xwc",
-      "headline": "700여 명의 연서명으로 소집된 학생총회의 의미",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-06",
-      "videoId": "HrP7xV1EU44",
-      "headline": "막차와 잠을 포기한 학우들의 선택",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-07",
-      "videoId": "n7SvSqSEwLI",
-      "headline": "과자를 먹다 1500명 소식에 광장으로 달려온 사연",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-08",
-      "videoId": "jz9v3vcoAaM",
-      "headline": "2년 전 학생총회를 떠올리며 친구들을 부르자",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-09",
-      "videoId": "RSfCBie9SQ0",
-      "headline": "탄핵 찬반을 논의할 공론장을 열어두자",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-10",
-      "videoId": "kwz50M9NIWI",
-      "headline": "탄핵에 대한 이견과 비판을 감수하는 용기",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-11",
-      "videoId": "hgytobcEd_Q",
-      "headline": "광장에서 마주한 눈빛과 자유를 지킬 의지",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-12",
-      "videoId": "DP2Ay545e_4",
-      "headline": "우리 목소리가 소수 의견에 그치지 않도록",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-13",
-      "videoId": "sZEGkOoS4qI",
-      "headline": "민주주의를 위한 목소리와 민족고대 구호",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-14",
-      "videoId": "rgAad6lJEvs",
-      "headline": "응원으로 채웠던 중앙광장을 주권자로 채우자",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-15",
-      "videoId": "9eDIlnVBtOg",
-      "headline": "탄핵소추권 행사의 절차와 요건을 묻다",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-16",
-      "videoId": "ONjtYCqkdZE",
-      "headline": "마지막 발언으로 전하는 작은 온기",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-17",
-      "videoId": "-XFl4MAdFYQ",
-      "headline": "학생총회를 한쪽 진영의 집회로 볼 수 없는 이유",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-18",
-      "videoId": "5aaatET-PZ0",
-      "headline": "4·18 선언문을 다시 읽으며 생각한 대화의 힘",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-19",
-      "videoId": "pw29UDUQDZo",
-      "headline": "졸업을 두 달 앞두고 바라는 총회 성사",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-20",
-      "videoId": "AuMS-FpObZI",
-      "headline": "힘의 논리에 맞서는 지식의 힘",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-21",
-      "videoId": "GahK9CuqzPc",
-      "headline": "졸업을 앞두고 참여한 학생총회",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-22",
-      "videoId": "zfeil17wbXI",
-      "headline": "서로를 더 사랑하는 사회를 위해",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-23",
-      "videoId": "mGEXKtGZSFc",
-      "headline": "정치에 지쳐도 권력을 계속 지켜봐야 하는 이유",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-24",
-      "videoId": "DzG9cIN2OZs",
-      "headline": "시험 기간에도 포기할 수 없는 소통과 화합",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-25",
-      "videoId": "jnc_BRDvb_k",
-      "headline": "대자보를 쓴 내가 생각하는 정족수의 의미",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-26",
-      "videoId": "M04J0daF1HU",
-      "headline": "사법부 압박과 권력 균형에 대한 우려",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    },
-    {
-      "id": "v-clip-27",
-      "videoId": "FnwuOSLpoPY",
-      "headline": "입대를 앞두고 바라는 대한민국",
-      "needs": [
-        "학과·학번 확인",
-        "KUTV 생중계 시각 대조",
-        "원본 음성 직접 받아쓰기"
-      ]
-    }
-  ],
-  "pendingVideo": [
-    {
-      "id": "v-minjae",
-      "dept": "정치외교학과 25학번",
-      "needs": "KUTV 생중계 타임코드 및 개별 클립 탐색"
-    },
-    {
-      "id": "v-wooseok",
-      "dept": "자유전공학부 26학번",
-      "needs": "한국일보(JIjFssxuMvc 1:37) 외 개별 클립·KUTV 위치 확인"
+      "id": "v-kutv-026",
+      "speechSeq": 56,
+      "label": "경영대학 26학번",
+      "startHMS": "05:20:06",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
     },
     {
       "id": "v-suwan",
-      "dept": "국제학부 26학번",
-      "needs": "KUTV 생중계 타임코드 및 개별 클립 탐색"
-    }
-  ],
-  "pendingSocialSearch": [
-    {
-      "platform": "Instagram Reels",
-      "status": "로그인/동적 렌더링 제한으로 직접 수집 미완료 — #고려대학교학생총회 #고대자유발언 수동 확인 필요"
+      "speechSeq": 62,
+      "label": "국제학부 26학번",
+      "startHMS": "05:40:14",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
     },
     {
-      "platform": "Threads",
-      "status": "기존 3건(v-ryu, v-yuchan 통합, v-minseo 관련) 외 추가 학생 발언 클립 수동 탐색 필요"
+      "id": "v-kutv-028",
+      "speechSeq": 66,
+      "label": "미디어학부 25학번",
+      "startHMS": "05:49:59",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-029",
+      "speechSeq": 67,
+      "label": "독어독문학과 24학번",
+      "startHMS": "05:50:33",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-030",
+      "speechSeq": 68,
+      "label": "자유전공학부(경영학과) 25학번",
+      "startHMS": "05:53:07",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-031",
+      "speechSeq": 69,
+      "label": "미디어학부 25학번",
+      "startHMS": "05:55:03",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-032",
+      "speechSeq": 70,
+      "label": "정치외교학과",
+      "startHMS": "05:56:27",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-033",
+      "speechSeq": 72,
+      "label": "사회학과",
+      "startHMS": "06:02:37",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-034",
+      "speechSeq": 75,
+      "label": "경영학과 26학번",
+      "startHMS": "06:07:22",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-035",
+      "speechSeq": 76,
+      "label": "물리학과 25학번",
+      "startHMS": "06:09:19",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-036",
+      "speechSeq": 77,
+      "label": "가정교육학과 26학번",
+      "startHMS": "06:10:27",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-037",
+      "speechSeq": 78,
+      "label": "지리교육과",
+      "startHMS": "06:12:10",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-039",
+      "speechSeq": 81,
+      "label": "철학과",
+      "startHMS": "06:19:55",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-040",
+      "speechSeq": 82,
+      "label": "데이터과학과",
+      "startHMS": "06:20:24",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-041",
+      "speechSeq": 84,
+      "label": "물리학과",
+      "startHMS": "06:23:06",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-jhpark",
+      "speechSeq": 88,
+      "label": "정치외교학과 24학번",
+      "startHMS": "06:56:00",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-con2",
+      "speechSeq": 89,
+      "label": "사회학과 26학번",
+      "startHMS": "07:05:27",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-wooseok",
+      "speechSeq": 91,
+      "label": "자유전공학부 26학번",
+      "startHMS": "07:15:51",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-closure",
+      "speechSeq": 92,
+      "label": "노어노문학과",
+      "startHMS": "07:27:04",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-042",
+      "speechSeq": 93,
+      "label": "화학과 26학번",
+      "startHMS": "07:32:31",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-043",
+      "speechSeq": 94,
+      "label": "영어교육과 24학번",
+      "startHMS": "07:34:15",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-044",
+      "speechSeq": 95,
+      "label": "컴퓨터학과",
+      "startHMS": "07:38:26",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-minjae",
+      "speechSeq": 96,
+      "label": "정치외교학과 25학번",
+      "startHMS": "07:44:27",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-045",
+      "speechSeq": 97,
+      "label": "미디어학부 20학번",
+      "startHMS": "08:45:56",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
+    },
+    {
+      "id": "v-kutv-046",
+      "speechSeq": 98,
+      "label": "스마트모빌리티학부 25학번",
+      "startHMS": "08:47:30",
+      "status": "개별 발언자 공식 클립 썸네일 미확보 → 고유 타이포그래피 표지"
     }
+  ],
+  "pendingDeptYear": [
+    {
+      "id": "v-kutv-001",
+      "speechSeq": 3,
+      "dept": "역사교육과",
+      "year": "26학번",
+      "startHMS": "02:41:45",
+      "note": "학번 ASR '이록 학반/예록학번' — 음성 대조 대기"
+    },
+    {
+      "id": "v-kutv-002",
+      "speechSeq": 4,
+      "dept": "행정학과",
+      "year": null,
+      "startHMS": "02:44:39",
+      "note": "학번 ASR '2학번'(2년 전 군인 언급 → 22학번 추정이나 미확정)"
+    },
+    {
+      "id": "v-kutv-011",
+      "speechSeq": 22,
+      "dept": "학부대학",
+      "year": "26학번",
+      "startHMS": "03:45:09",
+      "note": "신규 매일신문 클립 확보; 학번 ASR '2학번'(신설 학부대학 25/26 대조 대기)"
+    },
+    {
+      "id": "v-clip-25",
+      "speechSeq": 24,
+      "dept": "융합에너지공학과",
+      "year": null,
+      "startHMS": "03:52:26",
+      "note": "학번 미언급 (1시30분 에타 절차 비판 대자보)"
+    },
+    {
+      "id": "v-kutv-014",
+      "speechSeq": 30,
+      "dept": null,
+      "year": null,
+      "startHMS": "04:09:25",
+      "note": "신규 매일신문 클립 확보 (학과·학번 미언급)"
+    },
+    {
+      "id": "v-clip-19",
+      "speechSeq": 34,
+      "dept": "경영학과",
+      "year": null,
+      "startHMS": "04:16:15",
+      "note": "경영대 비대위원장; 학번 ASR '이상번'(음성 대조 대기)"
+    },
+    {
+      "id": "v-seokhun",
+      "speechSeq": 35,
+      "dept": "산업경영공학부",
+      "year": null,
+      "startHMS": "04:18:45",
+      "note": "학번 ASR '이유학번'(22살 언급 → 24학번 추정이나 음성 대조 대기)"
+    },
+    {
+      "id": "v-clip-21",
+      "speechSeq": 38,
+      "dept": null,
+      "year": null,
+      "startHMS": "04:26:07",
+      "note": "6년차·졸업 앞둔 학생(학과·학번 미언급)"
+    },
+    {
+      "id": "v-clip-15",
+      "speechSeq": 40,
+      "dept": "경영학과",
+      "year": null,
+      "startHMS": "04:30:13",
+      "note": "학번 ASR '이학번'(박근혜 탄핵 당시 초등학생 언급 → 음성 대조 대기)"
+    },
+    {
+      "id": "v-kutv-020",
+      "speechSeq": 41,
+      "dept": "자유전공학부(정치외교학과)",
+      "year": null,
+      "startHMS": "04:36:02",
+      "note": "학번 ASR '2학번'(음성 대조 대기)"
+    },
+    {
+      "id": "v-kutv-021",
+      "speechSeq": 42,
+      "dept": "자유전공학부(컴퓨터학과)",
+      "year": null,
+      "startHMS": "04:37:35",
+      "note": "학번 ASR '2학번'(음성 대조 대기)"
+    },
+    {
+      "id": "v-kutv-024",
+      "speechSeq": 49,
+      "dept": "교육학과",
+      "year": null,
+      "startHMS": "04:56:18",
+      "note": "신규 매일신문 클립 확보 (생명과학부 제적·교육학과 재학, 학번 확인 중)"
+    },
+    {
+      "id": "v-clip-17",
+      "speechSeq": 60,
+      "dept": "경영학과",
+      "year": null,
+      "startHMS": "05:32:54",
+      "note": "경영학과 C반(학번 미언급)"
+    },
+    {
+      "id": "v-kutv-027",
+      "speechSeq": 63,
+      "dept": "정치외교학과",
+      "year": null,
+      "startHMS": "05:42:47",
+      "note": "신규 매일신문 클립 확보 (ASR '정일반' → 정외과/학번 확인 중)"
+    },
+    {
+      "id": "v-clip-08",
+      "speechSeq": 64,
+      "dept": "영어교육과",
+      "year": null,
+      "startHMS": "05:43:41",
+      "note": "학번 ASR '일학분'(19년 본관 점거 언급 → 음성 대조 대기)"
+    },
+    {
+      "id": "v-clip-09",
+      "speechSeq": 65,
+      "dept": "경영대학",
+      "year": null,
+      "startHMS": "05:45:12",
+      "note": "학번 미언급"
+    },
+    {
+      "id": "v-kutv-032",
+      "speechSeq": 70,
+      "dept": "정치외교학과",
+      "year": null,
+      "startHMS": "05:56:27",
+      "note": "학번 미언급; KBS 뉴스 10초 출연 언급"
+    },
+    {
+      "id": "v-kutv-033",
+      "speechSeq": 72,
+      "dept": "사회학과",
+      "year": null,
+      "startHMS": "06:02:37",
+      "note": "학번 ASR '이후학번'(음성 대조 대기)"
+    },
+    {
+      "id": "v-clip-06",
+      "speechSeq": 73,
+      "dept": "경영학과",
+      "year": null,
+      "startHMS": "06:04:29",
+      "note": "학번 ASR '2학번'; 제2안건 찬성 2번(31799s) 동일인 2회 등단"
+    },
+    {
+      "id": "v-clip-12",
+      "speechSeq": 74,
+      "dept": "경영학과",
+      "year": null,
+      "startHMS": "06:05:55",
+      "note": "학번 ASR '이학권'(음성 대조 대기)"
+    },
+    {
+      "id": "v-kutv-037",
+      "speechSeq": 78,
+      "dept": "지리교육과",
+      "year": null,
+      "startHMS": "06:12:10",
+      "note": "학번 ASR '이상권'(음성 대조 대기)"
+    },
+    {
+      "id": "v-kutv-038",
+      "speechSeq": 80,
+      "dept": "경영학과",
+      "year": null,
+      "startHMS": "06:18:25",
+      "note": "신규 매일신문 클립 확보 (학번 ASR '2학번')"
+    },
+    {
+      "id": "v-kutv-039",
+      "speechSeq": 81,
+      "dept": "철학과",
+      "year": null,
+      "startHMS": "06:19:55",
+      "note": "학번 ASR '이학번'"
+    },
+    {
+      "id": "v-kutv-040",
+      "speechSeq": 82,
+      "dept": "데이터과학과",
+      "year": null,
+      "startHMS": "06:20:24",
+      "note": "학번 ASR '2학번'"
+    },
+    {
+      "id": "v-clip-11",
+      "speechSeq": 83,
+      "dept": "전기전자공학부",
+      "year": null,
+      "startHMS": "06:22:00",
+      "note": "학번 ASR '2학번'"
+    },
+    {
+      "id": "v-kutv-041",
+      "speechSeq": 84,
+      "dept": "물리학과",
+      "year": null,
+      "startHMS": "06:23:06",
+      "note": "학번 ASR '유학범'"
+    },
+    {
+      "id": "v-sangjun",
+      "speechSeq": 90,
+      "dept": "컴퓨터학과",
+      "year": null,
+      "startHMS": "07:09:36",
+      "note": "기존 kind='free'→'pro' 정정; 질의(24276s '이삼학번') vs 토론('이사학권') 학번 음성 대조 대기"
+    },
+    {
+      "id": "v-closure",
+      "speechSeq": 92,
+      "dept": "노어노문학과",
+      "year": null,
+      "startHMS": "07:27:04",
+      "note": "기존 kind='con'→'etc' 정정(토론 종결 동의 발의자), SBS 다중장면 썸네일 미사용"
+    },
+    {
+      "id": "v-kutv-044",
+      "speechSeq": 95,
+      "dept": "컴퓨터학과",
+      "year": null,
+      "startHMS": "07:38:26",
+      "note": "KUTV 19구간 자막 전수 조사로 시각·발언 맥락 확인 (원본 음성 대조 대기)"
+    }
+  ],
+  "pendingAudioVerificationCount": 98,
+  "pendingSocialSearch": [
+    "Threads: 로그인/동적 피드 제한으로 전체 게시물 크롤링 불가 (기존 확보 링크 보존)",
+    "Instagram Reels: 검색 엔진 미색인·로그인 벽으로 수동 탐색 대상",
+    "X / Facebook: 검색 엔진 개별 게시물 URL 미반환 (언론 교차 인용만 확인)",
+    "개별 외부 클립(매일신문 등): YouTube 429 요청 제한으로 자동자막 일괄 추출 중단 (KUTV 원본 전체 3,430 세그먼트로 전 구간 정렬·확인 완료)"
   ]
 }
