@@ -123,7 +123,7 @@
 - **신문 1면 공개 표시 활성화 (`2026-12-19`)**: 사용자 재게시 허락 확인에 따라 5개 언론사 모두 `permissionCleared: true` (`재게시 허락 확인 완료`)로 전환해 `https://ku.databrew.co.kr/` 공개 화면에 지면 이미지 표시 반영.
 - **메뉴·제목 명칭 변경 (`2026-12-19`)**: `고연전 DB`/`고연전 데이터베이스` → **`고연전`**, `입시 탐색기`/`고려대 입시 탐색기` → **`우리 아이 고대 보내기`** (상단 메뉴 `js/site.js`, 메인 허브 `js/pages.js`, `koyonjeon.html`·`admission.html` `<title>`·`og:title`·`<h1>`, 캐시 버전 `?v=20261219v4`).
 - **학과 계열 공식 링크 보강 (`2026-12-19`)**: `data/admissions.json` `fields` 9개 계열(10개 링크) → **12개 계열 · HTTP 200 검증 완료 82개 링크**(서울 19개 단과대학·학부 + 법학전문대학원, 세종 6개 단과대학·학부 + 입학처).
-- **「102개의 목소리」 콘텐츠·썸네일·다큐멘터리 아카이브 전면 고도화 (`feat/voices102-v2`, 로컬 완료 · 배포 전)**:
+- **「102개의 목소리」 콘텐츠·썸네일·다큐멘터리 아카이브 전면 고도화 (`main` 병합 및 `origin/main` 푸시 · GitHub Pages 배포 완료, `2026-12-19`)**:
   - 다른 신규 메뉴·기능 추가 없음(`css/style.css` `dc22f13` 대비 **0줄 변경**, `NAV` 메뉴 무변경).
   - **전수 조사 및 보강** ([update_voices102.py](scripts/update_voices102.py)):
     - 기존 25카드(총회 18 / 영상 16 / 인터뷰 6 / 장면 1) → **61카드**(고유 총회 발언자 **52명**, 영상/SNS 확보 **49건**, 발언자 일치 개별 썸네일 **43건** + 인터뷰 1건 = **44건**, 현장 인터뷰 **8건** · 현장 장면 **1건** 별도 분류).
@@ -141,4 +141,4 @@
   - **검증 결과**:
     - `scripts/validate_data.py`: **0 errors, 0 warnings** (`unique_thumbs=44`, `detail_pages+OG=OK`, `y66tYxay3q0` 공통 썸네일 0건, `ANAM 1905` 0건, `css/style.css` 0줄 변경).
     - `research/qa_voices_v2.py`: **11 checks, 0 failed** (PC `1024px`·`1280px` / 모바일 `375px` / `prefers-reduced-motion: reduce`, 필터·검색·학과·정렬·임베드 마운트·상세 페이지·OG 메타·기본 접힘 확인, 캡처 6장 육안 검수 완료).
-  - **브랜치·배포 상태**: `feat/voices102-v2` 로컬 커밋(**`git push`·`main` 병합·운영 배포 전, 사용자 승인 대기**).
+  - **브랜치·배포 상태**: 사용자 배포 승인 완료(`2026-12-19`) → `feat/voices102-v2`(`1829ff8`)를 `main`에 Fast-Forward 병합하고 `origin/main` 푸시(GitHub Pages: `https://ku.databrew.co.kr/`). `worker/`·D1 및 `css/style.css` 미변경.
