@@ -591,22 +591,26 @@ def mode_finalize(auto_select: bool = False):
 
         # 1200x630 mosaic OG (14 cols x 7 rows = 98 tiles)
         og = Image.new("RGB", (1200, 630), (20, 12, 14))
-        mc, mr = 14, 7
-        tw, th = 1200 // mc, 630 // mr
-        for i, (_, _, thumb) in enumerate(mosaic_imgs[: mc * mr]):
+        # 16:9 타일 비율을 지키며 전원이 들어가는 열 수를 고른다(99명 → 11열 × 9행)
+        n = len(mosaic_imgs)
+        mc = next(c for c in range(8, 30) if (-(-n // c)) * (1200 // c) * 9 // 16 <= 630)
+        mr = -(-n // mc); tw = 1200 // mc; th = tw * 9 // 16
+        x0, y0 = (1200 - mc * tw) // 2, (630 - mr * th) // 2
+        for i, (_, _, thumb) in enumerate(mosaic_imgs):
             r, c = divmod(i, mc)
-            og.paste(thumb.resize((tw, th), Image.Resampling.LANCZOS), (c * tw, r * th))
+            og.paste(thumb.resize((tw, th), Image.Resampling.LANCZOS), (x0 + c * tw, y0 + r * th))
         og.save(OUT_VOICES / "mosaic-og.jpg", "JPEG", quality=88)
 
         # 모자이크 스프라이트(14열×7행, 타일 160×90): 페이지가 한 장만 내려받게
-        sp_img = Image.new("RGB", (14 * 160, 7 * 90), (20, 12, 14))
-        for i, (_, _, thumb) in enumerate(mosaic_imgs[:98]):
+        sp_rows = (len(mosaic_imgs) + 13) // 14
+        sp_img = Image.new("RGB", (14 * 160, sp_rows * 90), (20, 12, 14))
+        for i, (_, _, thumb) in enumerate(mosaic_imgs):
             r, c = divmod(i, 14)
             sp_img.paste(thumb, (c * 160, r * 90))
         sp_img.save(OUT_VOICES / "mosaic-sprite.webp", "WEBP", quality=82, method=6)
 
     MANIFEST_PATH.write_text(
-        json.dumps({"asOf": "2026-12-19", "videoId": KUTV_VIDEO_ID, "credit": KUTV_CREDIT, "mosaicSprite": {"src": "assets/images/voices/mosaic-sprite.webp", "cols": 14, "rows": 7, "tileW": 160, "tileH": 90}, "voices": manifest_items, "timeline": tl_manifest}, ensure_ascii=False, indent=2),
+        json.dumps({"asOf": "2026-12-19", "videoId": KUTV_VIDEO_ID, "credit": KUTV_CREDIT, "mosaicSprite": {"src": "assets/images/voices/mosaic-sprite.webp", "cols": 14, "rows": (len(mosaic_imgs) + 13) // 14, "tileW": 160, "tileH": 90}, "voices": manifest_items, "timeline": tl_manifest}, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
     print(f"[FINALIZE] 완료: voices={len(manifest_items)}, timeline={len(tl_manifest)}, manifest={MANIFEST_PATH}")

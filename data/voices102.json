@@ -51,8 +51,8 @@
  "reconciliation": {
   "reportedTotal": 102,
   "reportedSource": "동아일보 보도(2026-12-18) — '102명' 발언 학생 수",
-  "kutvUniqueSpeakersWithChair": 98,
-  "kutvUniqueStudentAgendaProc": 97,
+  "kutvUniqueSpeakersWithChair": 99,
+  "kutvUniqueStudentAgendaProc": 98,
   "kutvTotalSpeakingTurnsNonChair": 114,
   "kutvChairModeratorTurns": 28,
   "kutvUniqueModeratorsExtra": 2,
@@ -67,14 +67,14 @@
   "withBothDeptAndYear": 71,
   "audioVerbatimCompleted": 0,
   "byKind": {
-   "free": 83,
+   "free": 84,
    "pro": 7,
    "agenda": 1,
    "chair": 1,
    "con": 4,
    "etc": 2
   },
-  "explanation": "KUTV 9시간 7분 40초 전체 생중계(3,430 자막 세그먼트, 활성 발언 구간 02:35–07:51 내 60초 이상 자막 공백 0건) 전수 조사 결과, 고유 총회 발언자는 의장 포함 98명(일반 학생·발의·의사진행 97명)이며 중복 등단을 포함한 총 발언 횟수는 114회(사회·성원 보고 28회, 교우 2명, KUTV 리포터 1명 별도)입니다. 보도된 '102명'과의 차이(3명)는 재등단(2회·3회 발언) 또는 사회자·부위원장·교우 게스트를 발언 횟수/인원에 포함해 집계했을 가능성으로 보이며, 가상의 발언자를 임의로 채워 넣지 않고 실제 확인된 고유 발언자만 기록했다."
+  "explanation": "KUTV 9시간 7분 40초 생중계의 자막 전수 조사와 화면 이름 자막 1초 간격 전수 탐지(2026-12-19)를 거쳐, 고유 총회 발언자는 의장 포함 99명(일반 학생·발의·의사진행 98명)이다. 이 밖에 마이크를 잡은 사람은 총학생회 측 진행자 2명(이 중 1명은 01:35 별도 인사 발언), 졸업생 교우 2명, KUTV 리포터 1명이며 재등단 발언은 같은 사람으로 묶었다. 보도된 '102명'과의 차이는 진행자·교우를 포함한 집계일 가능성이 있으나 확인되지 않았고, 가상의 발언자를 채워 넣지 않았다."
  },
  "voices": [
   {
@@ -875,8 +875,61 @@
    }
   },
   {
-   "id": "v-clip-18",
+   "id": "v-kutv-047",
    "speechSeq": 12,
+   "group": "floor",
+   "kind": "free",
+   "role": "개회 전 자유발언",
+   "firstStartSec": 10930,
+   "firstStartHMS": "03:02:10",
+   "kutv": {
+    "id": "y66tYxay3q0",
+    "start": 10930,
+    "end": 11025,
+    "startHMS": "03:02:10",
+    "endHMS": "03:03:45"
+   },
+   "sources": [
+    "kutv_live",
+    "kutv_asr_audit"
+   ],
+   "verification": {
+    "status": "timecode_verified_asr_pending",
+    "timecodeVerified": true,
+    "deptYearVerified": true,
+    "quoteBasis": "YouTube 자동자막 참고 (음성 대조 대기)",
+    "audioVerified": false,
+    "thumbMatched": false,
+    "note": "KUTV 화면 이름 자막 전수 탐지(1초 간격)로 기존 98명 밖 발언 구간 발견, 자막의 학과·학번 자기소개로 확인 (원본 음성 대조 대기)"
+   },
+   "dedup": {
+    "status": "unique_confirmed",
+    "mergedFrom": [],
+    "note": "자막 전수 탐지 2026-12-19 추가, 기존 발언자와 학과·학번·시각 불일치"
+   },
+   "dept": "건축사회환경공학부",
+   "year": "26",
+   "headline": "",
+   "thumb": "none",
+   "coverText": "#12 · 03:02:10 · 건축사회환경공학부 26학번",
+   "lines": [],
+   "asrExcerpt": "여러분 저희 한번 스스로를 이겨내 보십시다. 감사합니다.",
+   "durationSec": 95,
+   "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=10930s",
+   "kthumb": {
+    "lg": "assets/images/voices/012.webp",
+    "s": "assets/images/voices/s/012.webp",
+    "w": 640,
+    "h": 360,
+    "sec": 10941,
+    "hms": "03:02:21",
+    "sprite": 11,
+    "captionMasked": false
+   }
+  },
+  {
+   "id": "v-clip-18",
+   "speechSeq": 13,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -934,19 +987,19 @@
    "durationSec": 175,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=11623s",
    "kthumb": {
-    "lg": "assets/images/voices/012.webp",
-    "s": "assets/images/voices/s/012.webp",
+    "lg": "assets/images/voices/013.webp",
+    "s": "assets/images/voices/s/013.webp",
     "w": 640,
     "h": 360,
     "sec": 11783,
     "hms": "03:16:23",
-    "sprite": 11,
+    "sprite": 12,
     "captionMasked": true
    }
   },
   {
    "id": "v-kutv-007",
-   "speechSeq": 13,
+   "speechSeq": 14,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -981,7 +1034,7 @@
    "year": "25",
    "headline": "생중계 중인 KUTV 부원들께 응원의 박수 요청 및 과제·시험 응원",
    "thumb": "none",
-   "coverText": "#13 · 03:19:29 · 미디어학부 25학번",
+   "coverText": "#14 · 03:19:29 · 미디어학부 25학번",
    "lines": [
     {
      "type": "summary",
@@ -993,19 +1046,19 @@
    "durationSec": 52,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=11969s",
    "kthumb": {
-    "lg": "assets/images/voices/013.webp",
-    "s": "assets/images/voices/s/013.webp",
+    "lg": "assets/images/voices/014.webp",
+    "s": "assets/images/voices/s/014.webp",
     "w": 640,
     "h": 360,
     "sec": 11978,
     "hms": "03:19:38",
-    "sprite": 12,
+    "sprite": 13,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-008",
-   "speechSeq": 14,
+   "speechSeq": 15,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -1040,7 +1093,7 @@
    "year": "26",
    "headline": "에타·인스타 대자보 작성 후 용기 내어 발언, 학생 의견을 폄하하지 말아 달라",
    "thumb": "none",
-   "coverText": "#14 · 03:20:31 · 융합에너지공학과 26학번",
+   "coverText": "#15 · 03:20:31 · 융합에너지공학과 26학번",
    "lines": [
     {
      "type": "summary",
@@ -1052,19 +1105,19 @@
    "durationSec": 130,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=12031s",
    "kthumb": {
-    "lg": "assets/images/voices/014.webp",
-    "s": "assets/images/voices/s/014.webp",
+    "lg": "assets/images/voices/015.webp",
+    "s": "assets/images/voices/s/015.webp",
     "w": 640,
     "h": 360,
     "sec": 12037,
     "hms": "03:20:37",
-    "sprite": 13,
+    "sprite": 14,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-24",
-   "speechSeq": 15,
+   "speechSeq": 16,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -1122,19 +1175,19 @@
    "durationSec": 130,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=12299s",
    "kthumb": {
-    "lg": "assets/images/voices/015.webp",
-    "s": "assets/images/voices/s/015.webp",
+    "lg": "assets/images/voices/016.webp",
+    "s": "assets/images/voices/s/016.webp",
     "w": 640,
     "h": 360,
     "sec": 12326,
     "hms": "03:25:26",
-    "sprite": 14,
+    "sprite": 15,
     "captionMasked": false
    }
   },
   {
    "id": "v-agenda",
-   "speechSeq": 16,
+   "speechSeq": 17,
    "group": "floor",
    "kind": "agenda",
    "role": "대표 소집 요구인 · 안건 설명 (개회 전 발언·안건 설명·질의답변 4회 등단)",
@@ -1223,19 +1276,19 @@
    "durationSec": 196,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=12439s",
    "kthumb": {
-    "lg": "assets/images/voices/016.webp",
-    "s": "assets/images/voices/s/016.webp",
+    "lg": "assets/images/voices/017.webp",
+    "s": "assets/images/voices/s/017.webp",
     "w": 640,
     "h": 360,
     "sec": 12448,
     "hms": "03:27:28",
-    "sprite": 15,
+    "sprite": 16,
     "captionMasked": false
    }
   },
   {
    "id": "v-yeseo",
-   "speechSeq": 17,
+   "speechSeq": 18,
    "group": "floor",
    "kind": "free",
    "role": "자유발언",
@@ -1316,19 +1369,19 @@
    "durationSec": 167,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=12691s",
    "kthumb": {
-    "lg": "assets/images/voices/017.webp",
-    "s": "assets/images/voices/s/017.webp",
+    "lg": "assets/images/voices/018.webp",
+    "s": "assets/images/voices/s/018.webp",
     "w": 640,
     "h": 360,
     "sec": 12853,
     "hms": "03:34:13",
-    "sprite": 16,
+    "sprite": 17,
     "captionMasked": true
    }
   },
   {
    "id": "v-kutv-009",
-   "speechSeq": 18,
+   "speechSeq": 19,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -1363,7 +1416,7 @@
    "year": "26",
    "headline": "인생은 선택과 책임의 연속, 알베르 카뮈 시지프 신화 인용",
    "thumb": "none",
-   "coverText": "#18 · 03:35:05 · 산업경영공학부 26학번",
+   "coverText": "#19 · 03:35:05 · 산업경영공학부 26학번",
    "lines": [
     {
      "type": "summary",
@@ -1385,19 +1438,19 @@
    "durationSec": 114,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=12905s",
    "kthumb": {
-    "lg": "assets/images/voices/018.webp",
-    "s": "assets/images/voices/s/018.webp",
+    "lg": "assets/images/voices/019.webp",
+    "s": "assets/images/voices/s/019.webp",
     "w": 640,
     "h": 360,
     "sec": 12915,
     "hms": "03:35:15",
-    "sprite": 17,
+    "sprite": 18,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-14",
-   "speechSeq": 19,
+   "speechSeq": 20,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -1455,19 +1508,19 @@
    "durationSec": 102,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=13036s",
    "kthumb": {
-    "lg": "assets/images/voices/019.webp",
-    "s": "assets/images/voices/s/019.webp",
+    "lg": "assets/images/voices/020.webp",
+    "s": "assets/images/voices/s/020.webp",
     "w": 640,
     "h": 360,
     "sec": 13047,
     "hms": "03:37:27",
-    "sprite": 18,
+    "sprite": 19,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-010",
-   "speechSeq": 20,
+   "speechSeq": 21,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -1502,7 +1555,7 @@
    "year": "23",
    "headline": "CPA 준비 중 참여, 남북 차이인 자유와 삼권분립 수호",
    "thumb": "none",
-   "coverText": "#20 · 03:39:25 · 산업경영공학부 23학번",
+   "coverText": "#21 · 03:39:25 · 산업경영공학부 23학번",
    "lines": [
     {
      "type": "summary",
@@ -1514,19 +1567,19 @@
    "durationSec": 168,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=13165s",
    "kthumb": {
-    "lg": "assets/images/voices/020.webp",
-    "s": "assets/images/voices/s/020.webp",
+    "lg": "assets/images/voices/021.webp",
+    "s": "assets/images/voices/s/021.webp",
     "w": 640,
     "h": 360,
     "sec": 13177,
     "hms": "03:39:37",
-    "sprite": 19,
+    "sprite": 20,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-10",
-   "speechSeq": 21,
+   "speechSeq": 22,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -1584,19 +1637,19 @@
    "durationSec": 139,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=13352s",
    "kthumb": {
-    "lg": "assets/images/voices/021.webp",
-    "s": "assets/images/voices/s/021.webp",
+    "lg": "assets/images/voices/022.webp",
+    "s": "assets/images/voices/s/022.webp",
     "w": 640,
     "h": 360,
     "sec": 13366,
     "hms": "03:42:46",
-    "sprite": 20,
+    "sprite": 21,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-011",
-   "speechSeq": 22,
+   "speechSeq": 23,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -1654,19 +1707,19 @@
    "durationSec": 90,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=13509s",
    "kthumb": {
-    "lg": "assets/images/voices/022.webp",
-    "s": "assets/images/voices/s/022.webp",
+    "lg": "assets/images/voices/023.webp",
+    "s": "assets/images/voices/s/023.webp",
     "w": 640,
     "h": 360,
     "sec": 13521,
     "hms": "03:45:21",
-    "sprite": 21,
+    "sprite": 22,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-01",
-   "speechSeq": 23,
+   "speechSeq": 24,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -1724,19 +1777,19 @@
    "durationSec": 223,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=13676s",
    "kthumb": {
-    "lg": "assets/images/voices/023.webp",
-    "s": "assets/images/voices/s/023.webp",
+    "lg": "assets/images/voices/024.webp",
+    "s": "assets/images/voices/s/024.webp",
     "w": 640,
     "h": 360,
     "sec": 13691,
     "hms": "03:48:11",
-    "sprite": 22,
+    "sprite": 23,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-25",
-   "speechSeq": 24,
+   "speechSeq": 25,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -1793,19 +1846,19 @@
    "durationSec": 143,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=13946s",
    "kthumb": {
-    "lg": "assets/images/voices/024.webp",
-    "s": "assets/images/voices/s/024.webp",
+    "lg": "assets/images/voices/025.webp",
+    "s": "assets/images/voices/s/025.webp",
     "w": 640,
     "h": 360,
     "sec": 13957,
     "hms": "03:52:37",
-    "sprite": 23,
+    "sprite": 24,
     "captionMasked": false
    }
   },
   {
    "id": "v-donghyun",
-   "speechSeq": 25,
+   "speechSeq": 26,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -1869,19 +1922,19 @@
    "durationSec": 82,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=14132s",
    "kthumb": {
-    "lg": "assets/images/voices/025.webp",
-    "s": "assets/images/voices/s/025.webp",
+    "lg": "assets/images/voices/026.webp",
+    "s": "assets/images/voices/s/026.webp",
     "w": 640,
     "h": 360,
     "sec": 14144,
     "hms": "03:55:44",
-    "sprite": 24,
+    "sprite": 25,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-012",
-   "speechSeq": 26,
+   "speechSeq": 27,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -1916,7 +1969,7 @@
    "year": "26",
    "headline": "미적분학2 비유: 포기하면 더 큰 대가가 찾아온다, 정족수 미달되어도 포기하지 말자",
    "thumb": "none",
-   "coverText": "#26 · 03:57:15 · 수학교육과 26학번",
+   "coverText": "#27 · 03:57:15 · 수학교육과 26학번",
    "lines": [
     {
      "type": "summary",
@@ -1928,19 +1981,19 @@
    "durationSec": 146,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=14235s",
    "kthumb": {
-    "lg": "assets/images/voices/026.webp",
-    "s": "assets/images/voices/s/026.webp",
+    "lg": "assets/images/voices/027.webp",
+    "s": "assets/images/voices/s/027.webp",
     "w": 640,
     "h": 360,
     "sec": 14245,
     "hms": "03:57:25",
-    "sprite": 25,
+    "sprite": 26,
     "captionMasked": false
    }
   },
   {
    "id": "v-daehwan",
-   "speechSeq": 27,
+   "speechSeq": 28,
    "group": "floor",
    "kind": "free",
    "role": "자유발언",
@@ -1998,19 +2051,19 @@
    "durationSec": 102,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=14417s",
    "kthumb": {
-    "lg": "assets/images/voices/027.webp",
-    "s": "assets/images/voices/s/027.webp",
+    "lg": "assets/images/voices/028.webp",
+    "s": "assets/images/voices/s/028.webp",
     "w": 640,
     "h": 360,
     "sec": 14427,
     "hms": "04:00:27",
-    "sprite": 26,
+    "sprite": 27,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-013",
-   "speechSeq": 28,
+   "speechSeq": 29,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -2045,7 +2098,7 @@
    "year": "25",
    "headline": "헌정질서와 민주주의는 우리가 서 있는 기본적인 땅, 한 번 기울면 돌아오지 않는다",
    "thumb": "none",
-   "coverText": "#28 · 04:04:25 · 환경생태공학부 25학번",
+   "coverText": "#29 · 04:04:25 · 환경생태공학부 25학번",
    "lines": [
     {
      "type": "summary",
@@ -2057,19 +2110,19 @@
    "durationSec": 73,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=14665s",
    "kthumb": {
-    "lg": "assets/images/voices/028.webp",
-    "s": "assets/images/voices/s/028.webp",
+    "lg": "assets/images/voices/029.webp",
+    "s": "assets/images/voices/s/029.webp",
     "w": 640,
     "h": 360,
     "sec": 14677,
     "hms": "04:04:37",
-    "sprite": 27,
+    "sprite": 28,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-03",
-   "speechSeq": 29,
+   "speechSeq": 30,
    "group": "floor",
    "kind": "free",
    "role": "자유발언 · 네 번째 찬성 토론 (2회 등단)",
@@ -2137,19 +2190,19 @@
    "durationSec": 141,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=14783s",
    "kthumb": {
-    "lg": "assets/images/voices/029.webp",
-    "s": "assets/images/voices/s/029.webp",
+    "lg": "assets/images/voices/030.webp",
+    "s": "assets/images/voices/s/030.webp",
     "w": 640,
     "h": 360,
     "sec": 14805,
     "hms": "04:06:45",
-    "sprite": 28,
+    "sprite": 29,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-014",
-   "speechSeq": 30,
+   "speechSeq": 31,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -2206,19 +2259,19 @@
    "durationSec": 104,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=14965s",
    "kthumb": {
-    "lg": "assets/images/voices/030.webp",
-    "s": "assets/images/voices/s/030.webp",
+    "lg": "assets/images/voices/031.webp",
+    "s": "assets/images/voices/s/031.webp",
     "w": 640,
     "h": 360,
     "sec": 14968,
     "hms": "04:09:28",
-    "sprite": 29,
+    "sprite": 30,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-015",
-   "speechSeq": 31,
+   "speechSeq": 32,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -2253,7 +2306,7 @@
    "year": "26",
    "headline": "논란이 된 대자보의 거친 표현에 사과하며 관심·참여에 감사",
    "thumb": "none",
-   "coverText": "#31 · 04:11:55 · 사학과 26학번",
+   "coverText": "#32 · 04:11:55 · 사학과 26학번",
    "lines": [
     {
      "type": "summary",
@@ -2265,19 +2318,19 @@
    "durationSec": 48,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=15115s",
    "kthumb": {
-    "lg": "assets/images/voices/031.webp",
-    "s": "assets/images/voices/s/031.webp",
+    "lg": "assets/images/voices/032.webp",
+    "s": "assets/images/voices/s/032.webp",
     "w": 640,
     "h": 360,
     "sec": 15134,
     "hms": "04:12:14",
-    "sprite": 30,
+    "sprite": 31,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-016",
-   "speechSeq": 32,
+   "speechSeq": 33,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -2312,7 +2365,7 @@
    "year": "24",
    "headline": "뚜렷한 의견이 없어도 와서 양측 얘기를 직접 듣고 더 옳다고 생각하는 쪽에 힘을 실어달라",
    "thumb": "none",
-   "coverText": "#32 · 04:13:11 · 화공생명공학과 24학번",
+   "coverText": "#33 · 04:13:11 · 화공생명공학과 24학번",
    "lines": [
     {
      "type": "summary",
@@ -2324,19 +2377,19 @@
    "durationSec": 65,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=15191s",
    "kthumb": {
-    "lg": "assets/images/voices/032.webp",
-    "s": "assets/images/voices/s/032.webp",
+    "lg": "assets/images/voices/033.webp",
+    "s": "assets/images/voices/s/033.webp",
     "w": 640,
     "h": 360,
     "sec": 15202,
     "hms": "04:13:22",
-    "sprite": 31,
+    "sprite": 32,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-017",
-   "speechSeq": 33,
+   "speechSeq": 34,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -2371,7 +2424,7 @@
    "year": "20",
    "headline": "2024년에도 첫 소집 무산 후 재소집해 성사, 1,000명 돌파 보니 오늘 2,000명 가능하다",
    "thumb": "none",
-   "coverText": "#33 · 04:14:34 · 자유전공학부(컴퓨터학과) 20학번",
+   "coverText": "#34 · 04:14:34 · 자유전공학부(컴퓨터학과) 20학번",
    "lines": [
     {
      "type": "summary",
@@ -2383,19 +2436,19 @@
    "durationSec": 83,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=15274s",
    "kthumb": {
-    "lg": "assets/images/voices/033.webp",
-    "s": "assets/images/voices/s/033.webp",
+    "lg": "assets/images/voices/034.webp",
+    "s": "assets/images/voices/s/034.webp",
     "w": 640,
     "h": 360,
     "sec": 15289,
     "hms": "04:14:49",
-    "sprite": 32,
+    "sprite": 33,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-19",
-   "speechSeq": 34,
+   "speechSeq": 35,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -2452,19 +2505,19 @@
    "durationSec": 121,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=15375s",
    "kthumb": {
-    "lg": "assets/images/voices/034.webp",
-    "s": "assets/images/voices/s/034.webp",
+    "lg": "assets/images/voices/035.webp",
+    "s": "assets/images/voices/s/035.webp",
     "w": 640,
     "h": 360,
     "sec": 15385,
     "hms": "04:16:25",
-    "sprite": 33,
+    "sprite": 34,
     "captionMasked": false
    }
   },
   {
    "id": "v-seokhun",
-   "speechSeq": 35,
+   "speechSeq": 36,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -2522,19 +2575,19 @@
    "durationSec": 110,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=15525s",
    "kthumb": {
-    "lg": "assets/images/voices/035.webp",
-    "s": "assets/images/voices/s/035.webp",
+    "lg": "assets/images/voices/036.webp",
+    "s": "assets/images/voices/s/036.webp",
     "w": 640,
     "h": 360,
     "sec": 15542,
     "hms": "04:19:02",
-    "sprite": 34,
+    "sprite": 35,
     "captionMasked": true
    }
   },
   {
    "id": "v-kutv-018",
-   "speechSeq": 36,
+   "speechSeq": 37,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -2569,7 +2622,7 @@
    "year": "26",
    "headline": "견득사의(見得思義): 진영의 득보다 의로움을 먼저 생각하자",
    "thumb": "none",
-   "coverText": "#36 · 04:20:57 · 사학과 26학번",
+   "coverText": "#37 · 04:20:57 · 사학과 26학번",
    "lines": [
     {
      "type": "summary",
@@ -2581,19 +2634,19 @@
    "durationSec": 91,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=15657s",
    "kthumb": {
-    "lg": "assets/images/voices/036.webp",
-    "s": "assets/images/voices/s/036.webp",
+    "lg": "assets/images/voices/037.webp",
+    "s": "assets/images/voices/s/037.webp",
     "w": 640,
     "h": 360,
     "sec": 15668,
     "hms": "04:21:08",
-    "sprite": 35,
+    "sprite": 36,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-019",
-   "speechSeq": 37,
+   "speechSeq": 38,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -2628,7 +2681,7 @@
    "year": "26",
    "headline": "적어도 자기 자신에게는 부끄럽지 않도록, 우리를 혐오하는 이들과 똑같이 혐오하지 말자",
    "thumb": "none",
-   "coverText": "#37 · 04:22:46 · 인공지능학과 26학번",
+   "coverText": "#38 · 04:22:46 · 인공지능학과 26학번",
    "lines": [
     {
      "type": "summary",
@@ -2640,19 +2693,19 @@
    "durationSec": 89,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=15766s",
    "kthumb": {
-    "lg": "assets/images/voices/037.webp",
-    "s": "assets/images/voices/s/037.webp",
+    "lg": "assets/images/voices/038.webp",
+    "s": "assets/images/voices/s/038.webp",
     "w": 640,
     "h": 360,
     "sec": 15776,
     "hms": "04:22:56",
-    "sprite": 36,
+    "sprite": 37,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-21",
-   "speechSeq": 38,
+   "speechSeq": 39,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -2709,19 +2762,19 @@
    "durationSec": 58,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=15967s",
    "kthumb": {
-    "lg": "assets/images/voices/038.webp",
-    "s": "assets/images/voices/s/038.webp",
+    "lg": "assets/images/voices/039.webp",
+    "s": "assets/images/voices/s/039.webp",
     "w": 640,
     "h": 360,
     "sec": 15993,
     "hms": "04:26:33",
-    "sprite": 37,
+    "sprite": 38,
     "captionMasked": false
    }
   },
   {
    "id": "v-chosun-chair",
-   "speechSeq": 39,
+   "speechSeq": 40,
    "group": "floor",
    "kind": "free",
    "role": "자유발언 · 개별 보도 영상",
@@ -2795,19 +2848,19 @@
    "durationSec": 130,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=16055s",
    "kthumb": {
-    "lg": "assets/images/voices/039.webp",
-    "s": "assets/images/voices/s/039.webp",
+    "lg": "assets/images/voices/040.webp",
+    "s": "assets/images/voices/s/040.webp",
     "w": 640,
     "h": 360,
     "sec": 16082,
     "hms": "04:28:02",
-    "sprite": 38,
+    "sprite": 39,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-15",
-   "speechSeq": 40,
+   "speechSeq": 41,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -2864,19 +2917,19 @@
    "durationSec": 240,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=16213s",
    "kthumb": {
-    "lg": "assets/images/voices/040.webp",
-    "s": "assets/images/voices/s/040.webp",
+    "lg": "assets/images/voices/041.webp",
+    "s": "assets/images/voices/s/041.webp",
     "w": 640,
     "h": 360,
     "sec": 16223,
     "hms": "04:30:23",
-    "sprite": 39,
+    "sprite": 40,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-020",
-   "speechSeq": 41,
+   "speechSeq": 42,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -2910,7 +2963,7 @@
    "dept": "자유전공학부(정치외교학과)",
    "headline": "입장이 달라도 갈등·혐오 대신 대화·이해·관용하는 공식 공론장의 가치",
    "thumb": "none",
-   "coverText": "#41 · 04:36:02 · 자유전공학부(정치외교학과)",
+   "coverText": "#42 · 04:36:02 · 자유전공학부(정치외교학과)",
    "lines": [
     {
      "type": "summary",
@@ -2922,19 +2975,19 @@
    "durationSec": 73,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=16562s",
    "kthumb": {
-    "lg": "assets/images/voices/041.webp",
-    "s": "assets/images/voices/s/041.webp",
+    "lg": "assets/images/voices/042.webp",
+    "s": "assets/images/voices/s/042.webp",
     "w": 640,
     "h": 360,
     "sec": 16572,
     "hms": "04:36:12",
-    "sprite": 40,
+    "sprite": 41,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-021",
-   "speechSeq": 42,
+   "speechSeq": 43,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -2968,7 +3021,7 @@
    "dept": "자유전공학부(컴퓨터학과)",
    "headline": "무관심하지 말고 용기를 잃지 말라는 부모님 가르침, 각자의 서사를 담는 공론장",
    "thumb": "none",
-   "coverText": "#42 · 04:37:35 · 자유전공학부(컴퓨터학과)",
+   "coverText": "#43 · 04:37:35 · 자유전공학부(컴퓨터학과)",
    "lines": [
     {
      "type": "summary",
@@ -2980,19 +3033,19 @@
    "durationSec": 116,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=16655s",
    "kthumb": {
-    "lg": "assets/images/voices/042.webp",
-    "s": "assets/images/voices/s/042.webp",
+    "lg": "assets/images/voices/043.webp",
+    "s": "assets/images/voices/s/043.webp",
     "w": 640,
     "h": 360,
     "sec": 16668,
     "hms": "04:37:48",
-    "sprite": 41,
+    "sprite": 42,
     "captionMasked": false
    }
   },
   {
    "id": "v-seungeon",
-   "speechSeq": 43,
+   "speechSeq": 44,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -3075,19 +3128,19 @@
    "durationSec": 121,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=16793s",
    "kthumb": {
-    "lg": "assets/images/voices/043.webp",
-    "s": "assets/images/voices/s/043.webp",
+    "lg": "assets/images/voices/044.webp",
+    "s": "assets/images/voices/s/044.webp",
     "w": 640,
     "h": 360,
     "sec": 16817,
     "hms": "04:40:17",
-    "sprite": 42,
+    "sprite": 43,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-022",
-   "speechSeq": 44,
+   "speechSeq": 45,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -3122,7 +3175,7 @@
    "year": "26",
    "headline": "6시 반 200명에서 11시 12분까지 버틴 학우들에 대한 감명, 함께 꾸는 꿈은 현실이 된다",
    "thumb": "none",
-   "coverText": "#44 · 04:42:06 · 경영학과 26학번",
+   "coverText": "#45 · 04:42:06 · 경영학과 26학번",
    "lines": [
     {
      "type": "summary",
@@ -3134,19 +3187,19 @@
    "durationSec": 122,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=16926s",
    "kthumb": {
-    "lg": "assets/images/voices/044.webp",
-    "s": "assets/images/voices/s/044.webp",
+    "lg": "assets/images/voices/045.webp",
+    "s": "assets/images/voices/s/045.webp",
     "w": 640,
     "h": 360,
     "sec": 16939,
     "hms": "04:42:19",
-    "sprite": 43,
+    "sprite": 44,
     "captionMasked": false
    }
   },
   {
    "id": "v-seojin",
-   "speechSeq": 45,
+   "speechSeq": 46,
    "group": "floor",
    "kind": "free",
    "role": "자유발언",
@@ -3221,19 +3274,19 @@
    "durationSec": 127,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=17107s",
    "kthumb": {
-    "lg": "assets/images/voices/045.webp",
-    "s": "assets/images/voices/s/045.webp",
+    "lg": "assets/images/voices/046.webp",
+    "s": "assets/images/voices/s/046.webp",
     "w": 640,
     "h": 360,
     "sec": 17121,
     "hms": "04:45:21",
-    "sprite": 44,
+    "sprite": 45,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-02",
-   "speechSeq": 46,
+   "speechSeq": 47,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -3291,19 +3344,19 @@
    "durationSec": 157,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=17269s",
    "kthumb": {
-    "lg": "assets/images/voices/046.webp",
-    "s": "assets/images/voices/s/046.webp",
+    "lg": "assets/images/voices/047.webp",
+    "s": "assets/images/voices/s/047.webp",
     "w": 640,
     "h": 360,
     "sec": 17282,
     "hms": "04:48:02",
-    "sprite": 45,
+    "sprite": 46,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-023",
-   "speechSeq": 47,
+   "speechSeq": 48,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -3338,7 +3391,7 @@
    "year": "25",
    "headline": "과외 끝내고 11시 합류한 부끄러움, 남은 시간 함께 자리를 지키겠다는 호소",
    "thumb": "none",
-   "coverText": "#47 · 04:50:59 · 수학교육과 25학번",
+   "coverText": "#48 · 04:50:59 · 수학교육과 25학번",
    "lines": [
     {
      "type": "summary",
@@ -3350,19 +3403,19 @@
    "durationSec": 91,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=17459s",
    "kthumb": {
-    "lg": "assets/images/voices/047.webp",
-    "s": "assets/images/voices/s/047.webp",
+    "lg": "assets/images/voices/048.webp",
+    "s": "assets/images/voices/s/048.webp",
     "w": 640,
     "h": 360,
     "sec": 17478,
     "hms": "04:51:18",
-    "sprite": 46,
+    "sprite": 47,
     "captionMasked": false
    }
   },
   {
    "id": "v-minchan",
-   "speechSeq": 48,
+   "speechSeq": 49,
    "group": "floor",
    "kind": "pro",
    "role": "자유발언 · 두 번째 찬성 토론 (2회 등단)",
@@ -3458,19 +3511,19 @@
    "durationSec": 135,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=17582s",
    "kthumb": {
-    "lg": "assets/images/voices/048.webp",
-    "s": "assets/images/voices/s/048.webp",
+    "lg": "assets/images/voices/049.webp",
+    "s": "assets/images/voices/s/049.webp",
     "w": 640,
     "h": 360,
     "sec": 17594,
     "hms": "04:53:14",
-    "sprite": 47,
+    "sprite": 48,
     "captionMasked": true
    }
   },
   {
    "id": "v-kutv-024",
-   "speechSeq": 49,
+   "speechSeq": 50,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -3527,19 +3580,19 @@
    "durationSec": 107,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=17778s",
    "kthumb": {
-    "lg": "assets/images/voices/049.webp",
-    "s": "assets/images/voices/s/049.webp",
+    "lg": "assets/images/voices/050.webp",
+    "s": "assets/images/voices/s/050.webp",
     "w": 640,
     "h": 360,
     "sec": 17778,
     "hms": "04:56:18",
-    "sprite": 48,
+    "sprite": 49,
     "captionMasked": false
    }
   },
   {
    "id": "v-munyoung",
-   "speechSeq": 50,
+   "speechSeq": 51,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -3597,19 +3650,19 @@
    "durationSec": 179,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=17914s",
    "kthumb": {
-    "lg": "assets/images/voices/050.webp",
-    "s": "assets/images/voices/s/050.webp",
+    "lg": "assets/images/voices/051.webp",
+    "s": "assets/images/voices/s/051.webp",
     "w": 640,
     "h": 360,
     "sec": 17931,
     "hms": "04:58:51",
-    "sprite": 49,
+    "sprite": 50,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-025",
-   "speechSeq": 51,
+   "speechSeq": 52,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -3667,19 +3720,19 @@
    "durationSec": 232,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=18133s",
    "kthumb": {
-    "lg": "assets/images/voices/051.webp",
-    "s": "assets/images/voices/s/051.webp",
+    "lg": "assets/images/voices/052.webp",
+    "s": "assets/images/voices/s/052.webp",
     "w": 640,
     "h": 360,
     "sec": 18213,
     "hms": "05:03:33",
-    "sprite": 50,
+    "sprite": 51,
     "captionMasked": false
    }
   },
   {
    "id": "v-chanyun",
-   "speechSeq": 52,
+   "speechSeq": 53,
    "group": "floor",
    "kind": "free",
    "role": "자유발언 · 질의 · 의사진행 (3회 등단)",
@@ -3753,19 +3806,19 @@
    "durationSec": 163,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=18478s",
    "kthumb": {
-    "lg": "assets/images/voices/052.webp",
-    "s": "assets/images/voices/s/052.webp",
+    "lg": "assets/images/voices/053.webp",
+    "s": "assets/images/voices/s/053.webp",
     "w": 640,
     "h": 360,
     "sec": 18491,
     "hms": "05:08:11",
-    "sprite": 51,
+    "sprite": 52,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-13",
-   "speechSeq": 53,
+   "speechSeq": 54,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -3823,19 +3876,19 @@
    "durationSec": 96,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=18700s",
    "kthumb": {
-    "lg": "assets/images/voices/053.webp",
-    "s": "assets/images/voices/s/053.webp",
+    "lg": "assets/images/voices/054.webp",
+    "s": "assets/images/voices/s/054.webp",
     "w": 640,
     "h": 360,
     "sec": 18711,
     "hms": "05:11:51",
-    "sprite": 52,
+    "sprite": 53,
     "captionMasked": false
    }
   },
   {
    "id": "v-beomyoung",
-   "speechSeq": 54,
+   "speechSeq": 55,
    "group": "floor",
    "kind": "free",
    "role": "자유발언",
@@ -3870,7 +3923,7 @@
    "year": "22",
    "headline": "후배의 한국사학과 발언에 부끄러움 느껴 반팔 차림으로 등단, 4·18처럼 후배들이 기억할 장면",
    "thumb": "none",
-   "coverText": "#54 · 05:13:37 · 한국사학과 22학번",
+   "coverText": "#55 · 05:13:37 · 한국사학과 22학번",
    "lines": [
     {
      "type": "summary",
@@ -3882,19 +3935,19 @@
    "durationSec": 72,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=18817s",
    "kthumb": {
-    "lg": "assets/images/voices/054.webp",
-    "s": "assets/images/voices/s/054.webp",
+    "lg": "assets/images/voices/055.webp",
+    "s": "assets/images/voices/s/055.webp",
     "w": 640,
     "h": 360,
     "sec": 18829,
     "hms": "05:13:49",
-    "sprite": 53,
+    "sprite": 54,
     "captionMasked": false
    }
   },
   {
    "id": "v-ryu",
-   "speechSeq": 55,
+   "speechSeq": 56,
    "group": "floor",
    "kind": "free",
    "role": "자유발언 (17일 23시 50분께)",
@@ -3961,19 +4014,19 @@
    "durationSec": 282,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=18907s",
    "kthumb": {
-    "lg": "assets/images/voices/055.webp",
-    "s": "assets/images/voices/s/055.webp",
+    "lg": "assets/images/voices/056.webp",
+    "s": "assets/images/voices/s/056.webp",
     "w": 640,
     "h": 360,
     "sec": 18919,
     "hms": "05:15:19",
-    "sprite": 54,
+    "sprite": 55,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-026",
-   "speechSeq": 56,
+   "speechSeq": 57,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -4008,7 +4061,7 @@
    "year": "26",
    "headline": "정경대 후문 손글씨 대자보 인용, 행동하는 지성으로 함께하자",
    "thumb": "none",
-   "coverText": "#56 · 05:20:06 · 경영대학 26학번",
+   "coverText": "#57 · 05:20:06 · 경영대학 26학번",
    "lines": [
     {
      "type": "summary",
@@ -4020,19 +4073,19 @@
    "durationSec": 111,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=19206s",
    "kthumb": {
-    "lg": "assets/images/voices/056.webp",
-    "s": "assets/images/voices/s/056.webp",
+    "lg": "assets/images/voices/057.webp",
+    "s": "assets/images/voices/s/057.webp",
     "w": 640,
     "h": 360,
     "sec": 19220,
     "hms": "05:20:20",
-    "sprite": 55,
+    "sprite": 56,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-26",
-   "speechSeq": 57,
+   "speechSeq": 58,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -4091,19 +4144,19 @@
    "durationSec": 168,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=19409s",
    "kthumb": {
-    "lg": "assets/images/voices/057.webp",
-    "s": "assets/images/voices/s/057.webp",
+    "lg": "assets/images/voices/058.webp",
+    "s": "assets/images/voices/s/058.webp",
     "w": 640,
     "h": 360,
     "sec": 19419,
     "hms": "05:23:39",
-    "sprite": 56,
+    "sprite": 57,
     "captionMasked": false
    }
   },
   {
    "id": "v-seonggwang",
-   "speechSeq": 58,
+   "speechSeq": 59,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -4167,19 +4220,19 @@
    "durationSec": 132,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=19643s",
    "kthumb": {
-    "lg": "assets/images/voices/058.webp",
-    "s": "assets/images/voices/s/058.webp",
+    "lg": "assets/images/voices/059.webp",
+    "s": "assets/images/voices/s/059.webp",
     "w": 640,
     "h": 360,
     "sec": 19656,
     "hms": "05:27:36",
-    "sprite": 57,
+    "sprite": 58,
     "captionMasked": false
    }
   },
   {
    "id": "v-yuchan",
-   "speechSeq": 59,
+   "speechSeq": 60,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언 · 개별 보도 영상",
@@ -4239,19 +4292,19 @@
    "durationSec": 102,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=19838s",
    "kthumb": {
-    "lg": "assets/images/voices/059.webp",
-    "s": "assets/images/voices/s/059.webp",
+    "lg": "assets/images/voices/060.webp",
+    "s": "assets/images/voices/s/060.webp",
     "w": 640,
     "h": 360,
     "sec": 19852,
     "hms": "05:30:52",
-    "sprite": 58,
+    "sprite": 59,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-17",
-   "speechSeq": 60,
+   "speechSeq": 61,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -4308,19 +4361,19 @@
    "durationSec": 149,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=19974s",
    "kthumb": {
-    "lg": "assets/images/voices/060.webp",
-    "s": "assets/images/voices/s/060.webp",
+    "lg": "assets/images/voices/061.webp",
+    "s": "assets/images/voices/s/061.webp",
     "w": 640,
     "h": 360,
     "sec": 19998,
     "hms": "05:33:18",
-    "sprite": 59,
+    "sprite": 60,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-05",
-   "speechSeq": 61,
+   "speechSeq": 62,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -4378,19 +4431,19 @@
    "durationSec": 182,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=20207s",
    "kthumb": {
-    "lg": "assets/images/voices/061.webp",
-    "s": "assets/images/voices/s/061.webp",
+    "lg": "assets/images/voices/062.webp",
+    "s": "assets/images/voices/s/062.webp",
     "w": 640,
     "h": 360,
     "sec": 20209,
     "hms": "05:36:49",
-    "sprite": 60,
+    "sprite": 61,
     "captionMasked": false
    }
   },
   {
    "id": "v-suwan",
-   "speechSeq": 62,
+   "speechSeq": 63,
    "group": "floor",
    "kind": "free",
    "role": "자유발언 · 영상 위치 확인 중",
@@ -4427,7 +4480,7 @@
    "year": "26",
    "quote": "혼자 ‘정치학 입문’을 공부할 게 아니라, 나가서 참여하는 게 지식인의 본분이라고 생각했다",
    "thumb": "none",
-   "coverText": "#62 · 05:40:14 · 국제학부 26학번",
+   "coverText": "#63 · 05:40:14 · 국제학부 26학번",
    "lines": [
     {
      "type": "quote",
@@ -4444,19 +4497,19 @@
    "durationSec": 114,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=20414s",
    "kthumb": {
-    "lg": "assets/images/voices/062.webp",
-    "s": "assets/images/voices/s/062.webp",
+    "lg": "assets/images/voices/063.webp",
+    "s": "assets/images/voices/s/063.webp",
     "w": 640,
     "h": 360,
     "sec": 20436,
     "hms": "05:40:36",
-    "sprite": 61,
+    "sprite": 62,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-027",
-   "speechSeq": 63,
+   "speechSeq": 64,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -4513,19 +4566,19 @@
    "durationSec": 31,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=20567s",
    "kthumb": {
-    "lg": "assets/images/voices/063.webp",
-    "s": "assets/images/voices/s/063.webp",
+    "lg": "assets/images/voices/064.webp",
+    "s": "assets/images/voices/s/064.webp",
     "w": 640,
     "h": 360,
     "sec": 20578,
     "hms": "05:42:58",
-    "sprite": 62,
+    "sprite": 63,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-08",
-   "speechSeq": 64,
+   "speechSeq": 65,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -4582,19 +4635,19 @@
    "durationSec": 74,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=20621s",
    "kthumb": {
-    "lg": "assets/images/voices/064.webp",
-    "s": "assets/images/voices/s/064.webp",
+    "lg": "assets/images/voices/065.webp",
+    "s": "assets/images/voices/s/065.webp",
     "w": 640,
     "h": 360,
     "sec": 20621,
     "hms": "05:43:41",
-    "sprite": 63,
+    "sprite": 64,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-09",
-   "speechSeq": 65,
+   "speechSeq": 66,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -4651,19 +4704,19 @@
    "durationSec": 167,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=20712s",
    "kthumb": {
-    "lg": "assets/images/voices/065.webp",
-    "s": "assets/images/voices/s/065.webp",
+    "lg": "assets/images/voices/066.webp",
+    "s": "assets/images/voices/s/066.webp",
     "w": 640,
     "h": 360,
     "sec": 20724,
     "hms": "05:45:24",
-    "sprite": 64,
+    "sprite": 65,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-028",
-   "speechSeq": 66,
+   "speechSeq": 67,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -4698,7 +4751,7 @@
    "year": "25",
    "headline": "미디어학부 슬로건 '침묵을 가르는 해방의 함성'",
    "thumb": "none",
-   "coverText": "#66 · 05:49:59 · 미디어학부 25학번",
+   "coverText": "#67 · 05:49:59 · 미디어학부 25학번",
    "lines": [
     {
      "type": "summary",
@@ -4710,19 +4763,19 @@
    "durationSec": 19,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=20999s",
    "kthumb": {
-    "lg": "assets/images/voices/066.webp",
-    "s": "assets/images/voices/s/066.webp",
+    "lg": "assets/images/voices/067.webp",
+    "s": "assets/images/voices/s/067.webp",
     "w": 640,
     "h": 360,
     "sec": 21005,
     "hms": "05:50:05",
-    "sprite": 65,
+    "sprite": 66,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-029",
-   "speechSeq": 67,
+   "speechSeq": 68,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -4757,7 +4810,7 @@
    "year": "24",
    "headline": "모여 발언하는 것 자체가 민주주의의 표상, 정치권은 학생을 당리당략의 수단으로 쓰지 말라",
    "thumb": "none",
-   "coverText": "#67 · 05:50:33 · 독어독문학과 24학번",
+   "coverText": "#68 · 05:50:33 · 독어독문학과 24학번",
    "lines": [
     {
      "type": "summary",
@@ -4769,19 +4822,19 @@
    "durationSec": 91,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=21033s",
    "kthumb": {
-    "lg": "assets/images/voices/067.webp",
-    "s": "assets/images/voices/s/067.webp",
+    "lg": "assets/images/voices/068.webp",
+    "s": "assets/images/voices/s/068.webp",
     "w": 640,
     "h": 360,
     "sec": 21051,
     "hms": "05:50:51",
-    "sprite": 66,
+    "sprite": 67,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-030",
-   "speechSeq": 68,
+   "speechSeq": 69,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -4816,7 +4869,7 @@
    "year": "25",
    "headline": "자유·정의·진리, 지식인의 역사적 소명을 저버리는 것이 더 두렵다",
    "thumb": "none",
-   "coverText": "#68 · 05:53:07 · 자유전공학부(경영학과) 25학번",
+   "coverText": "#69 · 05:53:07 · 자유전공학부(경영학과) 25학번",
    "lines": [
     {
      "type": "summary",
@@ -4828,19 +4881,19 @@
    "durationSec": 96,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=21187s",
    "kthumb": {
-    "lg": "assets/images/voices/068.webp",
-    "s": "assets/images/voices/s/068.webp",
+    "lg": "assets/images/voices/069.webp",
+    "s": "assets/images/voices/s/069.webp",
     "w": 640,
     "h": 360,
     "sec": 21187,
     "hms": "05:53:07",
-    "sprite": 67,
+    "sprite": 68,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-031",
-   "speechSeq": 69,
+   "speechSeq": 70,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -4875,7 +4928,7 @@
    "year": "25",
    "headline": "미래 세대가 2026년을 돌아봤을 때 침묵한 세대로 기억되지 않길 바란다",
    "thumb": "none",
-   "coverText": "#69 · 05:55:03 · 미디어학부 25학번",
+   "coverText": "#70 · 05:55:03 · 미디어학부 25학번",
    "lines": [
     {
      "type": "summary",
@@ -4887,19 +4940,19 @@
    "durationSec": 37,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=21303s",
    "kthumb": {
-    "lg": "assets/images/voices/069.webp",
-    "s": "assets/images/voices/s/069.webp",
+    "lg": "assets/images/voices/070.webp",
+    "s": "assets/images/voices/s/070.webp",
     "w": 640,
     "h": 360,
     "sec": 21307,
     "hms": "05:55:07",
-    "sprite": 68,
+    "sprite": 69,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-032",
-   "speechSeq": 70,
+   "speechSeq": 71,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -4933,7 +4986,7 @@
    "dept": "정치외교학과",
    "headline": "비대위·정경대·친구들에게 감사, KBS 뉴스 10초 출연 악플('친구 없게 생겼다') 유쾌한 반박",
    "thumb": "none",
-   "coverText": "#70 · 05:56:27 · 정치외교학과",
+   "coverText": "#71 · 05:56:27 · 정치외교학과",
    "lines": [
     {
      "type": "summary",
@@ -4945,19 +4998,19 @@
    "durationSec": 130,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=21387s",
    "kthumb": {
-    "lg": "assets/images/voices/070.webp",
-    "s": "assets/images/voices/s/070.webp",
+    "lg": "assets/images/voices/071.webp",
+    "s": "assets/images/voices/s/071.webp",
     "w": 640,
     "h": 360,
     "sec": 21400,
     "hms": "05:56:40",
-    "sprite": 69,
+    "sprite": 70,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-20",
-   "speechSeq": 71,
+   "speechSeq": 72,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -5014,19 +5067,19 @@
    "durationSec": 165,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=21552s",
    "kthumb": {
-    "lg": "assets/images/voices/071.webp",
-    "s": "assets/images/voices/s/071.webp",
+    "lg": "assets/images/voices/072.webp",
+    "s": "assets/images/voices/s/072.webp",
     "w": 640,
     "h": 360,
     "sec": 21561,
     "hms": "05:59:21",
-    "sprite": 70,
+    "sprite": 71,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-033",
-   "speechSeq": 72,
+   "speechSeq": 73,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -5060,7 +5113,7 @@
    "dept": "사회학과",
    "headline": "8시 700명대 위기 넘어 1,500명 넘게 모인 학우·비대위·스태프에 감사",
    "thumb": "none",
-   "coverText": "#72 · 06:02:37 · 사회학과",
+   "coverText": "#73 · 06:02:37 · 사회학과",
    "lines": [
     {
      "type": "summary",
@@ -5072,19 +5125,19 @@
    "durationSec": 53,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=21757s",
    "kthumb": {
-    "lg": "assets/images/voices/072.webp",
-    "s": "assets/images/voices/s/072.webp",
+    "lg": "assets/images/voices/073.webp",
+    "s": "assets/images/voices/s/073.webp",
     "w": 640,
     "h": 360,
     "sec": 21763,
     "hms": "06:02:43",
-    "sprite": 71,
+    "sprite": 72,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-06",
-   "speechSeq": 73,
+   "speechSeq": 74,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -5151,19 +5204,19 @@
    "durationSec": 64,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=21869s",
    "kthumb": {
-    "lg": "assets/images/voices/073.webp",
-    "s": "assets/images/voices/s/073.webp",
+    "lg": "assets/images/voices/074.webp",
+    "s": "assets/images/voices/s/074.webp",
     "w": 640,
     "h": 360,
     "sec": 21869,
     "hms": "06:04:29",
-    "sprite": 72,
+    "sprite": 73,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-12",
-   "speechSeq": 74,
+   "speechSeq": 75,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -5220,19 +5273,19 @@
    "durationSec": 68,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=21955s",
    "kthumb": {
-    "lg": "assets/images/voices/074.webp",
-    "s": "assets/images/voices/s/074.webp",
+    "lg": "assets/images/voices/075.webp",
+    "s": "assets/images/voices/s/075.webp",
     "w": 640,
     "h": 360,
     "sec": 21960,
     "hms": "06:06:00",
-    "sprite": 73,
+    "sprite": 74,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-034",
-   "speechSeq": 75,
+   "speechSeq": 76,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -5267,7 +5320,7 @@
    "year": "26",
    "headline": "집에서 1,500명 돌파 소식 듣고 슬리퍼로 달려옴: 아무도 하지 않으면 바뀌지 않는다",
    "thumb": "none",
-   "coverText": "#75 · 06:07:22 · 경영학과 26학번",
+   "coverText": "#76 · 06:07:22 · 경영학과 26학번",
    "lines": [
     {
      "type": "summary",
@@ -5279,19 +5332,19 @@
    "durationSec": 88,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=22042s",
    "kthumb": {
-    "lg": "assets/images/voices/075.webp",
-    "s": "assets/images/voices/s/075.webp",
+    "lg": "assets/images/voices/076.webp",
+    "s": "assets/images/voices/s/076.webp",
     "w": 640,
     "h": 360,
     "sec": 22049,
     "hms": "06:07:29",
-    "sprite": 74,
+    "sprite": 75,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-035",
-   "speechSeq": 76,
+   "speechSeq": 77,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -5326,7 +5379,7 @@
    "year": "25",
    "headline": "새벽 6시 맞대자보 작성자, 공론장의 가치를 지키자",
    "thumb": "none",
-   "coverText": "#76 · 06:09:19 · 물리학과 25학번",
+   "coverText": "#77 · 06:09:19 · 물리학과 25학번",
    "lines": [
     {
      "type": "summary",
@@ -5338,19 +5391,19 @@
    "durationSec": 47,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=22159s",
    "kthumb": {
-    "lg": "assets/images/voices/076.webp",
-    "s": "assets/images/voices/s/076.webp",
+    "lg": "assets/images/voices/077.webp",
+    "s": "assets/images/voices/s/077.webp",
     "w": 640,
     "h": 360,
     "sec": 22168,
     "hms": "06:09:28",
-    "sprite": 75,
+    "sprite": 76,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-036",
-   "speechSeq": 77,
+   "speechSeq": 78,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -5385,7 +5438,7 @@
    "year": "26",
    "headline": "두 번의 두려움과 두 번의 의심(840→770, 1,000→900) 끝에 1,700명 돌파한 확신",
    "thumb": "none",
-   "coverText": "#77 · 06:10:27 · 가정교육학과 26학번",
+   "coverText": "#78 · 06:10:27 · 가정교육학과 26학번",
    "lines": [
     {
      "type": "summary",
@@ -5397,19 +5450,19 @@
    "durationSec": 86,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=22227s",
    "kthumb": {
-    "lg": "assets/images/voices/077.webp",
-    "s": "assets/images/voices/s/077.webp",
+    "lg": "assets/images/voices/078.webp",
+    "s": "assets/images/voices/s/078.webp",
     "w": 640,
     "h": 360,
     "sec": 22237,
     "hms": "06:10:37",
-    "sprite": 76,
+    "sprite": 77,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-037",
-   "speechSeq": 78,
+   "speechSeq": 79,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -5443,7 +5496,7 @@
    "dept": "지리교육과",
    "headline": "세 가지 부끄러움(무관심, 800명 때 중도 이탈, 2,000명 불가능 속단) 고백",
    "thumb": "none",
-   "coverText": "#78 · 06:12:10 · 지리교육과",
+   "coverText": "#79 · 06:12:10 · 지리교육과",
    "lines": [
     {
      "type": "summary",
@@ -5455,19 +5508,19 @@
    "durationSec": 123,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=22330s",
    "kthumb": {
-    "lg": "assets/images/voices/078.webp",
-    "s": "assets/images/voices/s/078.webp",
+    "lg": "assets/images/voices/079.webp",
+    "s": "assets/images/voices/s/079.webp",
     "w": 640,
     "h": 360,
     "sec": 22334,
     "hms": "06:12:14",
-    "sprite": 77,
+    "sprite": 78,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-23",
-   "speechSeq": 79,
+   "speechSeq": 80,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -5525,19 +5578,19 @@
    "durationSec": 107,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=22516s",
    "kthumb": {
-    "lg": "assets/images/voices/079.webp",
-    "s": "assets/images/voices/s/079.webp",
+    "lg": "assets/images/voices/080.webp",
+    "s": "assets/images/voices/s/080.webp",
     "w": 640,
     "h": 360,
     "sec": 22531,
     "hms": "06:15:31",
-    "sprite": 78,
+    "sprite": 79,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-038",
-   "speechSeq": 80,
+   "speechSeq": 81,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -5594,19 +5647,19 @@
    "durationSec": 81,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=22705s",
    "kthumb": {
-    "lg": "assets/images/voices/080.webp",
-    "s": "assets/images/voices/s/080.webp",
+    "lg": "assets/images/voices/081.webp",
+    "s": "assets/images/voices/s/081.webp",
     "w": 640,
     "h": 360,
     "sec": 22713,
     "hms": "06:18:33",
-    "sprite": 79,
+    "sprite": 80,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-039",
-   "speechSeq": 81,
+   "speechSeq": 82,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -5640,7 +5693,7 @@
    "dept": "철학과",
    "headline": "공론장에 나와 참여하는 것은 민주시민의 권리이자 의무(짧은 격려)",
    "thumb": "none",
-   "coverText": "#81 · 06:19:55 · 철학과",
+   "coverText": "#82 · 06:19:55 · 철학과",
    "lines": [
     {
      "type": "summary",
@@ -5652,19 +5705,19 @@
    "durationSec": 20,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=22795s",
    "kthumb": {
-    "lg": "assets/images/voices/081.webp",
-    "s": "assets/images/voices/s/081.webp",
+    "lg": "assets/images/voices/082.webp",
+    "s": "assets/images/voices/s/082.webp",
     "w": 640,
     "h": 360,
     "sec": 22804,
     "hms": "06:20:04",
-    "sprite": 80,
+    "sprite": 81,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-040",
-   "speechSeq": 82,
+   "speechSeq": 83,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -5698,7 +5751,7 @@
    "dept": "데이터과학과",
    "headline": "씻고 침대에 누웠다가 옷 갈아입고 나옴, 먼저 앉은 학우들이 마중물",
    "thumb": "none",
-   "coverText": "#82 · 06:20:24 · 데이터과학과",
+   "coverText": "#83 · 06:20:24 · 데이터과학과",
    "lines": [
     {
      "type": "summary",
@@ -5710,19 +5763,19 @@
    "durationSec": 79,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=22824s",
    "kthumb": {
-    "lg": "assets/images/voices/082.webp",
-    "s": "assets/images/voices/s/082.webp",
+    "lg": "assets/images/voices/083.webp",
+    "s": "assets/images/voices/s/083.webp",
     "w": 640,
     "h": 360,
     "sec": 22830,
     "hms": "06:20:30",
-    "sprite": 81,
+    "sprite": 82,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-11",
-   "speechSeq": 83,
+   "speechSeq": 84,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -5779,19 +5832,19 @@
    "durationSec": 52,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=22920s",
    "kthumb": {
-    "lg": "assets/images/voices/083.webp",
-    "s": "assets/images/voices/s/083.webp",
+    "lg": "assets/images/voices/084.webp",
+    "s": "assets/images/voices/s/084.webp",
     "w": 640,
     "h": 360,
     "sec": 22927,
     "hms": "06:22:07",
-    "sprite": 82,
+    "sprite": 83,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-041",
-   "speechSeq": 84,
+   "speechSeq": 85,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -5825,7 +5878,7 @@
    "dept": "물리학과",
    "headline": "응원OT 구호 '타오르는 자유 나아가는 정의 솟구치는 진리' 인용",
    "thumb": "none",
-   "coverText": "#84 · 06:23:06 · 물리학과",
+   "coverText": "#85 · 06:23:06 · 물리학과",
    "lines": [
     {
      "type": "summary",
@@ -5837,19 +5890,19 @@
    "durationSec": 47,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=22986s",
    "kthumb": {
-    "lg": "assets/images/voices/084.webp",
-    "s": "assets/images/voices/s/084.webp",
+    "lg": "assets/images/voices/085.webp",
+    "s": "assets/images/voices/s/085.webp",
     "w": 640,
     "h": 360,
     "sec": 22990,
     "hms": "06:23:10",
-    "sprite": 83,
+    "sprite": 84,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-07",
-   "speechSeq": 85,
+   "speechSeq": 86,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -5907,19 +5960,19 @@
    "durationSec": 93,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=23047s",
    "kthumb": {
-    "lg": "assets/images/voices/085.webp",
-    "s": "assets/images/voices/s/085.webp",
+    "lg": "assets/images/voices/086.webp",
+    "s": "assets/images/voices/s/086.webp",
     "w": 640,
     "h": 360,
     "sec": 23066,
     "hms": "06:24:26",
-    "sprite": 84,
+    "sprite": 85,
     "captionMasked": false
    }
   },
   {
    "id": "v-clip-16",
-   "speechSeq": 86,
+   "speechSeq": 87,
    "group": "floor",
    "kind": "free",
    "role": "개회 전 자유발언",
@@ -5977,19 +6030,19 @@
    "durationSec": 77,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=23198s",
    "kthumb": {
-    "lg": "assets/images/voices/086.webp",
-    "s": "assets/images/voices/s/086.webp",
+    "lg": "assets/images/voices/087.webp",
+    "s": "assets/images/voices/s/087.webp",
     "w": 640,
     "h": 360,
     "sec": 23202,
     "hms": "06:26:42",
-    "sprite": 85,
+    "sprite": 86,
     "captionMasked": false
    }
   },
   {
    "id": "v-chair",
-   "speechSeq": 87,
+   "speechSeq": 88,
    "group": "floor",
    "kind": "chair",
    "role": "학생총회 의장 · 중앙비상대책위원장",
@@ -6077,19 +6130,19 @@
    "durationSec": 243,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=23681s",
    "kthumb": {
-    "lg": "assets/images/voices/087.webp",
-    "s": "assets/images/voices/s/087.webp",
+    "lg": "assets/images/voices/088.webp",
+    "s": "assets/images/voices/s/088.webp",
     "w": 640,
     "h": 360,
     "sec": 23721,
     "hms": "06:35:21",
-    "sprite": 86,
+    "sprite": 87,
     "captionMasked": false
    }
   },
   {
    "id": "v-jhpark",
-   "speechSeq": 88,
+   "speechSeq": 89,
    "group": "floor",
    "kind": "con",
    "role": "첫 번째 반대 토론 (마지막 반대 토론 포함 2회 등단)",
@@ -6129,7 +6182,7 @@
    "year": "24",
    "quote": "조희대 탄핵은 삼권분립 위배가 아니라고 생각한다",
    "thumb": "none",
-   "coverText": "#88 · 06:56:00 · 정치외교학과 24학번",
+   "coverText": "#89 · 06:56:00 · 정치외교학과 24학번",
    "video": {
     "id": "JIjFssxuMvc",
     "outlet": "한국일보(hankookilbo.com)",
@@ -6191,19 +6244,19 @@
    "durationSec": 245,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=24960s",
    "kthumb": {
-    "lg": "assets/images/voices/088.webp",
-    "s": "assets/images/voices/s/088.webp",
+    "lg": "assets/images/voices/089.webp",
+    "s": "assets/images/voices/s/089.webp",
     "w": 640,
     "h": 360,
     "sec": 24960,
     "hms": "06:56:00",
-    "sprite": 87,
+    "sprite": 88,
     "captionMasked": false
    }
   },
   {
    "id": "v-con2",
-   "speechSeq": 89,
+   "speechSeq": 90,
    "group": "floor",
    "kind": "con",
    "role": "두 번째 반대 토론",
@@ -6239,7 +6292,7 @@
    "year": "26",
    "quote": "조희대의 위헌·위법 행위를 더 이상 좌시할 수 없다",
    "thumb": "none",
-   "coverText": "#89 · 07:05:27 · 사회학과 26학번",
+   "coverText": "#90 · 07:05:27 · 사회학과 26학번",
    "lines": [
     {
      "text": "조희대 대법원장 탄핵소추를 규탄하고자 모인 이 자리에서 저는 반대 토론을 하고자 한다",
@@ -6256,19 +6309,19 @@
    "durationSec": 195,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=25527s",
    "kthumb": {
-    "lg": "assets/images/voices/089.webp",
-    "s": "assets/images/voices/s/089.webp",
+    "lg": "assets/images/voices/090.webp",
+    "s": "assets/images/voices/s/090.webp",
     "w": 640,
     "h": 360,
     "sec": 25533,
     "hms": "07:05:33",
-    "sprite": 88,
+    "sprite": 89,
     "captionMasked": false
    }
   },
   {
    "id": "v-sangjun",
-   "speechSeq": 90,
+   "speechSeq": 91,
    "group": "floor",
    "kind": "pro",
    "role": "세 번째 찬성 토론 (질의 포함 2회 등단)",
@@ -6340,19 +6393,19 @@
    "durationSec": 192,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=25776s",
    "kthumb": {
-    "lg": "assets/images/voices/090.webp",
-    "s": "assets/images/voices/s/090.webp",
+    "lg": "assets/images/voices/091.webp",
+    "s": "assets/images/voices/s/091.webp",
     "w": 640,
     "h": 360,
     "sec": 25916,
     "hms": "07:11:56",
-    "sprite": 89,
+    "sprite": 90,
     "captionMasked": true
    }
   },
   {
    "id": "v-wooseok",
-   "speechSeq": 91,
+   "speechSeq": 92,
    "group": "floor",
    "kind": "con",
    "role": "세 번째 반대 토론 (반대토론 6번 포함 2회 등단)",
@@ -6391,7 +6444,7 @@
    "year": "26",
    "quote": "판례에 따라 위헌·위법 행위를 일부라도 소명했다면 정치적 목적이 있다고 해도 탄핵소추권 남용에 해당하지 않는다",
    "thumb": "none",
-   "coverText": "#91 · 07:15:51 · 자유전공학부 26학번",
+   "coverText": "#92 · 07:15:51 · 자유전공학부 26학번",
    "video": {
     "id": "JIjFssxuMvc",
     "outlet": "한국일보(hankookilbo.com)",
@@ -6440,19 +6493,19 @@
    "durationSec": 335,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=26151s",
    "kthumb": {
-    "lg": "assets/images/voices/091.webp",
-    "s": "assets/images/voices/s/091.webp",
+    "lg": "assets/images/voices/092.webp",
+    "s": "assets/images/voices/s/092.webp",
     "w": 640,
     "h": 360,
     "sec": 26186,
     "hms": "07:16:26",
-    "sprite": 90,
+    "sprite": 91,
     "captionMasked": false
    }
   },
   {
    "id": "v-closure",
-   "speechSeq": 92,
+   "speechSeq": 93,
    "group": "floor",
    "kind": "etc",
    "role": "의사진행 · 토론 종결 동의 (3회 등단)",
@@ -6489,7 +6542,7 @@
    "dept": "노어노문학과",
    "quote": "앞에서 충분한 논의가 이루어진 것 같습니다. 토론 종결 동의하겠습니다.",
    "thumb": "none",
-   "coverText": "#92 · 07:27:04 · 노어노문학과",
+   "coverText": "#93 · 07:27:04 · 노어노문학과",
    "lines": [
     {
      "text": "앞에서 충분한 논의가 이루어진 것 같습니다. 토론 종결 동의하겠습니다.",
@@ -6529,19 +6582,19 @@
    "durationSec": 41,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=26824s",
    "kthumb": {
-    "lg": "assets/images/voices/092.webp",
-    "s": "assets/images/voices/s/092.webp",
+    "lg": "assets/images/voices/093.webp",
+    "s": "assets/images/voices/s/093.webp",
     "w": 640,
     "h": 360,
     "sec": 26831,
     "hms": "07:27:11",
-    "sprite": 91,
+    "sprite": 92,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-042",
-   "speechSeq": 93,
+   "speechSeq": 94,
    "group": "floor",
    "kind": "con",
    "role": "다섯 번째 반대 토론",
@@ -6576,7 +6629,7 @@
    "year": "26",
    "headline": "반대토론 5번: 국민이 뽑은 국회의 판단을 존중하고 이후 선거로 심판해야 할 문제",
    "thumb": "none",
-   "coverText": "#93 · 07:32:31 · 화학과 26학번",
+   "coverText": "#94 · 07:32:31 · 화학과 26학번",
    "lines": [
     {
      "type": "summary",
@@ -6588,19 +6641,19 @@
    "durationSec": 72,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=27151s",
    "kthumb": {
-    "lg": "assets/images/voices/093.webp",
-    "s": "assets/images/voices/s/093.webp",
+    "lg": "assets/images/voices/094.webp",
+    "s": "assets/images/voices/s/094.webp",
     "w": 640,
     "h": 360,
     "sec": 27186,
     "hms": "07:33:06",
-    "sprite": 92,
+    "sprite": 93,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-043",
-   "speechSeq": 94,
+   "speechSeq": 95,
    "group": "floor",
    "kind": "pro",
    "role": "여섯 번째 찬성 토론",
@@ -6635,7 +6688,7 @@
    "year": "24",
    "headline": "찬성토론 6번(초단문): 압제를 불살라라, 조희대 탄핵 반대, 끝",
    "thumb": "none",
-   "coverText": "#94 · 07:34:15 · 영어교육과 24학번",
+   "coverText": "#95 · 07:34:15 · 영어교육과 24학번",
    "lines": [
     {
      "type": "summary",
@@ -6647,19 +6700,19 @@
    "durationSec": 12,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=27255s",
    "kthumb": {
-    "lg": "assets/images/voices/094.webp",
-    "s": "assets/images/voices/s/094.webp",
+    "lg": "assets/images/voices/095.webp",
+    "s": "assets/images/voices/s/095.webp",
     "w": 640,
     "h": 360,
     "sec": 27259,
     "hms": "07:34:19",
-    "sprite": 93,
+    "sprite": 94,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-044",
-   "speechSeq": 95,
+   "speechSeq": 96,
    "group": "floor",
    "kind": "pro",
    "role": "일곱 번째 찬성 토론 (의사진행 포함 2회 등단)",
@@ -6693,7 +6746,7 @@
    "dept": "컴퓨터학과",
    "headline": "찬성토론 7번: 절차적 숙의 부족, 대법원의 사법 소극주의 및 법률심 신속 심리 반박",
    "thumb": "none",
-   "coverText": "#95 · 07:38:26 · 컴퓨터학과",
+   "coverText": "#96 · 07:38:26 · 컴퓨터학과",
    "lines": [
     {
      "type": "summary",
@@ -6715,19 +6768,19 @@
    "durationSec": 137,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=27506s",
    "kthumb": {
-    "lg": "assets/images/voices/095.webp",
-    "s": "assets/images/voices/s/095.webp",
+    "lg": "assets/images/voices/096.webp",
+    "s": "assets/images/voices/s/096.webp",
     "w": 640,
     "h": 360,
     "sec": 27602,
     "hms": "07:40:02",
-    "sprite": 94,
+    "sprite": 95,
     "captionMasked": false
    }
   },
   {
    "id": "v-minjae",
-   "speechSeq": 96,
+   "speechSeq": 97,
    "group": "floor",
    "kind": "pro",
    "role": "여덟 번째 찬성 토론",
@@ -6763,7 +6816,7 @@
    "year": "25",
    "quote": "조 대법원장의 부작위를 내란에 동조한 논거라고 했는데, 국회에서 계엄 해제 의결에 참여하지 않은 여권 정당 인사들도 내란 동조로 봐야 하는 것이냐",
    "thumb": "none",
-   "coverText": "#96 · 07:44:27 · 정치외교학과 25학번",
+   "coverText": "#97 · 07:44:27 · 정치외교학과 25학번",
    "lines": [
     {
      "text": "조 대법원장의 부작위를 내란에 동조한 논거라고 했는데, 국회에서 계엄 해제 의결에 참여하지 않은 여권 정당 인사들도 내란 동조로 봐야 하는 것이냐",
@@ -6775,19 +6828,19 @@
    "durationSec": 116,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=27867s",
    "kthumb": {
-    "lg": "assets/images/voices/096.webp",
-    "s": "assets/images/voices/s/096.webp",
+    "lg": "assets/images/voices/097.webp",
+    "s": "assets/images/voices/s/097.webp",
     "w": 640,
     "h": 360,
     "sec": 27966,
     "hms": "07:46:06",
-    "sprite": 95,
+    "sprite": 96,
     "captionMasked": true
    }
   },
   {
    "id": "v-kutv-045",
-   "speechSeq": 97,
+   "speechSeq": 98,
    "group": "floor",
    "kind": "etc",
    "role": "제2안건 의사진행 발언",
@@ -6822,7 +6875,7 @@
    "year": "20",
    "headline": "새벽 3시 21분 기온 2도·응급환자 발생, 찬반 각 2명·발언 1분 제한 요청(2명 제한 조건부 가결)",
    "thumb": "none",
-   "coverText": "#97 · 08:45:56 · 미디어학부 20학번",
+   "coverText": "#98 · 08:45:56 · 미디어학부 20학번",
    "lines": [
     {
      "type": "summary",
@@ -6834,19 +6887,19 @@
    "durationSec": 49,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=31556s",
    "kthumb": {
-    "lg": "assets/images/voices/097.webp",
-    "s": "assets/images/voices/s/097.webp",
+    "lg": "assets/images/voices/098.webp",
+    "s": "assets/images/voices/s/098.webp",
     "w": 640,
     "h": 360,
     "sec": 31567,
     "hms": "08:46:07",
-    "sprite": 96,
+    "sprite": 97,
     "captionMasked": false
    }
   },
   {
    "id": "v-kutv-046",
-   "speechSeq": 98,
+   "speechSeq": 99,
    "group": "floor",
    "kind": "pro",
    "role": "제2안건 첫 번째 찬성 토론",
@@ -6881,7 +6934,7 @@
    "year": "25",
    "headline": "제2안건 찬성 1번: 법리보다 국민이 위에 있다",
    "thumb": "none",
-   "coverText": "#98 · 08:47:30 · 스마트모빌리티학부 25학번",
+   "coverText": "#99 · 08:47:30 · 스마트모빌리티학부 25학번",
    "lines": [
     {
      "type": "summary",
@@ -6893,39 +6946,14 @@
    "durationSec": 39,
    "kutvUrl": "https://www.youtube.com/watch?v=y66tYxay3q0&t=31650s",
    "kthumb": {
-    "lg": "assets/images/voices/098.webp",
-    "s": "assets/images/voices/s/098.webp",
+    "lg": "assets/images/voices/099.webp",
+    "s": "assets/images/voices/s/099.webp",
     "w": 640,
     "h": 360,
     "sec": 31670,
     "hms": "08:47:50",
-    "sprite": 97,
+    "sprite": 98,
     "captionMasked": false
-   }
-  },
-  {
-   "id": "v-i-oh",
-   "kind": "interview",
-   "dept": "국제학부",
-   "year": "26",
-   "quote": "정치와 법(강의)에서 민주주의의 전제 조건 중 하나로 사법부의 독립을 배웠고",
-   "lines": [
-    {
-     "text": "정치와 법(강의)에서 민주주의의 전제 조건 중 하나로 사법부의 독립을 배웠고, 또 삼권분립이 얼마나 중요한지.",
-     "src": "sbs_tool",
-     "type": "quote"
-    }
-   ],
-   "sources": [
-    "sbs_tool"
-   ],
-   "group": "interview",
-   "verification": {
-    "quoteBasis": "기사 원문 대조",
-    "timecodeVerified": false,
-    "timecodeNote": "영상 위치 확인 중",
-    "audioVerified": false,
-    "thumbMatched": false
    }
   },
   {
@@ -6937,31 +6965,6 @@
    "lines": [
     {
      "text": "세 곳이 서로를 견제하면서 존재해야 우리나라가 한쪽으로 편파되지 않고. 하나가 이렇게 무너지게 되면 균형이 안 잡힌다라는 생각이 자연스럽게 들어서.",
-     "src": "sbs_tool",
-     "type": "quote"
-    }
-   ],
-   "sources": [
-    "sbs_tool"
-   ],
-   "group": "interview",
-   "verification": {
-    "quoteBasis": "기사 원문 대조",
-    "timecodeVerified": false,
-    "timecodeNote": "영상 위치 확인 중",
-    "audioVerified": false,
-    "thumbMatched": false
-   }
-  },
-  {
-   "id": "v-i-minji",
-   "kind": "interview",
-   "dept": "언어학과",
-   "year": "24",
-   "quote": "(정치적) 도구로 활용되지 않았으면 좋겠어요",
-   "lines": [
-    {
-     "text": "어떤 정치 성향을 가지고 있든 간에 모두 심각하게 바라보고 있었고. 그런 쪽으로 뭔가 (정치적) 도구로 활용되지 않았으면 좋겠어요.",
      "src": "sbs_tool",
      "type": "quote"
     }
@@ -7029,6 +7032,33 @@
    "lines": []
   },
   {
+   "id": "v-i-jung-me26",
+   "kind": "interview",
+   "group": "interview",
+   "dept": "기계공학과",
+   "year": "26",
+   "role": "현장 인터뷰 · 조선일보",
+   "quote": "내일 오전에 시험이라 어차피 밤새 공부해야 한다. 광장에서 공부하면 졸지 않고 좋지 않겠냐",
+   "lines": [
+    {
+     "type": "quote",
+     "text": "내일 오전에 시험이라 어차피 밤새 공부해야 한다. 광장에서 공부하면 졸지 않고 좋지 않겠냐",
+     "src": "chosun_hotpack"
+    }
+   ],
+   "sources": [
+    "chosun_hotpack"
+   ],
+   "verification": {
+    "quoteBasis": "조선일보 기사 원문 대조",
+    "timecodeVerified": false,
+    "timecodeNote": "기사 인터뷰(영상 없음)",
+    "audioVerified": false,
+    "thumbMatched": false,
+    "thumbNote": "텍스트 인터뷰"
+   }
+  },
+  {
    "id": "v-i-kbs-bio",
    "kind": "interview",
    "group": "interview",
@@ -7062,6 +7092,56 @@
     "audioVerified": false,
     "thumbMatched": false,
     "thumbNote": "다중 장면 뉴스 리포트 썸네일 — 텍스트 중심 표지 사용"
+   }
+  },
+  {
+   "id": "v-i-minji",
+   "kind": "interview",
+   "dept": "언어학과",
+   "year": "24",
+   "quote": "(정치적) 도구로 활용되지 않았으면 좋겠어요",
+   "lines": [
+    {
+     "text": "어떤 정치 성향을 가지고 있든 간에 모두 심각하게 바라보고 있었고. 그런 쪽으로 뭔가 (정치적) 도구로 활용되지 않았으면 좋겠어요.",
+     "src": "sbs_tool",
+     "type": "quote"
+    }
+   ],
+   "sources": [
+    "sbs_tool"
+   ],
+   "group": "interview",
+   "verification": {
+    "quoteBasis": "기사 원문 대조",
+    "timecodeVerified": false,
+    "timecodeNote": "영상 위치 확인 중",
+    "audioVerified": false,
+    "thumbMatched": false
+   }
+  },
+  {
+   "id": "v-i-oh",
+   "kind": "interview",
+   "dept": "국제학부",
+   "year": "26",
+   "quote": "정치와 법(강의)에서 민주주의의 전제 조건 중 하나로 사법부의 독립을 배웠고",
+   "lines": [
+    {
+     "text": "정치와 법(강의)에서 민주주의의 전제 조건 중 하나로 사법부의 독립을 배웠고, 또 삼권분립이 얼마나 중요한지.",
+     "src": "sbs_tool",
+     "type": "quote"
+    }
+   ],
+   "sources": [
+    "sbs_tool"
+   ],
+   "group": "interview",
+   "verification": {
+    "quoteBasis": "기사 원문 대조",
+    "timecodeVerified": false,
+    "timecodeNote": "영상 위치 확인 중",
+    "audioVerified": false,
+    "thumbMatched": false
    }
   },
   {
@@ -7101,59 +7181,6 @@
    }
   },
   {
-   "id": "v-i-jung-me26",
-   "kind": "interview",
-   "group": "interview",
-   "dept": "기계공학과",
-   "year": "26",
-   "role": "현장 인터뷰 · 조선일보",
-   "quote": "내일 오전에 시험이라 어차피 밤새 공부해야 한다. 광장에서 공부하면 졸지 않고 좋지 않겠냐",
-   "lines": [
-    {
-     "type": "quote",
-     "text": "내일 오전에 시험이라 어차피 밤새 공부해야 한다. 광장에서 공부하면 졸지 않고 좋지 않겠냐",
-     "src": "chosun_hotpack"
-    }
-   ],
-   "sources": [
-    "chosun_hotpack"
-   ],
-   "verification": {
-    "quoteBasis": "조선일보 기사 원문 대조",
-    "timecodeVerified": false,
-    "timecodeNote": "기사 인터뷰(영상 없음)",
-    "audioVerified": false,
-    "thumbMatched": false,
-    "thumbNote": "텍스트 인터뷰"
-   }
-  },
-  {
-   "id": "v-vote",
-   "kind": "scene",
-   "who": "학생총회",
-   "role": "표결 결과 발표",
-   "headline": "찬성 2,166표, 반대 9표, 기권 26표",
-   "sources": [
-    "seoul_night",
-    "kutv_live"
-   ],
-   "related": [
-    {
-     "outlet": "Threads @palabasas",
-     "url": "https://www.threads.com/@palabasas/post/DhDx_Xck0SX",
-     "note": "KUTV 화면 19초, 게시자 문구는 이 기록과 무관"
-    }
-   ],
-   "group": "scene",
-   "verification": {
-    "quoteBasis": "기사 원문 대조",
-    "timecodeVerified": false,
-    "timecodeNote": "영상 위치 확인 중",
-    "audioVerified": false,
-    "thumbMatched": false
-   }
-  },
-  {
    "id": "v-i-tvchosun-chair",
    "group": "interview",
    "kind": "interview",
@@ -7188,11 +7215,37 @@
     "thumbMatched": true,
     "thumbNote": "스튜디오 인터뷰 공식 썸네일 일치 확인"
    }
+  },
+  {
+   "id": "v-vote",
+   "kind": "scene",
+   "who": "학생총회",
+   "role": "표결 결과 발표",
+   "headline": "찬성 2,166표, 반대 9표, 기권 26표",
+   "sources": [
+    "seoul_night",
+    "kutv_live"
+   ],
+   "related": [
+    {
+     "outlet": "Threads @palabasas",
+     "url": "https://www.threads.com/@palabasas/post/DhDx_Xck0SX",
+     "note": "KUTV 화면 19초, 게시자 문구는 이 기록과 무관"
+    }
+   ],
+   "group": "scene",
+   "verification": {
+    "quoteBasis": "기사 원문 대조",
+    "timecodeVerified": false,
+    "timecodeNote": "영상 위치 확인 중",
+    "audioVerified": false,
+    "thumbMatched": false
+   }
   }
  ],
  "mosaicSprite": {
   "src": "assets/images/voices/mosaic-sprite.webp",
   "cols": 14,
-  "rows": 7
+  "rows": 8
  }
 }

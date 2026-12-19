@@ -2,10 +2,10 @@
  "asOf": "2026-12-19",
  "reportedTotalSpeakers": 102,
  "summary": {
-  "uniqueFloorSpeakers": 98,
-  "uniqueStudentAgendaProc": 97,
+  "uniqueFloorSpeakers": 99,
+  "uniqueStudentAgendaProc": 98,
   "totalNonChairSpeakingTurns": 114,
-  "remainingVsReported102": 4,
+  "remainingVsReported102": 3,
   "floorWithExternalVideo": 54,
   "floorWithMatchedThumbnail": 52,
   "floorWithTypographicCover": 46,
@@ -13,7 +13,7 @@
   "scenesSeparate": 1,
   "totalRecords": 108,
   "audioVerbatimCompleted": 0,
-  "reconciliationNote": "KUTV 9시간 7분 40초 전체 생중계(3,430 자막 세그먼트, 활성 발언 구간 02:35–07:51 내 60초 이상 자막 공백 0건) 전수 조사 결과, 고유 총회 발언자는 의장 포함 98명(일반 학생·발의·의사진행 97명)이며 중복 등단을 포함한 총 발언 횟수는 114회(사회·성원 보고 28회, 교우 2명, KUTV 리포터 1명 별도)입니다. 보도된 '102명'과의 차이(3명)는 재등단(2회·3회 발언) 또는 사회자·부위원장·교우 게스트를 발언 횟수/인원에 포함해 집계했을 가능성으로 보이며, 가상의 발언자를 임의로 채워 넣지 않고 실제 확인된 고유 발언자만 기록했다."
+  "reconciliationNote": "KUTV 9시간 7분 40초 생중계의 자막 전수 조사와 화면 이름 자막 1초 간격 전수 탐지(2026-12-19)를 거쳐, 고유 총회 발언자는 의장 포함 99명(일반 학생·발의·의사진행 98명)이다. 이 밖에 마이크를 잡은 사람은 총학생회 측 진행자 2명(이 중 1명은 01:35 별도 인사 발언), 졸업생 교우 2명, KUTV 리포터 1명이며 재등단 발언은 같은 사람으로 묶었다. 보도된 '102명'과의 차이는 진행자·교우를 포함한 집계일 가능성이 있으나 확인되지 않았고, 가상의 발언자를 채워 넣지 않았다."
  },
  "dedupAudit": [
   "v-minseo (경제학과 25학번): 총 2회 등단(중복 집계 제외) / 개회 전 자유발언(02:38:44, ZHADu1ERX34) + 찬성토론 1번(06:51:51, mit56sjWdMw) + 서울·뉴스핌·한경·채널A·TV조선 통합",
