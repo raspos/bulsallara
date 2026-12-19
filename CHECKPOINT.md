@@ -121,3 +121,4 @@
 - **사용자 배포 승인 완료 (`2026-12-19`) → `feat/2.0-step1` → `main` 병합 및 `origin/main` 푸시 (GitHub Pages: `https://ku.databrew.co.kr/`)**.
 - `worker/` 및 운영 D1 미변경(게시판 읽기 전용 검수만 수행).
 - **신문 1면 공개 표시 활성화 (`2026-12-19`)**: 사용자 재게시 허락 확인에 따라 5개 언론사 모두 `permissionCleared: true` (`재게시 허락 확인 완료`)로 전환해 `https://ku.databrew.co.kr/` 공개 화면에 지면 이미지 표시 반영.
+- **메뉴·제목 명칭 변경 (`2026-12-19`)**: `고연전 DB`/`고연전 데이터베이스` → **`고연전`**, `입시 탐색기`/`고려대 입시 탐색기` → **`우리 아이 고대 보내기`** (상단 메뉴 `js/site.js`, 메인 허브 `js/pages.js`, `koyonjeon.html`·`admission.html` `<title>`·`og:title`·`<h1>`, 캐시 버전 `?v=20261219v4`).

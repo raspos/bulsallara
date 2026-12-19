@@ -33,8 +33,8 @@
     const kjLine = kjStats ? `정기전(1965–2026) 원자료 기준 ${kjStats.overall.ku}승 ${kjStats.overall.draw}무 ${kjStats.overall.yu}패` : "1965–2026 연도별·종목별 기록";
     if ($("#homeHub")) {
       $("#homeHub").innerHTML = `<div class="cats">
-        <a class="cat" href="admission.html"><span class="k">입시 탐색기</span><div class="t">최근 5개년 서울·세종 입시 데이터</div><p>서울 ${seoulDeptN}개 · 세종 ${sejongDeptN}개 모집단위, ${fmt(AE.records.length)}건 기록, 2028 시행계획 변경사항.</p></a>
-        <a class="cat" href="koyonjeon.html"><span class="k">고연전 DB</span><div class="t">${esc(kjLine)}</div><p>야구·농구·아이스하키·럭비·축구 연도×종목 승패 히트맵과 SPORTS KU 영상.</p></a>
+        <a class="cat" href="admission.html"><span class="k">우리 아이 고대 보내기</span><div class="t">최근 5개년 서울·세종 입시 데이터</div><p>서울 ${seoulDeptN}개 · 세종 ${sejongDeptN}개 모집단위, ${fmt(AE.records.length)}건 기록, 2028 시행계획 변경사항.</p></a>
+        <a class="cat" href="koyonjeon.html"><span class="k">고연전</span><div class="t">${esc(kjLine)}</div><p>야구·농구·아이스하키·럭비·축구 연도×종목 승패 히트맵과 SPORTS KU 영상.</p></a>
         <a class="cat" href="voices.html"><span class="k">102개의 목소리</span><div class="t">그날 밤 단상에 선 학생들의 기록</div><p>실제 총회 발언과 인터뷰를 구분해 집계하고 원 영상으로 연결.</p></a>
       </div>`;
     }
