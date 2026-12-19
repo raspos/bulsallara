@@ -13,12 +13,17 @@
 
   function computeStats(regular) {
     const sorted = regular.slice().sort((a, b) => a.year - b.year);
-    const overall = { ku: 0, draw: 0, yu: 0, cancelledYears: 0, heldYears: 0 };
+    const overall = { ku: 0, draw: 0, yu: 0, cancelledYears: 0, voidYears: 0, heldYears: 0 };
     const bySport = {};
-    SPORTS.forEach((s) => (bySport[s.id] = { ku: 0, draw: 0, yu: 0, cancelled: 0, unverified: 0, maxWin: { n: 0, from: null, to: null }, maxLoss: { n: 0, from: null, to: null }, _cw: 0, _cwf: null, _cl: 0, _clf: null }));
-    const overallStreak = { maxWin: { n: 0, from: null, to: null }, maxLoss: { n: 0, from: null, to: null }, _cw: 0, _cwf: null, _cl: 0, _clf: null };
+    SPORTS.forEach((s) => (bySport[s.id] = { ku: 0, draw: 0, yu: 0, cancelled: 0, unverified: 0, maxWin: { n: 0, from: null, to: null, count: 0 }, maxLoss: { n: 0, from: null, to: null, count: 0 }, _cw: 0, _cwf: null, _cl: 0, _clf: null }));
+    const overallStreak = { maxWin: { n: 0, from: null, to: null, count: 0 }, maxLoss: { n: 0, from: null, to: null, count: 0 }, _cw: 0, _cwf: null, _cl: 0, _clf: null };
     const decades = {};
     const yearSummary = {};
+
+    const bump = (rec, key, n, from, to) => {
+      if (n > rec[key].n) rec[key] = { n, from, to, count: 1 };
+      else if (n === rec[key].n && n > 0) rec[key] = { n, from, to, count: rec[key].count + 1 };
+    };
 
     sorted.forEach((y) => {
       const dec = Math.floor(y.year / 10) * 10;
@@ -41,12 +46,12 @@
         if (m.result === "KU") {
           kw++; st.ku++;
           st._cw++; st._cwf = st._cwf || y.year;
-          if (st._cw > st.maxWin.n) st.maxWin = { n: st._cw, from: st._cwf, to: y.year };
+          bump(st, "maxWin", st._cw, st._cwf, y.year);
           st._cl = 0; st._clf = null;
         } else if (m.result === "YU") {
           yw++; st.yu++;
           st._cl++; st._clf = st._clf || y.year;
-          if (st._cl > st.maxLoss.n) st.maxLoss = { n: st._cl, from: st._clf, to: y.year };
+          bump(st, "maxLoss", st._cl, st._clf, y.year);
           st._cw = 0; st._cwf = null;
         } else if (m.result === "D") {
           dw++; st.draw++;
@@ -55,17 +60,25 @@
         }
       });
 
+      if (y.overallStatus === "void") {
+        overall.voidYears++;
+        decades[dec].cancelled++;
+        yearSummary[y.year] = { result: "X", ku: kw, draw: dw, yu: yw, label: `무효 (${kw}-${yw})` };
+        // 종합 무효 해는 연승/연패 카운트를 끊지 않고 건너뛴다(공식 종합 판정 기준).
+        return;
+      }
+
       if (kw > yw) {
         overall.ku++; decades[dec].ku++;
         yearSummary[y.year] = { result: "KU", ku: kw, draw: dw, yu: yw, label: `고려 승 ${kw}-${yw}${dw ? `-${dw}` : ""}` };
         overallStreak._cw++; overallStreak._cwf = overallStreak._cwf || y.year;
-        if (overallStreak._cw > overallStreak.maxWin.n) overallStreak.maxWin = { n: overallStreak._cw, from: overallStreak._cwf, to: y.year };
+        bump(overallStreak, "maxWin", overallStreak._cw, overallStreak._cwf, y.year);
         overallStreak._cl = 0; overallStreak._clf = null;
       } else if (yw > kw) {
         overall.yu++; decades[dec].yu++;
         yearSummary[y.year] = { result: "YU", ku: kw, draw: dw, yu: yw, label: `연세 승 ${kw}-${yw}${dw ? `-${dw}` : ""}` };
         overallStreak._cl++; overallStreak._clf = overallStreak._clf || y.year;
-        if (overallStreak._cl > overallStreak.maxLoss.n) overallStreak.maxLoss = { n: overallStreak._cl, from: overallStreak._clf, to: y.year };
+        bump(overallStreak, "maxLoss", overallStreak._cl, overallStreak._clf, y.year);
         overallStreak._cw = 0; overallStreak._cwf = null;
       } else {
         overall.draw++; decades[dec].draw++;
@@ -75,8 +88,8 @@
       }
     });
 
-    // Recent 5 held years
-    const recent5 = sorted.filter((y) => y.status === "held").slice(-5);
+    // Recent 5 decided (non-void) held years
+    const recent5 = sorted.filter((y) => y.status === "held" && y.overallStatus !== "void").slice(-5);
     const r5 = { ku: 0, draw: 0, yu: 0, years: recent5.map((y) => y.year) };
     recent5.forEach((y) => {
       const s = yearSummary[y.year].result;
@@ -193,12 +206,13 @@
     const renderStats = () => {
       const ov = stats.overall;
       const r5 = stats.recent5;
+      const fmtStreak = (s) => s.count > 1 ? `${s.from}–${s.to} 등 ${s.count}회` : `${s.from}–${s.to}`;
       $("#kjSummary").innerHTML = `
         <div class="dh-kpis">
-          <div class="dh-kpi"><b class="c-ku">${ov.ku}승 ${ov.draw}무 ${ov.yu}패</b><span>정기전 통산 전적 (원자료 자동 계산)</span><small>1965–2026 · 개최 ${ov.heldYears}회 / 미개최 ${ov.cancelledYears}회</small></div>
+          <div class="dh-kpi"><b class="c-ku">${ov.ku}승 ${ov.draw}무 ${ov.yu}패</b><span>정기전 통산 전적 (원자료 자동 계산)</span><small>1965–2026 · 개최 ${ov.heldYears}회(무효 ${ov.voidYears}) / 미개최 ${ov.cancelledYears}회</small></div>
           <div class="dh-kpi"><b>${r5.ku}승 ${r5.draw}무 ${r5.yu}패</b><span>최근 5회 정기전</span><small>${r5.years[0]}–${r5.years[r5.years.length - 1]}</small></div>
-          <div class="dh-kpi"><b class="c-ku">${stats.overallStreak.maxWin.n}연승</b><span>고려대 최다 종합 연승</span><small>${stats.overallStreak.maxWin.from}–${stats.overallStreak.maxWin.to}</small></div>
-          <div class="dh-kpi"><b class="c-yu">${stats.overallStreak.maxLoss.n}연패</b><span>고려대 최다 종합 연패</span><small>${stats.overallStreak.maxLoss.from}–${stats.overallStreak.maxLoss.to}</small></div>
+          <div class="dh-kpi"><b class="c-ku">${stats.overallStreak.maxWin.n}연승</b><span>고려대 최다 종합 연승</span><small>${fmtStreak(stats.overallStreak.maxWin)}</small></div>
+          <div class="dh-kpi"><b class="c-yu">${stats.overallStreak.maxLoss.n}연패</b><span>고려대 최다 종합 연패</span><small>${fmtStreak(stats.overallStreak.maxLoss)}</small></div>
         </div>
         <div class="dh-grid five">
           ${SPORTS.map((sp) => {
@@ -210,11 +224,11 @@
               <div class="dh-bar" role="img" aria-label="${sp.name} 고려대 ${st.ku}승 무승부 ${st.draw} 연세대 ${st.yu}패">
                 <i class="ku" style="flex:${st.ku / tot}"></i><i class="dr" style="flex:${st.draw / tot}"></i><i class="yu" style="flex:${st.yu / tot}"></i>
               </div>
-              <p class="small muted">최다 연승 ${st.maxWin.n} (${st.maxWin.from}–${st.maxWin.to})<br>최다 연패 ${st.maxLoss.n} (${st.maxLoss.from}–${st.maxLoss.to})<br>취소·미개최 ${st.cancelled}경기</p>
+              <p class="small muted">최다 연승 ${st.maxWin.n} (${fmtStreak(st.maxWin)})<br>최다 연패 ${st.maxLoss.n} (${fmtStreak(st.maxLoss)})<br>취소·미개최 ${st.cancelled}경기</p>
             </div>`;
           }).join("")}
         </div>
-        <p class="small muted" style="margin-top:12px">※ 위 모든 수치는 <code>data/koyonjeon.json</code>의 1965~2026년 원자료에서 실시간 자동 계산한 값이다. 고려대 공식 보도(2025년 기준 21승 11무 20패)와의 무승부 1회 차이는 아래 ‘상충·검증 안내’에서 확인할 수 있다.</p>`;
+        <p class="small muted" style="margin-top:12px">※ 위 모든 수치는 원자료(1965~2026)에서 실시간 자동 계산한 결과이며, 2019년은 2종목 취소로 종합 무효 처리(종목별 3경기는 반영)해 양교 공식 통산(22승 11무 20패)과 일치한다.</p>`;
     };
 
     const renderHeatmap = () => {

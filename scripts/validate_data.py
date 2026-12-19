@@ -92,7 +92,8 @@ if kj:
     if sorted(years) != expected_years:
         err(f"koyonjeon: regular years mismatch (got {len(years)}, expected {len(expected_years)})")
     sports = ["baseball", "basketball", "icehockey", "rugby", "soccer"]
-    ov = {"ku": 0, "draw": 0, "yu": 0, "cancelled_years": 0, "held_years": 0}
+    ov = {"ku": 0, "draw": 0, "yu": 0, "cancelled_years": 0, "void_years": 0, "held_years": 0}
+    ov25 = {"ku": 0, "draw": 0, "yu": 0}
     sp_tot = {sp: {"ku": 0, "draw": 0, "yu": 0, "cancelled": 0, "unverified": 0} for sp in sports}
     bad_results = 0
     for y in reg:
@@ -111,8 +112,9 @@ if kj:
             if m["status"] == "played":
                 if m["ku"] is None or m["yu"] is None:
                     bad_results += 1
+                is_official_halt_draw = (m["result"] == "D" and "중단" in (m.get("note") or ""))
                 exp_r = "KU" if m["ku"] > m["yu"] else "YU" if m["yu"] > m["ku"] else "D"
-                if m["result"] != exp_r:
+                if m["result"] != exp_r and not is_official_halt_draw:
                     bad_results += 1
             if m["result"] == "KU":
                 kw += 1; sp_tot[sp]["ku"] += 1
@@ -124,21 +126,32 @@ if kj:
                 sp_tot[sp]["cancelled"] += 1
             else:
                 sp_tot[sp]["unverified"] += 1
-        if kw > yw: ov["ku"] += 1
-        elif yw > kw: ov["yu"] += 1
-        else: ov["draw"] += 1
+        if y.get("overallStatus") == "void":
+            ov["void_years"] += 1
+            continue
+        if kw > yw:
+            ov["ku"] += 1
+            if y["year"] <= 2025: ov25["ku"] += 1
+        elif yw > kw:
+            ov["yu"] += 1
+            if y["year"] <= 2025: ov25["yu"] += 1
+        else:
+            ov["draw"] += 1
+            if y["year"] <= 2025: ov25["draw"] += 1
     if bad_results:
         err(f"koyonjeon: {bad_results} match result logic mismatches")
-    # Compare 1965-2025 note vs official 21W 11D 20L
+    if (ov25["ku"], ov25["draw"], ov25["yu"]) != (21, 11, 20):
+        err(f"koyonjeon 1965-2025 auto tally {ov25['ku']}W-{ov25['draw']}D-{ov25['yu']}L != expected 21W-11D-20L")
     if (ov["ku"], ov["draw"], ov["yu"]) != (22, 11, 20):
-        warn(f"koyonjeon 1965-2026 auto tally {ov['ku']}W-{ov['draw']}D-{ov['yu']}L differs from press 22W-11D-20L (documented in conflicts[])")
+        err(f"koyonjeon 1965-2026 auto tally {ov['ku']}W-{ov['draw']}D-{ov['yu']}L != expected 22W-11D-20L")
     summary["koyonjeon"] = {
         "regular_years": len(reg),
         "irregular_entries": len(kj.get("irregular", [])),
+        "overall_1965_2025": ov25,
         "overall_1965_2026": ov,
         "by_sport": sp_tot,
     }
-    ok(f"koyonjeon checked: {len(reg)} regular years, {len(kj.get('irregular', []))} irregular entries, tally={ov['ku']}W-{ov['draw']}D-{ov['yu']}L")
+    ok(f"koyonjeon checked: {len(reg)} regular years, {len(kj.get('irregular', []))} irregular entries, tally={ov['ku']}W-{ov['draw']}D-{ov['yu']}L (void={ov['void_years']})")
 
 # 4. voices102.json checks
 v102 = loaded.get("voices102.json")

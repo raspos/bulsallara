@@ -240,7 +240,7 @@ def parse_irregular_table(wt):
 
 def compute_tallies(regular):
     sports = ["baseball", "basketball", "icehockey", "rugby", "soccer"]
-    overall = {"ku": 0, "draw": 0, "yu": 0, "cancelledYears": 0, "heldYears": 0}
+    overall = {"ku": 0, "draw": 0, "yu": 0, "cancelledYears": 0, "voidYears": 0, "heldYears": 0}
     by_sport = {sp: {"ku": 0, "draw": 0, "yu": 0, "cancelled": 0, "unverified": 0} for sp in sports}
     for y in regular:
         if y["status"] != "held":
@@ -265,6 +265,9 @@ def compute_tallies(regular):
                 by_sport[sp]["cancelled"] += 1
             else:
                 by_sport[sp]["unverified"] += 1
+        if y.get("overallStatus") == "void":
+            overall["voidYears"] += 1
+            continue
         if kw > yw:
             overall["ku"] += 1
         elif yw > kw:
@@ -278,6 +281,20 @@ def main():
     wt = open(WT_PATH, encoding="utf-8").read()
     by_year = parse_regular_table(wt)
     irregular = parse_irregular_table(wt)
+
+    # 1986 basketball: halted mid-game, officially recorded as a draw despite 25:21 score
+    if 1986 in by_year:
+        by_year[1986]["matches"]["basketball"].update({
+            "result": "D",
+            "note": "경기 중단으로 공식 무승부 처리 (중단 당시 스코어 25:21)",
+        })
+
+    # 2019 overall: void due to typhoon cancelling rugby & soccer (individual 3 played matches still count per sport)
+    if 2019 in by_year:
+        by_year[2019]["overallStatus"] = "void"
+        by_year[2019]["overallOverrideNote"] = "태풍으로 럭비·축구 2종목이 취소돼 양교 공식 통산 종합 전적에서는 '무효'로 처리(개별 치러진 야구·농구·아이스하키 3경기 기록은 종목별 통산 전적에 반영)."
+        if "yonsei_2019_void" not in by_year[2019]["sourceIds"]:
+            by_year[2019]["sourceIds"].append("yonsei_2019_void")
 
     # Cross-verify 2025 with Korea University official press release (korea.edu bbs 121216)
     if 2025 in by_year:
@@ -408,24 +425,24 @@ def main():
     if 2019 in by_year:
         print("CHECK 2019:", {k: (v["status"], v["ku"], v["yu"], v["result"]) for k, v in by_year[2019]["matches"].items()})
 
-    # Update conflict note transparently to explain 2024 cancelled rugby (2W 2L) vs official tally
+    # Update conflict note transparently to reflect 1986 draw, 2019 void, and 2024 cancelled rugby
     if 2024 in by_year:
-        by_year[2024]["overallOverrideNote"] = "럭비 경기가 중단/취소되어 실제 경기 기준 2승 2패 무승부(위키백과 기준). 고려대 공식 보도(2025년 통산 21승 11무 20패 → 2026년 22승 11무 20패)와는 무승부 수에서 1경기 차이가 있다(1983/1996/2019/2024 취소 경기 산입 기준 상충 확인 필요)."
+        by_year[2024]["overallOverrideNote"] = "럭비 경기가 중단/취소되어 실제 경기 기준 2승 2패 무승부로 집계했다(고려대 공식 보도 2025년 통산 21승 11무 20패 → 2026년 22승 11무 20패와 일치)."
 
     # Check conflicts
     conflicts = []
     if (ov25["ku"], ov25["draw"], ov25["yu"]) != (21, 11, 20):
         conflicts.append({
             "year": "1965~2025 통산 (2026 포함)",
-            "topic": "원자료 자동 합산 통산 전적 vs 고려대 공식 보도(2025) 무승부 1회 차이",
-            "detail": f"원자료(위키백과) 합산: 1965~2025 {ov25['ku']}승 {ov25['draw']}무 {ov25['yu']}패 (2026 포함 {ov26['ku']}승 {ov26['draw']}무 {ov26['yu']}패). 고려대 공식 보도(2025.11.26)는 21승 11무 20패(2026 포함 22승 11무 20패)로 무승부 1회 차이가 있다. 2019년(2경기 취소, 1승 2패) 및 2024년(럭비 취소, 2승 2패) 등 취소 경기 포함 연도의 무승부 산정 기준 차이로 추정되며 추가 아카이브 확인이 필요하다.",
+            "topic": "원자료 자동 합산 통산 전적 vs 고려대 공식 보도(2025) 차이",
+            "detail": f"원자료 합산: 1965~2025 {ov25['ku']}승 {ov25['draw']}무 {ov25['yu']}패 (2026 포함 {ov26['ku']}승 {ov26['draw']}무 {ov26['yu']}패). 고려대 공식 보도(2025.11.26)는 21승 11무 20패(2026 포함 22승 11무 20패).",
             "sourceIds": ["ku_official_2025", "wiki_koyonjeon"],
         })
     conflicts.append({
-        "year": "농구 무승부(1965~2025)",
-        "topic": "위키백과 농구 표 합계 행(5무) vs 개별 연도 행(4무) 불일치",
-        "detail": "위키백과 요약 행에는 농구 '25고 5무 23연'으로 적혀 있으나, 개별 연도 행 전수 합산 시 1969·1977·1979·2016년 4회 무승부 및 고려대 26승 4무 23패로 계산된다. 본 DB는 원자료 행에서 자동 계산한 수치를 사용한다.",
-        "sourceIds": ["wiki_koyonjeon"],
+        "year": "1986년 농구 · 2019년 종합",
+        "topic": "특수 판정(중단 무승부 · 2종목 취소 종합 무효) 반영 기준",
+        "detail": "1986년 농구는 경기 중단 당시 스코어가 25:21이었으나 양교 공식 기록에서 무승부로 처리돼 본 DB도 무승부(D)로 반영했다(종합 1승 2무 2패 연세대 승). 2019년은 태풍으로 럭비·축구 2종목이 취소돼 종합 전적에서는 '무효' 처리하고(고려대·연세대 공식 통산 1965~2026 22승 11무 20패와 일치), 실제 치른 야구·농구·아이스하키 3경기는 종목별 전적에 반영했다.",
+        "sourceIds": ["wiki_koyonjeon", "yonsei_2019_void", "ku_official_2025"],
     })
     conflicts.append({
         "year": "1925~1964 비정기전 포함 여부",
@@ -436,12 +453,13 @@ def main():
     conflicts.append({
         "year": "우천·태풍·서스펜디드 경기 판정",
         "topic": "취소 경기 포함 연도의 종합 승패 및 주최 명칭",
-        "detail": "2019년(럭비·축구 취소) 및 2024년(럭비 취소) 등 일부 경기가 취소된 해는 실제 치러진 경기의 승·패 수만으로 계산했다. 짝수 해는 고려대 주최('고연전'), 홀수 해는 연세대 주최('연고전')가 관례다.",
-        "sourceIds": ["wiki_koyonjeon"],
+        "detail": "2019년(럭비·축구 취소 → 종합 무효) 및 2024년(럭비 취소 → 2승 2패 무승부)처럼 일부 경기가 취소된 해는 양교 공식 통산 기준과 대조해 비고란에 명시했다. 짝수 해는 고려대 주최('고연전'), 홀수 해는 연세대 주최('연고전')가 관례다.",
+        "sourceIds": ["wiki_koyonjeon", "yonsei_2019_void"],
     })
 
     sources = {
         "wiki_koyonjeon": {"outlet": "위키백과", "title": "고려대학교–연세대학교 정기전 (역대 전적 1946~2025)", "date": f"{AS_OF} 열람", "url": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EA%B5%90%E2%80%93%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90_%EC%A0%95%EA%B8%B0%EC%A0%84"},
+        "yonsei_2019_void": {"outlet": "연세대학교 공식 보도자료", "title": "역대 정기전 전적 표기(2019년 무효 처리 기준)", "date": "2024-09-23 확인", "url": "https://www.yonsei.ac.kr/sc/intro/pressrel.jsp?mode=view&article_no=238656&board_wrapper=%2Fsc%2Fintro%2Fpressrel.jsp&pager.offset=0&board_no=41"},
         "ku_official_2025": {"outlet": "고려대학교(고대투데이)", "title": "우리 모두, 정말 자랑스러웠어! 60번째 맞은 정기고연전, 3:2 종합우승", "date": "2025-11-26", "url": "https://www.korea.edu/bbs/ko/44/121216/artclView.do"},
         "kunews_2026_photo": {"outlet": "고대신문", "title": "치열했던 이틀, 가을의 주인공은 고려대 (사진기획)", "date": "2026-10-03", "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51553"},
         "kunews_2026_basket": {"outlet": "고대신문", "title": "[속보] 고연전 농구 연세대에 69-53 승리", "date": "2026-10-02", "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51518"},
@@ -464,10 +482,10 @@ def main():
         {"year": "1946–1964", "title": "비정기 친선 대항전 시기", "text": "해방 이후 농구·축구·야구·럭비 종목에서 비정기적으로 대항전이 이어졌다(한국전쟁기 중단).", "sourceIds": ["wiki_koyonjeon"]},
         {"year": "1965", "title": "5개 종목 정기 고연전 체제 확립", "text": "야구·농구·아이스하키(빙구)·럭비·축구 5개 종목의 정기 대항전이 본격적으로 정착했다. 공식 통산 전적은 이 해를 원년으로 삼는다.", "sourceIds": ["wiki_koyonjeon", "ku_official_2025"]},
         {"year": "1972·1975·1980·1996", "title": "사회·학내 사정으로 인한 미개최", "text": "계엄·휴교·학내 사태 등으로 정기전이 열리지 못한 해가 있었다. 본 DB에서는 무승부가 아닌 '미개최'로 구분한다.", "sourceIds": ["wiki_koyonjeon"]},
-        {"year": "2014", "title": "사상 첫 전승을 향한 4승 1패", "text": "야구·농구·빙구·럭비를 모두 이기고 축구만 아쉽게 내주며 4승 1패로 종합 우승을 거뒀다.", "sourceIds": ["wiki_koyonjeon"]},
+        {"year": "2014", "title": "사상 최초 5전 전승 (5승 0패)", "text": "야구(6-3)·농구(61-58)·아이스하키(3-2)·럭비(33-23)·축구(2-0) 5개 종목을 모두 이기며 정기 고연전 사상 최초의 5전 전승을 기록했다.", "sourceIds": ["wiki_koyonjeon"]},
         {"year": "2020–2021", "title": "코로나19로 오프라인 정기전 취소", "text": "감염병 확산으로 2년 연속 오프라인 정기전이 취소됐고 일부 사이버 교류전으로 대체됐다.", "sourceIds": ["wiki_koyonjeon"]},
         {"year": "2025", "title": "60주년 정기 고연전, 3승 2패 종합 우승", "text": "연세대 주최로 잠실·목동·고양에서 열린 60주년 정기전에서 야구·농구·럭비 승리로 종합 우승을 거두며 공식 보도 기준 통산 전적 우세(21승 11무 20패)를 회복했다.", "sourceIds": ["ku_official_2025"]},
-        {"year": "2026", "title": "3승 2패 종합 우승, 최근 5년 무패 흐름", "text": "10월 2~3일 열린 정기전에서 야구(2-0)·농구(69-53)·럭비(35-11)를 이기며 3승 2패로 종합 우승을 확정했다. 공식 보도 기준 통산 22승 11무 20패(원자료 개별 행 합산 22승 12무 20패 — 상충 안내 참조).", "sourceIds": ["kunews_2026_basket", "kunews_2026_soccer", "kunews_2026_rugby", "ku_2026_baseball"]},
+        {"year": "2026", "title": "3승 2패 종합 우승, 통산 22승 11무 20패", "text": "10월 2~3일 열린 정기전에서 야구(2-0)·농구(69-53)·럭비(35-11)를 이기며 3승 2패로 종합 우승을 확정했다.", "sourceIds": ["kunews_2026_basket", "kunews_2026_soccer", "kunews_2026_rugby", "ku_2026_baseball"]},
     ]
 
     classics = [
