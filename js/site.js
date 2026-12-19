@@ -39,7 +39,7 @@
           <li>모교와 후배를 응원합니다 — <a href="https://www.kuaa.or.kr/member/service/payment1.do" target="_blank" rel="noopener">교우회비 납부</a> · <a href="https://give.korea.ac.kr/sites/give/index.do" target="_blank" rel="noopener">고려대학교 발전기금</a> (이 사이트는 돈을 받지 않는다)</li>
         </ul>
         <p><a href="about.html">이 사이트에 대하여</a> · 데이터 기준 2026년 12월 19일</p>
-        <p class="made">만든 곳 <a href="https://databrew.co.kr" target="_blank" rel="noopener">databrew</a></p>
+        <p class="made">만든 곳 <a href="https://databrew.co.kr" target="_blank" rel="noopener">databrew</a><span class="pv" hidden> · 방문 <b data-pv></b>회</span></p>
       </div></footer>
       <div class="detail" id="detail" role="dialog" aria-modal="true"><div class="bar"><span id="detailKind"></span><div><button id="detailShare">링크 복사</button> <button id="detailClose">닫기</button></div></div><div class="body" id="detailBody"></div></div>
       <div class="toast" id="toast" role="status"></div>`);
