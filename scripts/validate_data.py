@@ -153,9 +153,14 @@ if kj:
     }
     ok(f"koyonjeon checked: {len(reg)} regular years, {len(kj.get('irregular', []))} irregular entries, tally={ov['ku']}W-{ov['draw']}D-{ov['yu']}L (void={ov['void_years']})")
 
-# 4. voices102.json checks
+# 4. voices102.json & voices_unverified.json checks (thumbnails, OG, detail pages)
 v102 = loaded.get("voices102.json")
+v_unver = loaded.get("voices_unverified.json")
+src_keys = set((loaded.get("sources.json") or {}).get("sources", {}).keys())
+if not v_unver:
+    err("voices_unverified.json missing")
 if v102:
+    from PIL import Image
     vs = v102.get("voices", [])
     ids = [v["id"] for v in vs]
     if len(ids) != len(set(ids)):
@@ -163,19 +168,79 @@ if v102:
     bad_grp = [v["id"] for v in vs if v.get("group") not in ("floor", "interview", "scene")]
     if bad_grp:
         err(f"voices102: invalid group on {bad_grp}")
+    seen_thumbs = {}
+    bad_thumb = 0
+    bad_pages = 0
+    bad_src_ref = 0
+    for v in vs:
+        vid_id = v["id"]
+        # Enforce zero repeated y66tYxay3q0 thumbnails
+        if v.get("kutv"):
+            tf = v["kutv"].get("thumbFrom")
+            if tf == "y66tYxay3q0":
+                err(f"voices102: {vid_id} uses prohibited y66tYxay3q0 common thumbnail")
+                bad_thumb += 1
+            if not tf and v["kutv"].get("thumb") != "none":
+                err(f"voices102: {vid_id} KUTV entry missing thumbFrom or thumb='none'")
+                bad_thumb += 1
+            if tf:
+                if not v["kutv"].get("thumbMatched"):
+                    err(f"voices102: {vid_id} has thumbFrom={tf} without thumbMatched=true")
+                    bad_thumb += 1
+                if tf in seen_thumbs:
+                    err(f"voices102: duplicate matched thumbnail {tf} on {seen_thumbs[tf]} and {vid_id}")
+                    bad_thumb += 1
+                seen_thumbs[tf] = vid_id
+        elif v.get("video"):
+            if v["video"].get("thumb") != "none":
+                vid_yt = v["video"].get("id")
+                if not v["video"].get("thumbMatched"):
+                    err(f"voices102: {vid_id} video {vid_yt} missing thumbMatched=true or thumb='none'")
+                    bad_thumb += 1
+                if vid_yt in seen_thumbs:
+                    err(f"voices102: duplicate matched thumbnail {vid_yt} on {seen_thumbs[vid_yt]} and {vid_id}")
+                    bad_thumb += 1
+                seen_thumbs[vid_yt] = vid_id
+        # Verify static detail page + matching OG image (1200x630)
+        dp = ROOT / "voices" / f"{vid_id}.html"
+        ogp = ROOT / "assets" / "og" / "voices" / f"{vid_id}.jpg"
+        exp_og = f"https://ku.databrew.co.kr/assets/og/voices/{vid_id}.jpg"
+        if not dp.is_file():
+            err(f"voices102: missing detail page {dp}")
+            bad_pages += 1
+        elif exp_og not in dp.read_text(encoding="utf-8"):
+            err(f"voices102: {dp} missing expected og:image {exp_og}")
+            bad_pages += 1
+        if not ogp.is_file():
+            err(f"voices102: missing OG image {ogp}")
+            bad_pages += 1
+        else:
+            with Image.open(ogp) as im:
+                if im.size != (1200, 630):
+                    err(f"voices102: OG image {ogp} size {im.size} != (1200, 630)")
+                    bad_pages += 1
+        for sid in v.get("sources", []):
+            if sid not in src_keys:
+                err(f"voices102: {vid_id} missing sourceId '{sid}' in sources.json")
+                bad_src_ref += 1
+
     floor = [v for v in vs if v.get("group") == "floor"]
     floor_vid = [v for v in floor if v.get("kutv") or v.get("video") or v.get("threads")]
+    floor_matched = [v for v in floor if v.get("verification", {}).get("thumbMatched")]
     interviews = [v for v in vs if v.get("group") == "interview"]
     scenes = [v for v in vs if v.get("group") == "scene"]
     summary["voices102"] = {
         "total_cards": len(vs),
         "floor": len(floor),
         "floor_with_video": len(floor_vid),
+        "floor_thumb_matched": len(floor_matched),
+        "unique_matched_thumbs": len(seen_thumbs),
         "interviews": len(interviews),
         "interviews_with_video": sum(1 for v in interviews if v.get("video") or v.get("kutv") or v.get("threads")),
         "scenes": len(scenes),
     }
-    ok(f"voices102 checked: total={len(vs)}, floor={len(floor)} (video={len(floor_vid)}), interview={len(interviews)}, scene={len(scenes)}")
+    if not (bad_thumb or bad_pages or bad_src_ref):
+        ok(f"voices102 checked: total={len(vs)}, floor={len(floor)} (video={len(floor_vid)}, matched={len(floor_matched)}), unique_thumbs={len(seen_thumbs)}, interview={len(interviews)}, scene={len(scenes)}, detail_pages+OG=OK")
 
 # 5. history.json vs chronicle.json consistency (2011 & 2016)
 hist = loaded.get("history.json")

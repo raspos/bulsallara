@@ -22,7 +22,8 @@
     await load(["sources", "assembly", "voices102", "scenes", "news", "history", "rankings", "admissions", "admissions_explorer", "koyonjeon"]);
     $("#homeNums").innerHTML = numsHTML(false) + `<a class="more" href="assembly.html">그날의 숫자와 시간 전체 보기</a>`;
     if (window.FRONTPAGES && $("#homeFrontpages")) await window.FRONTPAGES.render("#homeFrontpages");
-    $("#homeClips").innerHTML = `<div class="vgrid home">${pick(D.voices102.voices, D.voices102.home).map((v) => voiceCard(v, { short: true })).join("")}</div><a class="more" href="voices.html">102개의 목소리 전체 보기</a>`;
+    const homeCard = window.VOICES_ARCHIVE ? (v) => window.VOICES_ARCHIVE.voiceCard(v, { short: true }) : (v) => voiceCard(v, { short: true });
+    $("#homeClips").innerHTML = `<div class="v-doc-grid home-grid">${pick(D.voices102.voices, D.voices102.home).map(homeCard).join("")}</div><a class="more" href="voices.html">102개의 목소리 전체 보기</a>`;
     $("#homeScenes").innerHTML = `<div class="scenes">${pick(D.scenes.scenes, ["s-cold", "s-count", "s-pass"]).map(sceneHTML).join("")}</div><a class="more" href="assembly.html#scenes">장면 더 보기</a>`;
     $("#homeNews").innerHTML = newsRows(D.news.items.slice(0, 5)) + `<a class="more" href="today.html">고려대 TODAY</a>`;
     const r = D.rankings.headline;
@@ -136,6 +137,10 @@
     try { if (navigator.share) await navigator.share({ title: "102개의 목소리", url }); else { await navigator.clipboard.writeText(url); toast("링크를 복사했다"); } } catch (_) {}
   });
   async function voices() {
+    if (window.VOICES_ARCHIVE) {
+      await window.VOICES_ARCHIVE.initArchive();
+      return;
+    }
     await load(["sources", "voices102"]);
     const V = D.voices102;
     let kind = "all", q = "";
@@ -236,11 +241,15 @@
     $("#abTasks").innerHTML = `<details class="fold"><summary>아직 확인하지 못한 것 (${D.tasks.tasks.length}건)</summary><div class="fold-body"><ul>${D.tasks.tasks.map((t) => `<li><b>${esc(t.area)}</b> ${esc(t.item)} <span class="muted">— ${esc(t.why)}</span></li>`).join("")}</ul></div></details>`;
   }
 
+  async function voiceDetail() {
+    if (window.VOICES_ARCHIVE) await window.VOICES_ARCHIVE.initDetail();
+  }
+
   /* ---------- 고연전 DB ---------- */
   async function koyonjeon() {
     if (window.KOYONJEON_DB) await window.KOYONJEON_DB.init();
   }
 
-  const R = { home, assembly, voices, history: historyPage, today, admission, koyonjeon, support, about };
+  const R = { home, assembly, voices, "voice-detail": voiceDetail, history: historyPage, today, admission, koyonjeon, support, about };
   (R[page] || (async () => {}))().catch((e) => { console.error(e); const m = document.querySelector("main"); m && m.insertAdjacentHTML("afterbegin", `<p class="notice wrap">데이터를 불러오지 못했다. 웹 서버로 열어야 한다.</p>`); }).finally(() => document.dispatchEvent(new Event("site:ready")));
 })();

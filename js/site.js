@@ -16,19 +16,20 @@
   const fmt = (n) => Number(n).toLocaleString("ko-KR");
   const D = {};
   const page = document.body.dataset.page || "home";
+  const ROOT = document.body.dataset.root || "";
 
   function shell() {
-    const nav = NAV.map(([k, l, h, c]) => `<a href="${h}" class="${c || ""}" ${k === page ? 'aria-current="page"' : ""}>${l}</a>`).join("");
+    const nav = NAV.map(([k, l, h, c]) => `<a href="${ROOT}${h}" class="${c || ""}" ${k === page || (k === "voices" && page === "voice-detail") ? 'aria-current="page"' : ""}>${l}</a>`).join("");
     document.body.insertAdjacentHTML("afterbegin", `
       <header class="mast"><div class="mast-in">
-        <a class="logo" href="index.html"><b>압제를 불살라라</b><small>한 졸업생이 고려대학교에 바치는 헌사</small></a>
+        <a class="logo" href="${ROOT}index.html"><b>압제를 불살라라</b><small>한 졸업생이 고려대학교에 바치는 헌사</small></a>
         <nav class="nav" aria-label="주 메뉴">${nav}</nav>
         <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drawer">메뉴</button>
       </div></header>
       <nav class="drawer" id="drawer" aria-label="전체 메뉴">
-        <div class="top"><a class="logo" href="index.html"><b>압제를 불살라라</b></a><button class="menu-btn" id="menuClose">닫기</button></div>
-        ${NAV.map(([k, l, h, c]) => `<a class="item ${c || ""}" href="${h}">${l}</a>`).join("")}
-        <a class="item" href="about.html" style="font-size:18px;font-weight:700">이 사이트에 대하여</a>
+        <div class="top"><a class="logo" href="${ROOT}index.html"><b>압제를 불살라라</b></a><button class="menu-btn" id="menuClose">닫기</button></div>
+        ${NAV.map(([k, l, h, c]) => `<a class="item ${c || ""}" href="${ROOT}${h}">${l}</a>`).join("")}
+        <a class="item" href="${ROOT}about.html" style="font-size:18px;font-weight:700">이 사이트에 대하여</a>
       </nav>`);
     document.body.insertAdjacentHTML("beforeend", `
       <footer><div class="wrap">
@@ -39,7 +40,7 @@
           <li>발언자는 학과·학번으로 적는다. 실명은 공개 기록과 본인 동의 범위에서만 쓴다. 정정·삭제 요청은 안암광장 신고 기능으로 받는다.</li>
           <li>모교와 후배를 응원합니다 — <a href="https://www.kuaa.or.kr/member/service/payment1.do" target="_blank" rel="noopener">교우회비 납부</a> · <a href="https://give.korea.ac.kr/sites/give/index.do" target="_blank" rel="noopener">고려대학교 발전기금</a> (이 사이트는 돈을 받지 않는다)</li>
         </ul>
-        <p><a href="about.html">이 사이트에 대하여</a> · 데이터 기준 2026년 12월 19일</p>
+        <p><a href="${ROOT}about.html">이 사이트에 대하여</a> · 데이터 기준 2026년 12월 19일</p>
         <p class="made">만든 곳 <a href="https://databrew.co.kr" target="_blank" rel="noopener">databrew</a><span class="pv" hidden> · 방문 <b data-pv></b>회</span></p>
       </div></footer>
       <div class="detail" id="detail" role="dialog" aria-modal="true"><div class="bar"><span id="detailKind"></span><div><button id="detailShare">링크 복사</button> <button id="detailClose">닫기</button></div></div><div class="body" id="detailBody"></div></div>
@@ -56,7 +57,7 @@
   function closeDetail() { if (!$("#detail").classList.contains("open")) return; $("#detail").classList.remove("open"); document.body.style.overflow = ""; if (location.hash.startsWith("#/")) history.replaceState(null, "", location.pathname + location.search); }
 
   async function load(names) {
-    await Promise.all(names.filter((n) => !D[n]).map((n) => fetch(`data/${n}.json`).then((r) => { if (!r.ok) throw new Error(n); return r.json(); }).then((j) => (D[n] = j))));
+    await Promise.all(names.filter((n) => !D[n]).map((n) => fetch(`${ROOT}data/${n}.json`).then((r) => { if (!r.ok) throw new Error(n); return r.json(); }).then((j) => (D[n] = j))));
     return D;
   }
 
@@ -70,10 +71,16 @@
 
   // 유튜브: 누르면 불러오는 가벼운 플레이어
   function frame(v) {
-    const bg = v.thumb === "none" ? "" : `background-image:url(https://i.ytimg.com/vi/${esc(v.thumbFrom || v.id)}/hqdefault.jpg)`;
+    if (v.thumb === "none") {
+      const k = v.coverKind ? `<span class="vdc-kind">${esc(v.coverKind)}</span>` : "";
+      const q = v.coverQuote ? `<span class="vdc-quote">${esc(v.coverQuote)}</span>` : (v.coverText ? `<span class="vdc-quote">${esc(v.coverText)}</span>` : "");
+      const w = v.coverWho ? `<span class="vdc-who">${esc(v.coverWho)}</span>` : `<span class="vdc-who">${esc(v.outlet || "")}</span>`;
+      const meta = v.coverSub ? `<span class="vdc-meta">${esc(v.coverSub)}</span>` : "";
+      return `<div class="frame" data-yt="${esc(v.id)}" data-start="${v.start || 0}" data-end="${v.end || ""}"><button type="button" class="lite plain v-doc-cover" aria-label="영상 재생"><span class="vdc-in">${k}${q}${w}${meta}</span><span class="vdc-play">▶ 재생</span></button></div>`;
+    }
+    const bg = `background-image:url(https://i.ytimg.com/vi/${esc(v.thumbFrom || v.id)}/hqdefault.jpg)`;
     const cap = v.cap ? `<span class="cap">${esc(v.cap)}${v.capSub ? `<small>${esc(v.capSub)}</small>` : ""}</span>` : "";
-    const cover = v.thumb === "none" ? `<span class="cover">${esc(v.outlet)}<br><b>${esc(v.coverText || "")}</b></span>` : "";
-    return `<div class="frame" data-yt="${esc(v.id)}" data-start="${v.start || 0}" data-end="${v.end || ""}"><button class="lite ${v.thumb === "none" ? "plain" : ""}" style="${bg}" aria-label="영상 재생">${cover}<span class="pl"></span>${cap}</button></div>`;
+    return `<div class="frame" data-yt="${esc(v.id)}" data-start="${v.start || 0}" data-end="${v.end || ""}"><button type="button" class="lite" style="${bg}" aria-label="영상 재생"><span class="pl"></span>${cap}</button></div>`;
   }
   // 스레드: 누르면 공식 임베드를 불러온다(자동으로 불러오지 않음)
   function threadsFrame(t) {
@@ -115,6 +122,6 @@
   function copyLink(u) {
     (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => toast("링크를 복사했다"), () => prompt("링크", u));
   }
-  window.SITE = { D, $, esc, fmt, load, srcFold, frame, threadsFrame, credit, clipCard, toast, openDetail, closeDetail, copyLink, page };
+  window.SITE = { D, $, esc, fmt, load, srcFold, frame, threadsFrame, credit, clipCard, toast, openDetail, closeDetail, copyLink, page, ROOT };
   shell();
 })();

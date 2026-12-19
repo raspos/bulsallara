@@ -123,3 +123,22 @@
 - **신문 1면 공개 표시 활성화 (`2026-12-19`)**: 사용자 재게시 허락 확인에 따라 5개 언론사 모두 `permissionCleared: true` (`재게시 허락 확인 완료`)로 전환해 `https://ku.databrew.co.kr/` 공개 화면에 지면 이미지 표시 반영.
 - **메뉴·제목 명칭 변경 (`2026-12-19`)**: `고연전 DB`/`고연전 데이터베이스` → **`고연전`**, `입시 탐색기`/`고려대 입시 탐색기` → **`우리 아이 고대 보내기`** (상단 메뉴 `js/site.js`, 메인 허브 `js/pages.js`, `koyonjeon.html`·`admission.html` `<title>`·`og:title`·`<h1>`, 캐시 버전 `?v=20261219v4`).
 - **학과 계열 공식 링크 보강 (`2026-12-19`)**: `data/admissions.json` `fields` 9개 계열(10개 링크) → **12개 계열 · HTTP 200 검증 완료 82개 링크**(서울 19개 단과대학·학부 + 법학전문대학원, 세종 6개 단과대학·학부 + 입학처).
+- **「102개의 목소리」 콘텐츠·썸네일·다큐멘터리 아카이브 전면 고도화 (`feat/voices102-v2`, 로컬 완료 · 배포 전)**:
+  - 다른 신규 메뉴·기능 추가 없음(`css/style.css` `dc22f13` 대비 **0줄 변경**, `NAV` 메뉴 무변경).
+  - **전수 조사 및 보강** ([update_voices102.py](scripts/update_voices102.py)):
+    - 기존 25카드(총회 18 / 영상 16 / 인터뷰 6 / 장면 1) → **61카드**(고유 총회 발언자 **52명**, 영상/SNS 확보 **49건**, 발언자 일치 개별 썸네일 **43건** + 인터뷰 1건 = **44건**, 현장 인터뷰 **8건** · 현장 장면 **1건** 별도 분류).
+    - **공통 KUTV 생중계(`y66tYxay3q0`) 썸네일 반복 사용 0건**. 썸네일 미확보 7건(`v-jhpark`, `v-con2`, `v-closure`, `v-daehwan`, `v-beomyoung`, `v-ryu`, `v-i-kbs-bio`)은 AI 얼굴·타인 사진 없이 텍스트 중심 다큐멘터리 표지로 대체.
+    - 전 카드 인용문 `type: "quote"`(`직접 인용`) vs `"summary"`(`기사 요약`) 명시, AI 해설 배제, 실명 비노출(`재학생 (학과·학번 확인 중)`).
+    - 미확인 자료·중복 점검 목록을 `data/voices_unverified.json`으로 분리 관리(남은 발언자 약 50명, 학과·학번 및 음성 대조 대기 27건, 영상 위치 확인 중 3건, SNS 수동 탐색 2건, 중복 판정 6건).
+  - **다큐멘터리 아카이브 UX/UI** (`css/voices.css`, `js/voices-archive.js`, `voices.html`, `index.html`):
+    - 보도 102명 vs 확보 고유 발언자(52명)·영상(49건)·별도 분류(9건) 4분할 자동 집계 바.
+    - 대표 발언 8선 대형 히어로 카드 + 전환 탭.
+    - 키워드 검색, 학과 선택(`<select>`), `영상 있는 발언만` 토글, `대표·핵심순` / `실제 발언 순서 (KUTV 시각 기준)` 정렬, 발언 종류 칩(`전체 61`, `자유발언 43`, `찬성 토론 2`, `반대 토론 4`, `의장 1`, `안건 설명 1`, `기타 발언 1`, `현장 인터뷰 8`, `현장 장면 1`).
+    - 발언 전문·관련 영상·출처·미확인 목록 기본 접힘(`<details class="fold">`).
+  - **개별 상세 페이지 & 공유 OG 이미지** ([build_voice_pages.py](scripts/build_voice_pages.py)):
+    - `voices/<id>.html` **61개** + 타이포그래피 기반 `assets/og/voices/<id>.jpg` (`1200×630`) **61장** 생성 및 `sitemap.xml` 반영(기존 URL `<lastmod>` 보존).
+    - 개별 페이지마다 정적 `og:image`/`og:title`/`twitter:card`/`canonical`, `공유 링크 복사`, 이전·다음 발언 이동, `../` 상대 경로 지원(`js/site.js` `ROOT`).
+  - **검증 결과**:
+    - `scripts/validate_data.py`: **0 errors, 0 warnings** (`unique_thumbs=44`, `detail_pages+OG=OK`, `y66tYxay3q0` 공통 썸네일 0건, `ANAM 1905` 0건, `css/style.css` 0줄 변경).
+    - `research/qa_voices_v2.py`: **11 checks, 0 failed** (PC `1024px`·`1280px` / 모바일 `375px` / `prefers-reduced-motion: reduce`, 필터·검색·학과·정렬·임베드 마운트·상세 페이지·OG 메타·기본 접힘 확인, 캡처 6장 육안 검수 완료).
+  - **브랜치·배포 상태**: `feat/voices102-v2` 로컬 커밋(**`git push`·`main` 병합·운영 배포 전, 사용자 승인 대기**).

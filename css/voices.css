@@ -1,0 +1,417 @@
+/* 「102개의 목소리」 다큐멘터리 아카이브 전용 스타일 (css/style.css 무변경) */
+
+/* 통계 바: 보도된 102명 vs 확보 고유 발언자 vs 영상 vs 별도 분류 */
+.v-stats{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
+  border-top:3px solid var(--ivory);
+  border-bottom:1px solid var(--line-inv);
+  padding:20px 0 22px;
+  margin-bottom:28px;
+}
+@media(min-width:860px){.v-stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}}
+.v-stat b{
+  display:block;
+  font-weight:900;
+  font-size:clamp(34px,7vw,54px);
+  line-height:1;
+  letter-spacing:-.04em;
+  color:var(--ivory);
+}
+.v-stat.hl b{color:#f2b6aa}
+.v-stat.gold b{color:#e2c07e}
+.v-stat span{display:block;margin-top:8px;font-size:14px;font-weight:800;color:var(--ivory)}
+.v-stat small{display:block;margin-top:2px;font-size:12px;opacity:.68;line-height:1.45}
+
+/* 텍스트 중심 다큐멘터리 커버 (개별 썸네일 미확보 시 사용 · AI 얼굴/타인 사진 미사용) */
+.frame .lite.v-doc-cover{
+  width:100%;
+  height:100%;
+  padding:16px 18px;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(155,27,42,.38), transparent 55%),
+    linear-gradient(155deg, #24090c 0%, #3a1014 60%, #1b0608 100%);
+  border-left:5px solid var(--crimson);
+  color:var(--ivory);
+  text-align:left;
+  align-items:flex-end;
+  justify-content:space-between;
+  flex-direction:column;
+  gap:8px;
+}
+.vdc-in{display:flex;flex-direction:column;gap:6px;width:100%;min-width:0}
+.vdc-kind{font-size:11px;font-weight:800;letter-spacing:.04em;color:#e2c07e}
+.vdc-quote{
+  font-family:var(--f-serif);
+  font-weight:700;
+  font-size:clamp(14px,2vw,17px);
+  line-height:1.4;
+  color:var(--ivory);
+  display:-webkit-box;
+  -webkit-line-clamp:3;
+  -webkit-box-orient:vertical;
+  overflow:hidden;
+}
+.vdc-who{font-size:12px;font-weight:800;color:#f2b6aa}
+.vdc-meta{font-size:11px;opacity:.72}
+.vdc-play{
+  align-self:flex-start;
+  font-size:12px;
+  font-weight:800;
+  padding:4px 10px;
+  border:1px solid rgba(241,235,223,.45);
+  background:rgba(155,27,42,.82);
+  color:var(--ivory);
+}
+.v-text-cover{
+  aspect-ratio:16/9;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  padding:16px 18px;
+  background:
+    linear-gradient(160deg, #24090c 0%, #361015 100%);
+  border:1px solid var(--line-inv);
+  border-left:5px solid #8d7f78;
+  color:var(--ivory);
+}
+.v-text-cover .vdc-play{background:transparent;border-color:var(--line-inv);opacity:.8}
+
+/* 대표 발언 대형 카드 (Hero) */
+.v-hero-wrap{margin-bottom:34px}
+.v-hero-kicker{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:10px;
+  margin-bottom:12px;
+}
+.v-hero-kicker span{font-size:12px;font-weight:800;letter-spacing:.06em;color:#e2c07e}
+.v-hero-kicker small{font-size:12px;opacity:.68}
+.v-hero{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:0;
+  background:#1c0709;
+  border:1px solid rgba(241,235,223,.18);
+  border-top:4px solid var(--crimson);
+}
+@media(min-width:900px){
+  .v-hero{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+}
+.v-hero-media{background:#000;min-width:0;display:flex;flex-direction:column;justify-content:center}
+.v-hero-media .frame{width:100%}
+.v-hero-body{
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  padding:22px 22px 20px;
+  gap:14px;
+  min-width:0;
+}
+.v-hero-badges{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.v-badge{
+  display:inline-block;
+  font-size:11px;
+  font-weight:800;
+  padding:2px 8px;
+  border:1px solid currentColor;
+  letter-spacing:.02em;
+}
+.v-badge.pro{color:#f2b6aa}
+.v-badge.con{color:#9cc3ee}
+.v-badge.free{color:#e8c7b8}
+.v-badge.chair,.v-badge.agenda,.v-badge.scene{color:#e2c07e}
+.v-badge.interview,.v-badge.etc{color:rgba(241,235,223,.78)}
+.v-badge.basis-quote{border-color:#e2c07e;color:#e2c07e}
+.v-badge.basis-summary{border-color:rgba(241,235,223,.35);color:rgba(241,235,223,.78)}
+.v-badge.matched{border-color:#e2c07e;background:rgba(185,138,58,.15);color:#f4dfad}
+.v-hero-quote{
+  margin:0;
+  font-family:var(--f-serif);
+  font-weight:900;
+  font-size:clamp(22px,3.2vw,31px);
+  line-height:1.4;
+  letter-spacing:-.025em;
+  color:var(--ivory);
+  word-break:keep-all;
+}
+.v-hero-who{font-size:15px;font-weight:800;color:#f2b6aa}
+.v-hero-who span{display:block;font-size:13px;font-weight:500;color:rgba(241,235,223,.72);margin-top:2px}
+.v-hero-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-top:6px;border-top:1px solid var(--line-inv)}
+.v-hero-actions .btn{padding:9px 14px;font-size:13px}
+.v-hero-tabs{
+  display:flex;
+  gap:8px;
+  overflow-x:auto;
+  padding:12px 0 4px;
+  scrollbar-width:thin;
+  scrollbar-color:rgba(241,235,223,.25) transparent;
+}
+.v-hero-tab{
+  flex:none;
+  border:1px solid var(--line-inv);
+  background:rgba(255,255,255,.03);
+  color:rgba(241,235,223,.82);
+  padding:7px 12px;
+  font-size:12px;
+  font-weight:700;
+  text-align:left;
+  white-space:nowrap;
+}
+.v-hero-tab[aria-selected="true"]{
+  background:var(--crimson);
+  border-color:var(--crimson);
+  color:var(--ivory);
+}
+.v-hero-tab small{opacity:.72;margin-left:5px;font-weight:600}
+
+/* 컨트롤 독 (검색·학과·영상 필터·정렬·종류 칩) */
+.v-dock{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  padding:16px 0 18px;
+  border-top:1px solid var(--line-inv);
+  border-bottom:1px solid var(--line-inv);
+  margin-bottom:26px;
+}
+.v-dock-row{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  align-items:center;
+}
+.v-search-box{
+  flex:1 1 220px;
+  display:flex;
+  border:1px solid rgba(241,235,223,.45);
+  background:rgba(0,0,0,.22);
+  min-width:0;
+}
+.v-search-box input{
+  width:100%;
+  min-width:0;
+  border:0;
+  background:transparent;
+  color:var(--ivory);
+  padding:9px 12px;
+  font:inherit;
+  font-size:14px;
+}
+.v-search-box input::placeholder{color:rgba(241,235,223,.5)}
+.v-select{
+  flex:0 1 auto;
+  max-width:100%;
+  border:1px solid rgba(241,235,223,.45);
+  background:#22080a;
+  color:var(--ivory);
+  padding:9px 10px;
+  font:inherit;
+  font-size:13px;
+  font-weight:700;
+}
+.v-toggle{
+  border:1px solid rgba(241,235,223,.45);
+  background:transparent;
+  color:var(--ivory);
+  padding:8px 12px;
+  font-size:13px;
+  font-weight:800;
+  white-space:nowrap;
+}
+.v-toggle[aria-pressed="true"]{
+  background:var(--ochre);
+  border-color:var(--ochre);
+  color:#160607;
+}
+.v-result-bar{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:6px 14px;
+  font-size:13px;
+  color:rgba(241,235,223,.72);
+  margin-bottom:14px;
+}
+.v-result-bar b{color:var(--ivory)}
+
+/* 다큐멘터리 영상 카드 그리드 */
+.v-doc-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:26px;
+}
+@media(min-width:720px){.v-doc-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 22px}}
+@media(min-width:1060px){.v-doc-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 22px}}
+.v-doc-grid.home-grid{grid-template-columns:1fr}
+@media(min-width:680px){.v-doc-grid.home-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1020px){.v-doc-grid.home-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 18px}}
+
+.v-doc-card{
+  display:flex;
+  flex-direction:column;
+  background:rgba(255,255,255,.025);
+  border:1px solid rgba(241,235,223,.14);
+  border-top:3px solid var(--crimson);
+  padding:0 0 14px;
+  min-width:0;
+  scroll-margin-top:90px;
+}
+.v-doc-card[data-kind="con"]{border-top-color:#5a8fd6}
+.v-doc-card[data-kind="chair"],
+.v-doc-card[data-kind="agenda"],
+.v-doc-card[data-kind="scene"]{border-top-color:var(--ochre)}
+.v-doc-card[data-kind="interview"]{border-top-color:#8d7f78}
+.v-doc-card:target{outline:2px solid var(--ochre);outline-offset:4px}
+
+.v-doc-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  padding:8px 12px;
+  border-bottom:1px solid rgba(241,235,223,.1);
+  font-size:11px;
+  font-weight:800;
+}
+.v-doc-head .v-seq{color:rgba(241,235,223,.62);white-space:nowrap}
+.v-doc-card .credit{padding:6px 12px;font-size:11px}
+.v-doc-body{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  padding:12px 12px 0;
+  flex:1;
+  min-width:0;
+}
+.v-doc-quote{
+  margin:0;
+  font-family:var(--f-serif);
+  font-weight:800;
+  font-size:18px;
+  line-height:1.45;
+  color:var(--ivory);
+  word-break:keep-all;
+}
+.home-grid .v-doc-quote{font-size:16px}
+.v-doc-quote a{text-decoration:none}
+.v-doc-quote a:hover{text-decoration:underline;color:#f2b6aa}
+.v-doc-who{font-size:13px;font-weight:800;color:#f2b6aa}
+.v-doc-who span{font-weight:500;color:rgba(241,235,223,.68);margin-left:6px}
+.v-doc-tc{font-size:11px;color:rgba(241,235,223,.62)}
+.v-doc-basis{display:flex;flex-wrap:wrap;gap:5px}
+
+.v-doc-card details.fold{margin:8px 12px 0;border-color:rgba(241,235,223,.14)}
+.v-doc-card details.fold>summary{font-size:12px;padding:7px 0;color:rgba(241,235,223,.7)}
+.v-doc-card details.fold .fold-body{font-size:13px;padding-bottom:8px}
+
+.v-line-tag{
+  display:inline-block;
+  font-size:10px;
+  font-weight:800;
+  padding:1px 5px;
+  margin-right:6px;
+  border:1px solid #e2c07e;
+  color:#e2c07e;
+  vertical-align:1px;
+}
+.v-line-tag.summary{border-color:rgba(241,235,223,.38);color:rgba(241,235,223,.72)}
+
+.v-doc-foot{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  margin-top:auto;
+  padding:12px 12px 0;
+}
+.v-detail-link{
+  font-size:12px;
+  font-weight:800;
+  color:var(--ivory);
+  text-decoration:none;
+  border-bottom:1px solid currentColor;
+}
+.v-detail-link:hover{color:#f2b6aa}
+.v-share-btn{
+  background:none;
+  border:1px solid rgba(241,235,223,.35);
+  color:var(--ivory);
+  padding:4px 9px;
+  font-size:11px;
+  font-weight:800;
+}
+.v-share-btn:hover{background:var(--ivory);color:var(--ink)}
+
+/* 별도 분류 섹션 (현장 인터뷰 · 현장 장면) */
+.v-separate-head{
+  margin:44px 0 18px;
+  padding-top:26px;
+  border-top:2px solid var(--line-inv);
+}
+.v-separate-head .h2{margin:0 0 6px;color:var(--ivory)}
+.v-separate-head p{margin:0;font-size:14px;color:rgba(241,235,223,.72)}
+
+/* 미확인 자료 관리 */
+.v-unver-list{margin:8px 0 14px;padding-left:1.1em;font-size:13px}
+.v-unver-list li{margin:4px 0}
+
+/* 개별 발언 상세 페이지 (voices/<id>.html) */
+.v-detail-section{padding-top:36px;padding-bottom:64px}
+.v-back-link{
+  display:inline-block;
+  margin-bottom:20px;
+  font-size:13px;
+  font-weight:800;
+  color:#f2b6aa;
+  text-decoration:none;
+}
+.v-back-link:hover{text-decoration:underline}
+.v-detail-layout{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:26px;
+  align-items:start;
+}
+@media(min-width:920px){
+  .v-detail-layout{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:34px}
+}
+.v-detail-player .credit{font-size:12px}
+.v-detail-title{
+  margin:8px 0 12px;
+  font-family:var(--f-serif);
+  font-weight:900;
+  font-size:clamp(24px,4vw,34px);
+  line-height:1.4;
+  color:var(--ivory);
+  word-break:keep-all;
+}
+.v-detail-who{margin:0 0 16px;font-size:15px;font-weight:800;color:#f2b6aa}
+.v-detail-who span{font-weight:500;color:rgba(241,235,223,.72);margin-left:8px}
+.v-detail-actions{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 18px}
+.v-detail-nav{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:10px;
+  margin-top:34px;
+  padding-top:20px;
+  border-top:1px solid var(--line-inv);
+}
+.v-detail-nav a{
+  font-size:13px;
+  font-weight:800;
+  color:var(--ivory);
+  text-decoration:none;
+  padding:8px 12px;
+  border:1px solid var(--line-inv);
+}
+.v-detail-nav a:hover{border-color:#f2b6aa;color:#f2b6aa}
+.v-fallback-lines{font-size:14px;opacity:.85;padding-left:1.2em}
+
+/* 모션 줄이기 대응 */
+@media(prefers-reduced-motion:reduce){
+  .v-hero-tab,.v-toggle,.v-share-btn,.v-detail-nav a{transition:none}
+}
