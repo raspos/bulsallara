@@ -61,8 +61,8 @@
 - **무수정 보존**: `css/style.css` (`dc22f13` 대비 0줄 변경), `assets/poster/*`, `js/motion.js`, `js/board.js`, `js/config.js`, `worker/*`, `data/clips.json`, `data/voices.json`, `HANDOFF.md`
 
 ## 3. 현재 브랜치와 커밋
-- 브랜치: `feat/2.0-step1` (기준 `dc22f13`, 태그 `backup/v1.1-pre-2.0`)
-- 푸시 여부: **미푸시 (로컬 커밋만 완료, `main` 미병합)**
+- 브랜치: `main` (`feat/2.0-step1` Fast-Forward 병합 완료, 기준 `dc22f13`, 백업 태그 `backup/v1.1-pre-2.0`)
+- 푸시 여부: **사용자 배포 승인 후 `origin/main` 및 백업 태그 `backup/v1.1-pre-2.0` 푸시 진행**
 
 ## 4. 확보한 자료와 출처
 - 서울·세종 입학처 공식 최종경쟁률 (`ratio.uwayapply.com`, 2022~2027)
@@ -118,5 +118,6 @@
   - **운영 게시판(`https://ku.databrew.co.kr/board.html`) 읽기 전용 검수 통과**: 모바일 375px·PC 1024px 모두 기존 게시글 로드(`loaded_existing_post=true`), 가로 넘침 0건, 에러 0건(글 작성·삭제 없음).
 
 ## 8. 배포 상태
-- **로컬 완료 / 운영 배포 전 (사용자 승인 대기)**.
-- `git push`, `main` 병합, Worker 변경 일절 미실행.
+- **사용자 배포 승인 완료 (`2026-12-19`) → `feat/2.0-step1` → `main` 병합 및 `origin/main` 푸시 (GitHub Pages: `https://ku.databrew.co.kr/`)**.
+- `worker/` 및 운영 D1 미변경(게시판 읽기 전용 검수만 수행).
+- **신문 1면 재게시 허락 게이트 유지**: 5개 언론사 모두 `permissionCleared: false`이므로 공개 도메인에서는 허락 확인 전까지 지면 `<img>` 대신 제목·원문 링크 안내 카드만 표시됨.
