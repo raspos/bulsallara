@@ -1,0 +1,120 @@
+/* 2.0 데이터 허브(입시 탐색기 · 고연전 DB) 전용 최소 스타일.
+   기존 css/style.css 는 수정하지 않고 그대로 재사용하며, 여기에는 새 페이지에만 필요한 요소만 담는다. */
+
+/* 밝은 배경의 표 가독성 */
+.dh-tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table.dh-tbl{width:100%;border-collapse:collapse;font-size:14px;min-width:640px}
+.dh-tbl th,.dh-tbl td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.dh-tbl th{font-size:12px;font-weight:800;color:var(--crimson);white-space:nowrap;border-bottom:2px solid var(--ink)}
+.dh-tbl td.num-c,.dh-tbl th.num-c{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dh-tbl tr.dh-hi td{background:rgba(155,27,42,.06)}
+.dh-tbl button.link{background:none;border:0;padding:0;color:var(--crimson);font-weight:800;text-align:left;text-decoration:underline;text-underline-offset:2px}
+.dh-tbl button.link:hover{color:var(--blood)}
+.dark .dh-tbl th,.dark .dh-tbl td{border-color:var(--line-inv)}
+.dark .dh-tbl th{color:#e2c07e;border-bottom-color:var(--ivory)}
+.dark .dh-tbl button.link{color:#f2b6aa}
+
+/* 캠퍼스/모드 전환 막대 */
+.dh-switch{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px}
+.dh-switch .btn{padding:9px 16px;font-size:14px}
+.dh-badge{display:inline-block;font-size:11px;font-weight:800;padding:1px 7px;border:1px solid currentColor;margin-left:6px;vertical-align:1px}
+.dh-badge.miss{color:var(--muted);border-style:dashed}
+.dh-badge.seoul{color:var(--crimson)}
+.dh-badge.sejong{color:#2a5a8a}
+.dh-badge.note{color:#8a6420}
+.dark .dh-badge.seoul{color:#f2b6aa}
+.dark .dh-badge.sejong{color:#a8c6e8}
+
+/* KPI 요약 줄 */
+.dh-kpis{display:grid;grid-template-columns:repeat(2,1fr);border-top:3px solid var(--ink);margin:14px 0 22px}
+.dark .dh-kpis{border-top-color:var(--ivory)}
+@media(min-width:860px){.dh-kpis{grid-template-columns:repeat(4,1fr)}}
+.dh-kpi{padding:16px 14px 16px 0;border-bottom:1px solid var(--line)}
+.dark .dh-kpi{border-bottom-color:var(--line-inv)}
+.dh-kpi b{display:block;font-size:clamp(28px,5.2vw,44px);font-weight:900;line-height:1.05;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.dh-kpi b.c-ku{color:var(--crimson)}
+.dh-kpi b.c-yu{color:#1d4e89}
+.dark .dh-kpi b.c-ku{color:#f2b6aa}
+.dark .dh-kpi b.c-yu{color:#8fb8e6}
+.dh-kpi span{display:block;font-size:13px;font-weight:800;margin-top:6px}
+.dh-kpi small{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.dark .dh-kpi small{color:rgba(241,235,223,.68)}
+
+/* SVG 차트 박스 */
+.dh-chart{margin:14px 0 8px}
+.dh-chart svg{display:block;width:100%;height:auto;overflow:visible}
+.dh-chart-legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;font-weight:700;margin-top:6px}
+.dh-chart-legend i{display:inline-block;width:11px;height:11px;margin-right:5px;vertical-align:-1px}
+
+/* 비교 패널 */
+.dh-compare{border:2px solid var(--ink);background:#fffdf8;padding:16px;margin:18px 0}
+.dh-compare-head{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;margin-bottom:10px}
+.dh-cmp-tags{display:flex;flex-wrap:wrap;gap:6px}
+.dh-cmp-tag{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--crimson);color:var(--crimson);padding:2px 9px;font-size:12px;font-weight:800;background:#fff}
+.dh-cmp-tag button{background:none;border:0;color:inherit;padding:0;font-weight:900;line-height:1}
+
+/* 입시 정보 카드 격자 */
+.dh-grid{display:grid;gap:16px}
+@media(min-width:760px){.dh-grid.two{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.dh-grid.three{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:960px){.dh-grid.five{grid-template-columns:repeat(5,1fr)}}
+.dh-card{border-top:3px solid var(--ink);padding:12px 0 14px}
+.dark .dh-card{border-top-color:var(--ivory)}
+.dh-card h3{font-size:17px;font-weight:900;margin:0 0 6px;letter-spacing:-.02em}
+.dh-card p{margin:4px 0;font-size:14px}
+.dh-bar{display:flex;height:10px;gap:1px;margin:8px 0 6px;background:rgba(22,6,7,.08)}
+.dark .dh-bar{background:rgba(241,235,223,.12)}
+.dh-bar .ku{background:#9b1b2a}
+.dh-bar .dr{background:#76726e}
+.dh-bar .yu{background:#1d4e89}
+
+/* 고연전 연도 × 5종목 승패 히트맵 */
+.hm-legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:12px;font-weight:800;margin:10px 0 14px}
+.hm-legend span{display:inline-flex;align-items:center;gap:6px}
+.hm-sw{display:inline-flex;align-items:center;justify-content:center;width:22px;height:18px;font-size:10px;font-weight:900;border-radius:2px}
+.hm-sw.ku{background:#9b1b2a;color:#f1ebdf}
+.hm-sw.yu{background:#1d4e89;color:#f1ebdf}
+.hm-sw.d{background:#76726e;color:#f1ebdf}
+.hm-sw.x{background:repeating-linear-gradient(-45deg,#d8cfc1,#d8cfc1 4px,#efe9de 4px,#efe9de 8px);color:#5c5049;border:1px solid #a3978a}
+.hm-sw.u{background:transparent;color:var(--muted);border:1px dashed var(--muted)}
+
+.hm-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table.hm{width:100%;border-collapse:separate;border-spacing:3px;min-width:600px;font-size:12px}
+.hm th{font-size:12px;font-weight:900;padding:8px 6px;text-align:center;color:var(--ink);border-bottom:2px solid var(--ink);white-space:nowrap}
+.hm th.yr-col{text-align:left;width:72px}
+.hm th.sum-col{width:118px}
+.hm td.yr{font-weight:900;font-size:14px;padding:4px 6px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.hm td.yr button{background:none;border:0;padding:0;font-weight:900;color:var(--ink);text-decoration:underline;text-underline-offset:2px}
+.hm td.yr small{display:block;font-size:10px;font-weight:700;color:var(--muted)}
+.hm td.sum{font-size:11px;font-weight:800;text-align:center;padding:4px 6px;border-radius:2px;white-space:nowrap}
+.hm td.sum.ku{background:rgba(155,27,42,.12);color:#7a0e1b}
+.hm td.sum.yu{background:rgba(29,78,137,.12);color:#163d6b}
+.hm td.sum.d{background:rgba(118,114,110,.14);color:#46413d}
+.hm td.sum.x{background:rgba(163,151,138,.18);color:#5c5049}
+.hm td.cell{padding:0}
+.hm td.cell.dim{opacity:.28}
+.hm button.hm-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;min-height:44px;padding:4px 6px;border:0;border-radius:2px;font-size:12px;line-height:1.2;font-variant-numeric:tabular-nums;cursor:pointer}
+.hm button.hm-btn:hover{outline:2px solid var(--ink);outline-offset:-1px}
+.hm button.hm-btn b{font-weight:900;font-size:12px}
+.hm button.hm-btn span{font-size:11px;opacity:.92}
+.hm button.hm-btn.ku{background:#9b1b2a;color:#f1ebdf}
+.hm button.hm-btn.yu{background:#1d4e89;color:#f1ebdf}
+.hm button.hm-btn.d{background:#76726e;color:#f1ebdf}
+.hm button.hm-btn.x{background:repeating-linear-gradient(-45deg,#dfd7ca,#dfd7ca 5px,#f4efe6 5px,#f4efe6 10px);color:#5c5049;border:1px solid #b5a99c}
+.hm button.hm-btn.u{background:transparent;color:var(--muted);border:1px dashed var(--muted)}
+
+/* 상세 패널 내부 */
+.dh-kv{display:grid;grid-template-columns:110px 1fr;gap:6px 12px;font-size:14px;border-top:2px solid var(--ink);padding:12px 0}
+.dh-kv dt{font-weight:800;color:var(--muted)}
+.dh-kv dd{margin:0}
+.dh-scorecard{display:grid;gap:12px;margin:14px 0}
+.dh-sc-row{border-left:5px solid #76726e;background:#fffdf8;padding:10px 14px}
+.dh-sc-row.ku{border-left-color:#9b1b2a}
+.dh-sc-row.yu{border-left-color:#1d4e89}
+.dh-sc-row.x{border-left-color:#b5a99c}
+.dh-sc-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.dh-sc-head b{font-size:16px;font-weight:900}
+.dh-sc-score{font-size:18px;font-weight:900;font-variant-numeric:tabular-nums}
+.dh-empty{padding:22px;border:1px dashed var(--line);color:var(--muted);text-align:center;font-size:14px}
+.dh-note-box{border-left:4px solid var(--crimson);background:rgba(155,27,42,.05);padding:10px 14px;font-size:14px;margin:12px 0}
+.dh-pager{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-top:14px;font-size:13px}

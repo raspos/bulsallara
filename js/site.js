@@ -5,8 +5,9 @@
     ["assembly", "학생총회", "assembly.html"],
     ["voices", "102개의 목소리", "voices.html"],
     ["history", "고대의 역사", "history.html"],
+    ["koyonjeon", "고연전 DB", "koyonjeon.html"],
+    ["admission", "입시 탐색기", "admission.html"],
     ["today", "고려대 TODAY", "today.html"],
-    ["admission", "우리 아이 고대 보내기", "admission.html"],
     ["board", "안암광장", "board.html"],
     ["support", "모교 응원하기", "support.html", "cheer"],
   ];
@@ -111,6 +112,9 @@
     </article>`;
   }
 
-  window.SITE = { D, $, esc, fmt, load, srcFold, frame, threadsFrame, credit, clipCard, toast, openDetail, closeDetail, page };
+  function copyLink(u) {
+    (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => toast("링크를 복사했다"), () => prompt("링크", u));
+  }
+  window.SITE = { D, $, esc, fmt, load, srcFold, frame, threadsFrame, credit, clipCard, toast, openDetail, closeDetail, copyLink, page };
   shell();
 })();

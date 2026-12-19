@@ -200,6 +200,30 @@
       "date": "2026-12-18",
       "url": "https://www.youtube.com/watch?v=VfT2H3TU5AQ"
     },
+    "kunews2016": {
+      "outlet": "고대신문",
+      "title": "2000명이 만들어낸 하나의 목소리…미래대학, 12월 9일이 분수령",
+      "date": "2016-12-05",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=23701"
+    },
+    "khan2011": {
+      "outlet": "경향신문",
+      "title": "2011년 3월 31일 고려대 등록금 비상학생총회 보도",
+      "date": "2011-04-01",
+      "url": "https://www.khan.co.kr/article/201104012311052"
+    },
+    "chosun_v": {
+      "outlet": "조선일보(영상)",
+      "title": "[고려대 학생총회] \"학생 회장도 학우 눈치 보는데 한 나라를 대표한다는 집단이...\"",
+      "date": "2026-12-18",
+      "url": "https://www.youtube.com/watch?v=sX0d6-qKy14"
+    },
+    "kbs_v": {
+      "outlet": "KBS 뉴스",
+      "title": "고려대 학생총회, '조희대 탄핵소추 규탄안' 가결",
+      "date": "2026-12-18",
+      "url": "https://www.youtube.com/watch?v=Z9zHqYkyPcM"
+    },
     "sbs_v": {
       "outlet": "SBS 뉴스",
       "title": "유튜브 보도 영상",

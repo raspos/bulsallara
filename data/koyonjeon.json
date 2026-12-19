@@ -1,0 +1,6309 @@
+{
+  "meta": {
+    "asOf": "2026-12-19",
+    "regularStartYear": 1965,
+    "latestYear": 2026,
+    "sports": [
+      {
+        "id": "baseball",
+        "name": "야구"
+      },
+      {
+        "id": "basketball",
+        "name": "농구"
+      },
+      {
+        "id": "icehockey",
+        "name": "아이스하키"
+      },
+      {
+        "id": "rugby",
+        "name": "럭비"
+      },
+      {
+        "id": "soccer",
+        "name": "축구"
+      }
+    ],
+    "tallyRuleNote": "정기전(1965~2026)의 통산 종합 전적·종목별 전적·연승/연패·시대별 추이는 모두 regular[] 원자료에서 자동 계산한다. 미개최·취소(X)는 무승부(D)와 구분하며, 비정기전(1946~1964)은 별도 표로 분리한다.",
+    "mediaPolicy": "사진은 이용 허락 확인 전까지 원문 링크로만 연결한다. 유튜브 영상은 SPORTS KU 등 원 게시처 플레이어만 클릭 시 불러오며, 내려받거나 다시 올리지 않는다."
+  },
+  "sources": {
+    "wiki_koyonjeon": {
+      "outlet": "위키백과",
+      "title": "고려대학교–연세대학교 정기전 (역대 전적 1946~2025)",
+      "date": "2026-12-19 열람",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EA%B5%90%E2%80%93%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90_%EC%A0%95%EA%B8%B0%EC%A0%84"
+    },
+    "ku_official_2025": {
+      "outlet": "고려대학교(고대투데이)",
+      "title": "우리 모두, 정말 자랑스러웠어! 60번째 맞은 정기고연전, 3:2 종합우승",
+      "date": "2025-11-26",
+      "url": "https://www.korea.edu/bbs/ko/44/121216/artclView.do"
+    },
+    "kunews_2026_photo": {
+      "outlet": "고대신문",
+      "title": "치열했던 이틀, 가을의 주인공은 고려대 (사진기획)",
+      "date": "2026-10-03",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51553"
+    },
+    "kunews_2026_basket": {
+      "outlet": "고대신문",
+      "title": "[속보] 고연전 농구 연세대에 69-53 승리",
+      "date": "2026-10-02",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51518"
+    },
+    "kunews_2026_hockey": {
+      "outlet": "고대신문",
+      "title": "1분 만에 선제 득점했지만 … 아쉬운 수비에 한 점 차 석패",
+      "date": "2026-10-03",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51536"
+    },
+    "kunews_2026_soccer": {
+      "outlet": "고대신문",
+      "title": "[속보] 고연전 축구 1-2 패배, 2026 고연전 종합 우승",
+      "date": "2026-10-04",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51567"
+    },
+    "kunews_2026_rugby": {
+      "outlet": "고대신문",
+      "title": "2026 정기 고연전 럭비 35-11 역전승 보도",
+      "date": "2026-10-03",
+      "url": "https://www.kunews.ac.kr/"
+    },
+    "ku_2026_baseball": {
+      "outlet": "고려대학교·SPORTS KU",
+      "title": "2026 정기 고연전 야구 2-0 승리 (잠실야구장, 10월 2일)",
+      "date": "2026-10-02",
+      "url": "https://www.youtube.com/watch?v=Zb4H_3lnRPU"
+    },
+    "sportsku_yt": {
+      "outlet": "SPORTS KU",
+      "title": "SPORTS KU 공식 유튜브 채널",
+      "date": "2026-12-19",
+      "url": "https://www.youtube.com/channel/UCAEYihfRjePWfM9_663Z6pQ"
+    },
+    "sportsku_blog": {
+      "outlet": "SPORTS KU",
+      "title": "SPORTS KU 공식 네이버 블로그",
+      "date": "2026-12-19",
+      "url": "https://blog.naver.com/sportsku"
+    },
+    "sportsku_ig": {
+      "outlet": "SPORTS KU",
+      "title": "SPORTS KU 공식 인스타그램 (@sports_ku)",
+      "date": "2026-12-19",
+      "url": "https://www.instagram.com/sports_ku/"
+    },
+    "sportsku_cp": {
+      "outlet": "캠퍼스프레스",
+      "title": "SPORTS KU 기사·영상 모음",
+      "date": "2026-12-19",
+      "url": "https://campuspress.kr/outlet/SPORTS%20KU"
+    },
+    "photoku": {
+      "outlet": "Photo KU",
+      "title": "고려대학교 Photo KU (2011~2019 고연전 사진 분류)",
+      "date": "2026-12-19",
+      "url": "https://photo.korea.ac.kr/"
+    },
+    "kusf": {
+      "outlet": "KUSF",
+      "title": "한국대학스포츠협의회",
+      "date": "2026-12-19",
+      "url": "https://www.kusf.or.kr/"
+    },
+    "ku_archives": {
+      "outlet": "고려대학교 디지털아카이브",
+      "title": "고려대학교 디지털아카이브",
+      "date": "2026-12-19",
+      "url": "https://archives.korea.ac.kr/"
+    },
+    "kunews": {
+      "outlet": "고대신문",
+      "title": "고대신문 홈페이지",
+      "date": "2026-12-19",
+      "url": "https://www.kunews.ac.kr/"
+    }
+  },
+  "regular": [
+    {
+      "year": 1965,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 2,
+          "yu": 3,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 89,
+          "yu": 84,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 4,
+          "yu": 4,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 3,
+          "yu": 11,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 1,
+          "yu": 1,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1966,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 2,
+          "yu": 0,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 91,
+          "yu": 105,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 6,
+          "yu": 6,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 3,
+          "yu": 0,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 0,
+          "yu": 2,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1967,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 5,
+          "yu": 0,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 87,
+          "yu": 83,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 6,
+          "yu": 2,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 5,
+          "yu": 3,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 0,
+          "yu": 0,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1968,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 4,
+          "yu": 3,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 87,
+          "yu": 76,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 7,
+          "yu": 5,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 16,
+          "yu": 6,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 0,
+          "yu": 0,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1969,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 4,
+          "yu": 3,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 64,
+          "yu": 64,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 6,
+          "yu": 5,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 3,
+          "yu": 5,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 0,
+          "yu": 1,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1970,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 1,
+          "yu": 1,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 71,
+          "yu": 79,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 9,
+          "yu": 4,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 6,
+          "yu": 8,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 3,
+          "yu": 0,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1971,
+      "edition": null,
+      "dates": null,
+      "host": null,
+      "venues": null,
+      "status": "cancelled",
+      "cancelReason": "학원사태로 무산",
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "학원사태로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "학원사태로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "학원사태로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "학원사태로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "학원사태로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1972,
+      "edition": null,
+      "dates": null,
+      "host": null,
+      "venues": null,
+      "status": "cancelled",
+      "cancelReason": "학원사태로 무산",
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "학원사태로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "학원사태로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "학원사태로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "학원사태로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "학원사태로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1973,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 6,
+          "yu": 4,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 62,
+          "yu": 64,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 4,
+          "yu": 3,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 13,
+          "yu": 3,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 2,
+          "yu": 1,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1974,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 6,
+          "yu": 5,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 87,
+          "yu": 83,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 5,
+          "yu": 3,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 16,
+          "yu": 12,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 1,
+          "yu": 1,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1975,
+      "edition": null,
+      "dates": null,
+      "host": null,
+      "venues": null,
+      "status": "cancelled",
+      "cancelReason": "고려대학교 축구부 버스 사고로 무산",
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "고려대학교 축구부 버스 사고로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "고려대학교 축구부 버스 사고로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "고려대학교 축구부 버스 사고로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "고려대학교 축구부 버스 사고로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "고려대학교 축구부 버스 사고로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1976,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 3,
+          "yu": 3,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 67,
+          "yu": 90,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 3,
+          "yu": 9,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 6,
+          "yu": 6,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 1,
+          "yu": 0,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1977,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 2,
+          "yu": 6,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 86,
+          "yu": 86,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 4,
+          "yu": 3,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 7,
+          "yu": 8,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 0,
+          "yu": 0,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1978,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 1,
+          "yu": 2,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 70,
+          "yu": 72,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 4,
+          "yu": 2,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 10,
+          "yu": 4,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 0,
+          "yu": 1,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1979,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 4,
+          "yu": 1,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 80,
+          "yu": 80,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 3,
+          "yu": 4,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 39,
+          "yu": 16,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 1,
+          "yu": 3,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1980,
+      "edition": null,
+      "dates": null,
+      "host": null,
+      "venues": null,
+      "status": "cancelled",
+      "cancelReason": "학원사태로 무산",
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "학원사태로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "학원사태로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "학원사태로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "학원사태로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "학원사태로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1981,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 0,
+          "yu": 3,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 77,
+          "yu": 76,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 5,
+          "yu": 6,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 12,
+          "yu": 14,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 0,
+          "yu": 0,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1982,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 3,
+          "yu": 0,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 80,
+          "yu": 81,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 6,
+          "yu": 3,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 16,
+          "yu": 21,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 1,
+          "yu": 0,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1983,
+      "edition": null,
+      "dates": null,
+      "host": null,
+      "venues": null,
+      "status": "cancelled",
+      "cancelReason": "양교 총장 성명서 발표",
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "양교 총장 성명서 발표",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "양교 총장 성명서 발표",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "양교 총장 성명서 발표",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "양교 총장 성명서 발표",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "양교 총장 성명서 발표",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1984,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 6,
+          "yu": 0,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 57,
+          "yu": 51,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 3,
+          "yu": 7,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 12,
+          "yu": 22,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 1,
+          "yu": 2,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1985,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 1,
+          "yu": 5,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 61,
+          "yu": 65,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 2,
+          "yu": 11,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 0,
+          "yu": 19,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 4,
+          "yu": 0,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1986,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 4,
+          "yu": 2,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 25,
+          "yu": 21,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 4,
+          "yu": 6,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 0,
+          "yu": 3,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 0,
+          "yu": 0,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1987,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 11,
+          "yu": 0,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 67,
+          "yu": 64,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 5,
+          "yu": 4,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 3,
+          "yu": 25,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 2,
+          "yu": 3,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1988,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 3,
+          "yu": 4,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 57,
+          "yu": 69,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 5,
+          "yu": 3,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 10,
+          "yu": 16,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 0,
+          "yu": 3,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1989,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 1,
+          "yu": 2,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 69,
+          "yu": 78,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 8,
+          "yu": 5,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 21,
+          "yu": 18,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 5,
+          "yu": 2,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1990,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 3,
+          "yu": 2,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 58,
+          "yu": 74,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 2,
+          "yu": 2,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 21,
+          "yu": 7,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 3,
+          "yu": 2,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1991,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 1,
+          "yu": 4,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 57,
+          "yu": 69,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 2,
+          "yu": 4,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 12,
+          "yu": 21,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 3,
+          "yu": 1,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1992,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 3,
+          "yu": 1,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 65,
+          "yu": 67,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 3,
+          "yu": 8,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 17,
+          "yu": 11,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 1,
+          "yu": 0,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1993,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 3,
+          "yu": 2,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 60,
+          "yu": 71,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 3,
+          "yu": 4,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 7,
+          "yu": 23,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 1,
+          "yu": 0,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1994,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 7,
+          "yu": 0,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 73,
+          "yu": 59,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 3,
+          "yu": 5,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 10,
+          "yu": 10,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 3,
+          "yu": 1,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1995,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 5,
+          "yu": 9,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 92,
+          "yu": 87,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 5,
+          "yu": 3,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 15,
+          "yu": 13,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 2,
+          "yu": 2,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1996,
+      "edition": null,
+      "dates": null,
+      "host": null,
+      "venues": null,
+      "status": "cancelled",
+      "cancelReason": "연세대학교 한총련 사태로 무산",
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "연세대학교 한총련 사태로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "연세대학교 한총련 사태로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "연세대학교 한총련 사태로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "연세대학교 한총련 사태로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "연세대학교 한총련 사태로 무산",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1997,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 1,
+          "yu": 1,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 62,
+          "yu": 68,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 5,
+          "yu": 4,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 9,
+          "yu": 18,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 1,
+          "yu": 2,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1998,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 6,
+          "yu": 2,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 61,
+          "yu": 58,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 3,
+          "yu": 6,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 23,
+          "yu": 27,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 0,
+          "yu": 2,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 1999,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 3,
+          "yu": 3,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 69,
+          "yu": 72,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 3,
+          "yu": 4,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "cancelled",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "경기취소",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 1,
+          "yu": 2,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2000,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 1,
+          "yu": 1,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 61,
+          "yu": 54,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 2,
+          "yu": 3,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 10,
+          "yu": 22,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 2,
+          "yu": 0,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2001,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 2,
+          "yu": 9,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 98,
+          "yu": 84,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 3,
+          "yu": 3,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 20,
+          "yu": 26,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 0,
+          "yu": 1,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2002,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 8,
+          "yu": 3,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 70,
+          "yu": 73,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 3,
+          "yu": 3,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 30,
+          "yu": 24,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 4,
+          "yu": 0,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2003,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 3,
+          "yu": 2,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 65,
+          "yu": 80,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 2,
+          "yu": 3,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 19,
+          "yu": 18,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 0,
+          "yu": 0,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2004,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 2,
+          "yu": 1,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 74,
+          "yu": 88,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 3,
+          "yu": 5,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 19,
+          "yu": 16,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 2,
+          "yu": 0,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2005,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 0,
+          "yu": 3,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 76,
+          "yu": 75,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 1,
+          "yu": 3,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 14,
+          "yu": 21,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 0,
+          "yu": 2,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2006,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 1,
+          "yu": 6,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 66,
+          "yu": 53,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 2,
+          "yu": 3,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 27,
+          "yu": 3,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 1,
+          "yu": 1,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2007,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 5,
+          "yu": 2,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 90,
+          "yu": 75,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "cancelled",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "경기취소",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 30,
+          "yu": 22,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 0,
+          "yu": 0,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2008,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 2,
+          "yu": 9,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 74,
+          "yu": 72,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 1,
+          "yu": 1,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 21,
+          "yu": 27,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 0,
+          "yu": 1,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2009,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 5,
+          "yu": 4,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 58,
+          "yu": 74,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 2,
+          "yu": 4,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 18,
+          "yu": 18,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 2,
+          "yu": 1,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2010,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 4,
+          "yu": 4,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 65,
+          "yu": 74,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 1,
+          "yu": 8,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 20,
+          "yu": 38,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 3,
+          "yu": 0,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2011,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 1,
+          "yu": 3,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 67,
+          "yu": 61,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 1,
+          "yu": 1,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 8,
+          "yu": 5,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 3,
+          "yu": 1,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [
+        {
+          "type": "photo_archive",
+          "outlet": "Photo KU",
+          "title": "2011 정기 고연전 사진 앨범 (Photo KU 원문)",
+          "url": "https://photo.korea.ac.kr/"
+        }
+      ],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2012,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 3,
+          "yu": 1,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 74,
+          "yu": 60,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 1,
+          "yu": 3,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 13,
+          "yu": 15,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 1,
+          "yu": 0,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [
+        {
+          "type": "photo_archive",
+          "outlet": "Photo KU",
+          "title": "2012 정기 고연전 사진 앨범 (Photo KU 원문)",
+          "url": "https://photo.korea.ac.kr/"
+        }
+      ],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2013,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 1,
+          "yu": 3,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 75,
+          "yu": 62,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 2,
+          "yu": 2,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 20,
+          "yu": 17,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 2,
+          "yu": 3,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [
+        {
+          "type": "photo_archive",
+          "outlet": "Photo KU",
+          "title": "2013 정기 고연전 사진 앨범 (Photo KU 원문)",
+          "url": "https://photo.korea.ac.kr/"
+        }
+      ],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2014,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 6,
+          "yu": 3,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 61,
+          "yu": 58,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 3,
+          "yu": 2,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 33,
+          "yu": 23,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 2,
+          "yu": 0,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [
+        {
+          "type": "photo_archive",
+          "outlet": "Photo KU",
+          "title": "2014 정기 고연전 사진 앨범 (Photo KU 원문)",
+          "url": "https://photo.korea.ac.kr/"
+        }
+      ],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2015,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 7,
+          "yu": 5,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 85,
+          "yu": 74,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 3,
+          "yu": 4,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 21,
+          "yu": 24,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 1,
+          "yu": 1,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [
+        {
+          "type": "photo_archive",
+          "outlet": "Photo KU",
+          "title": "2015 정기 고연전 사진 앨범 (Photo KU 원문)",
+          "url": "https://photo.korea.ac.kr/"
+        }
+      ],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2016,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 4,
+          "yu": 3,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 71,
+          "yu": 71,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 3,
+          "yu": 3,
+          "result": "D",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 26,
+          "yu": 27,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 3,
+          "yu": 1,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [
+        {
+          "type": "photo_archive",
+          "outlet": "Photo KU",
+          "title": "2016 정기 고연전 사진 앨범 (Photo KU 원문)",
+          "url": "https://photo.korea.ac.kr/"
+        }
+      ],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2017,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 4,
+          "yu": 5,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 73,
+          "yu": 83,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 1,
+          "yu": 5,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 21,
+          "yu": 26,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 1,
+          "yu": 2,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [
+        {
+          "type": "photo_archive",
+          "outlet": "Photo KU",
+          "title": "2017 정기 고연전 사진 앨범 (Photo KU 원문)",
+          "url": "https://photo.korea.ac.kr/"
+        }
+      ],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2018,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "cancelled",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "경기취소",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 69,
+          "yu": 72,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 2,
+          "yu": 1,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 15,
+          "yu": 31,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 1,
+          "yu": 2,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [
+        {
+          "type": "photo_archive",
+          "outlet": "Photo KU",
+          "title": "2018 정기 고연전 사진 앨범 (Photo KU 원문)",
+          "url": "https://photo.korea.ac.kr/"
+        }
+      ],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2019,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 3,
+          "yu": 6,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 82,
+          "yu": 71,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 1,
+          "yu": 4,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "cancelled",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "경기취소 경기취소",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "cancelled",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "경기취소 경기취소",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [
+        {
+          "type": "photo_archive",
+          "outlet": "Photo KU",
+          "title": "2019 정기 고연전 사진 앨범 (Photo KU 원문)",
+          "url": "https://photo.korea.ac.kr/"
+        }
+      ],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2020,
+      "edition": null,
+      "dates": null,
+      "host": null,
+      "venues": null,
+      "status": "cancelled",
+      "cancelReason": "코로나19 확산 우려로 인해 취소",
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "코로나19 확산 우려로 인해 취소",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "코로나19 확산 우려로 인해 취소",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "코로나19 확산 우려로 인해 취소",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "코로나19 확산 우려로 인해 취소",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "코로나19 확산 우려로 인해 취소",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2021,
+      "edition": null,
+      "dates": null,
+      "host": null,
+      "venues": null,
+      "status": "cancelled",
+      "cancelReason": "코로나19 확산 우려로 인해 취소",
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "코로나19 확산 우려로 인해 취소",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "코로나19 확산 우려로 인해 취소",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "코로나19 확산 우려로 인해 취소",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "코로나19 확산 우려로 인해 취소",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "코로나19 확산 우려로 인해 취소",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2022,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 2,
+          "yu": 8,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 72,
+          "yu": 64,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 4,
+          "yu": 1,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 57,
+          "yu": 24,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 0,
+          "yu": 1,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2023,
+      "edition": null,
+      "dates": null,
+      "host": "연세대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 4,
+          "yu": 6,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 64,
+          "yu": 60,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 1,
+          "yu": 4,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 41,
+          "yu": 27,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 3,
+          "yu": 0,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2024,
+      "edition": null,
+      "dates": null,
+      "host": "고려대",
+      "venues": null,
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": "럭비 경기가 중단/취소되어 실제 경기 기준 2승 2패 무승부(위키백과 기준). 고려대 공식 보도(2025년 통산 21승 11무 20패 → 2026년 22승 11무 20패)와는 무승부 수에서 1경기 차이가 있다(1983/1996/2019/2024 취소 경기 산입 기준 상충 확인 필요).",
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 3,
+          "yu": 0,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 54,
+          "yu": 57,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [
+            {
+              "type": "youtube",
+              "id": "z4u47NTU9ro",
+              "outlet": "SPORTS KU",
+              "title": "[2024 정기전] 모든 순간 빛났던 고려대 농구부 | 경기스케치+벤치캠"
+            }
+          ],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 4,
+          "yu": 3,
+          "result": "KU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "cancelled",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "date": null,
+          "venue": null,
+          "note": "경기취소",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 1,
+          "yu": 2,
+          "result": "YU",
+          "date": null,
+          "venue": null,
+          "note": null,
+          "conflict": null,
+          "media": [
+            {
+              "type": "youtube",
+              "id": "tsGeSK1xgkc",
+              "outlet": "SPORTS KU",
+              "title": "[2024 정기전] 함께였기에 누구보다 반짝였던 고려대 축구부 선수들 | 경기스케치"
+            }
+          ],
+          "sourceIds": [
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [
+        {
+          "type": "youtube",
+          "id": "z4u47NTU9ro",
+          "outlet": "SPORTS KU",
+          "title": "[2024 정기전] 고려대 농구 경기스케치+벤치캠"
+        },
+        {
+          "type": "youtube",
+          "id": "tsGeSK1xgkc",
+          "outlet": "SPORTS KU",
+          "title": "[2024 정기전] 고려대 축구 경기스케치"
+        }
+      ],
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2025,
+      "edition": "60주년 정기 고연전",
+      "dates": "2025-09-19 ~ 2025-09-20",
+      "host": "연세대",
+      "venues": "잠실야구장 · 목동아이스링크 · 고양종합운동장 등",
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 9,
+          "yu": 5,
+          "result": "KU",
+          "date": "2025-09-19",
+          "venue": "잠실야구장",
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "ku_official_2025",
+            "wiki_koyonjeon"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 57,
+          "yu": 48,
+          "result": "KU",
+          "date": "2025-09-19",
+          "venue": "고양실내체육관",
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "ku_official_2025",
+            "wiki_koyonjeon"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 0,
+          "yu": 6,
+          "result": "YU",
+          "date": "2025-09-19",
+          "venue": "목동아이스링크",
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "ku_official_2025",
+            "wiki_koyonjeon"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 21,
+          "yu": 19,
+          "result": "KU",
+          "date": "2025-09-20",
+          "venue": "고양종합운동장",
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "ku_official_2025",
+            "wiki_koyonjeon"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 0,
+          "yu": 2,
+          "result": "YU",
+          "date": "2025-09-20",
+          "venue": "고양종합운동장",
+          "note": null,
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "ku_official_2025",
+            "wiki_koyonjeon"
+          ]
+        }
+      },
+      "yearMedia": [
+        {
+          "type": "article",
+          "outlet": "고려대학교 공식 보도(고대투데이)",
+          "title": "60번째 맞은 정기고연전, 3:2 종합우승 (사진 보도)",
+          "url": "https://www.korea.edu/bbs/ko/44/121216/artclView.do"
+        }
+      ],
+      "sourceIds": [
+        "ku_official_2025",
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": 2026,
+      "edition": "2026 정기 고연전",
+      "dates": "2026-10-02 ~ 2026-10-03",
+      "host": "고려대",
+      "venues": "잠실야구장 · 목동아이스링크 · 고양실내체육관 · 목동종합운동장 등",
+      "status": "held",
+      "cancelReason": null,
+      "overallOverrideNote": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 2,
+          "yu": 0,
+          "result": "KU",
+          "date": "2026-10-02",
+          "venue": "잠실야구장",
+          "note": "6회말 한규혁 솔로 홈런, 7회말 이정진 적시타. 정원진 7이닝 5K 무실점.",
+          "conflict": null,
+          "media": [
+            {
+              "type": "youtube",
+              "id": "Zb4H_3lnRPU",
+              "outlet": "SPORTS KU",
+              "title": "[2026 정기 고연전] 야구 경기 하이라이트+벤치캠"
+            },
+            {
+              "type": "youtube",
+              "id": "PimRml3f-6o",
+              "outlet": "SPORTS KU",
+              "title": "2026 고연전 한규혁 홈런의 순간"
+            }
+          ],
+          "sourceIds": [
+            "sportsku_yt",
+            "ku_2026_baseball"
+          ]
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 69,
+          "yu": 53,
+          "result": "KU",
+          "date": "2026-10-02",
+          "venue": null,
+          "note": "연세대에 16점 차 승리.",
+          "conflict": null,
+          "media": [
+            {
+              "type": "youtube",
+              "id": "kh0PU23F_is",
+              "outlet": "SPORTS KU",
+              "title": "[2026 정기 고연전] 농구 경기 하이라이트+벤치캠"
+            },
+            {
+              "type": "article",
+              "outlet": "고대신문",
+              "title": "[속보] 고연전 농구 연세대에 69-53 승리",
+              "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51518"
+            }
+          ],
+          "sourceIds": [
+            "kunews_2026_basket",
+            "sportsku_yt"
+          ]
+        },
+        "icehockey": {
+          "status": "played",
+          "ku": 1,
+          "yu": 2,
+          "result": "YU",
+          "date": "2026-10-02",
+          "venue": null,
+          "note": "1분 만에 선제 득점했으나 한 점 차 석패.",
+          "conflict": null,
+          "media": [
+            {
+              "type": "article",
+              "outlet": "고대신문",
+              "title": "1분 만에 선제 득점했지만 … 아쉬운 수비에 한 점 차 석패",
+              "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51536"
+            }
+          ],
+          "sourceIds": [
+            "kunews_2026_hockey"
+          ]
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 35,
+          "yu": 11,
+          "result": "KU",
+          "date": "2026-10-03",
+          "venue": "목동종합운동장",
+          "note": "전반 0-8 열세를 후반 연속 트라이로 뒤집으며 종합우승 확정.",
+          "conflict": null,
+          "media": [],
+          "sourceIds": [
+            "kunews_2026_rugby"
+          ]
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 1,
+          "yu": 2,
+          "result": "YU",
+          "date": "2026-10-03",
+          "venue": null,
+          "note": "축구 1-2 패배. 최종 종합 전적 3승 2패 고려대 종합우승.",
+          "conflict": null,
+          "media": [
+            {
+              "type": "article",
+              "outlet": "고대신문",
+              "title": "[속보] 고연전 축구 1-2 패배, 2026 고연전 종합 우승",
+              "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51567"
+            }
+          ],
+          "sourceIds": [
+            "kunews_2026_soccer"
+          ]
+        }
+      },
+      "yearMedia": [
+        {
+          "type": "photo_article",
+          "outlet": "고대신문",
+          "title": "치열했던 이틀, 가을의 주인공은 고려대 (사진기획)",
+          "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51553"
+        },
+        {
+          "type": "youtube",
+          "id": "kh0PU23F_is",
+          "outlet": "SPORTS KU",
+          "title": "[2026 정기 고연전] 농구 하이라이트+벤치캠"
+        },
+        {
+          "type": "youtube",
+          "id": "Zb4H_3lnRPU",
+          "outlet": "SPORTS KU",
+          "title": "[2026 정기 고연전] 야구 하이라이트+벤치캠"
+        }
+      ],
+      "sourceIds": [
+        "kunews_2026_basket",
+        "kunews_2026_hockey",
+        "kunews_2026_soccer",
+        "kunews_2026_photo",
+        "kunews_2026_rugby",
+        "ku_2026_baseball",
+        "sportsku_yt"
+      ]
+    }
+  ],
+  "irregular": [
+    {
+      "year": 1946,
+      "status": "held",
+      "note": null,
+      "matches": {
+        "baseball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "note": "미실시"
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 39,
+          "yu": 28,
+          "result": "KU",
+          "note": null
+        },
+        "rugby": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "note": "미실시"
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 0,
+          "yu": 1,
+          "result": "YU",
+          "note": null
+        }
+      },
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ],
+      "label": "1946"
+    },
+    {
+      "year": 1947,
+      "status": "held",
+      "note": null,
+      "matches": {
+        "baseball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "note": "미실시"
+        },
+        "basketball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "note": "미실시"
+        },
+        "rugby": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "note": "미실시"
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 4,
+          "yu": 1,
+          "result": "KU",
+          "note": null
+        }
+      },
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ],
+      "label": "1947"
+    },
+    {
+      "year": 1948,
+      "status": "cancelled",
+      "note": "여수•순천 10.19 반란 사건으로 무산",
+      "matches": {},
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ],
+      "label": "1948"
+    },
+    {
+      "year": 1949,
+      "status": "cancelled",
+      "note": "여수•순천 10.19 반란 사건으로 무산",
+      "matches": {},
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ],
+      "label": "1949"
+    },
+    {
+      "year": 1950,
+      "status": "held",
+      "note": null,
+      "matches": {
+        "baseball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "note": "미실시"
+        },
+        "basketball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "note": "미실시"
+        },
+        "rugby": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "note": "미실시"
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 2,
+          "yu": 1,
+          "result": "KU",
+          "note": null
+        }
+      },
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ],
+      "label": "1950"
+    },
+    {
+      "year": 1950,
+      "status": "held",
+      "note": null,
+      "matches": {
+        "baseball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "note": "미실시"
+        },
+        "basketball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "note": "미실시"
+        },
+        "rugby": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "note": "미실시"
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 2,
+          "yu": 1,
+          "result": "KU",
+          "note": null
+        }
+      },
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ],
+      "label": "1950 (2차)"
+    },
+    {
+      "year": 1951,
+      "status": "cancelled",
+      "note": "6.25 한국 전쟁의 여파로 무산",
+      "matches": {},
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ],
+      "label": "1951"
+    },
+    {
+      "year": 1952,
+      "status": "cancelled",
+      "note": "6.25 한국 전쟁의 여파로 무산",
+      "matches": {},
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ],
+      "label": "1952"
+    },
+    {
+      "year": 1953,
+      "status": "cancelled",
+      "note": "6.25 한국 전쟁의 여파로 무산",
+      "matches": {},
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ],
+      "label": "1953"
+    },
+    {
+      "year": 1954,
+      "status": "cancelled",
+      "note": "6.25 한국 전쟁의 여파로 무산",
+      "matches": {},
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ],
+      "label": "1954"
+    },
+    {
+      "year": 1955,
+      "status": "cancelled",
+      "note": "6.25 한국 전쟁의 여파로 무산",
+      "matches": {},
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ],
+      "label": "1955"
+    },
+    {
+      "year": 1956,
+      "status": "held",
+      "note": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 0,
+          "yu": 6,
+          "result": "YU",
+          "note": null
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 54,
+          "yu": 59,
+          "result": "YU",
+          "note": null
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 6,
+          "yu": 0,
+          "result": "KU",
+          "note": null
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 1,
+          "yu": 0,
+          "result": "KU",
+          "note": null
+        }
+      },
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ],
+      "label": "1956"
+    },
+    {
+      "year": 1957,
+      "status": "held",
+      "note": null,
+      "matches": {
+        "baseball": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "note": "미실시"
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 58,
+          "yu": 65,
+          "result": "YU",
+          "note": null
+        },
+        "rugby": {
+          "status": "not_held",
+          "ku": null,
+          "yu": null,
+          "result": "X",
+          "note": "미실시"
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 0,
+          "yu": 1,
+          "result": "YU",
+          "note": null
+        }
+      },
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ],
+      "label": "1957"
+    },
+    {
+      "year": 1958,
+      "status": "cancelled",
+      "note": "한강 아이스하키부 사건으로 무산",
+      "matches": {},
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ],
+      "label": "1958"
+    },
+    {
+      "year": 1959,
+      "status": "held",
+      "note": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 2,
+          "yu": 4,
+          "result": "YU",
+          "note": null
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 71,
+          "yu": 53,
+          "result": "KU",
+          "note": null
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 6,
+          "yu": 0,
+          "result": "KU",
+          "note": null
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 2,
+          "yu": 1,
+          "result": "KU",
+          "note": null
+        }
+      },
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ],
+      "label": "1959"
+    },
+    {
+      "year": 1960,
+      "status": "held",
+      "note": null,
+      "matches": {
+        "baseball": {
+          "status": "played",
+          "ku": 1,
+          "yu": 2,
+          "result": "YU",
+          "note": null
+        },
+        "basketball": {
+          "status": "played",
+          "ku": 84,
+          "yu": 63,
+          "result": "KU",
+          "note": null
+        },
+        "rugby": {
+          "status": "played",
+          "ku": 3,
+          "yu": 3,
+          "result": "D",
+          "note": null
+        },
+        "soccer": {
+          "status": "played",
+          "ku": 0,
+          "yu": 0,
+          "result": "D",
+          "note": null
+        }
+      },
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ],
+      "label": "1960"
+    },
+    {
+      "year": 1961,
+      "status": "cancelled",
+      "note": "고려대의 대한체육회 탈퇴 및 5.16 군사정변으로 무산",
+      "matches": {},
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ],
+      "label": "1961"
+    },
+    {
+      "year": 1962,
+      "status": "cancelled",
+      "note": "고려대의 대한체육회 탈퇴 및 5.16 군사정변으로 무산",
+      "matches": {},
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ],
+      "label": "1962"
+    },
+    {
+      "year": 1963,
+      "status": "cancelled",
+      "note": "고려대의 대한체육회 탈퇴 및 5.16 군사정변으로 무산",
+      "matches": {},
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ],
+      "label": "1963"
+    },
+    {
+      "year": 1964,
+      "status": "cancelled",
+      "note": "고려대의 대한체육회 탈퇴 및 5.16 군사정변으로 무산",
+      "matches": {},
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ],
+      "label": "1964"
+    }
+  ],
+  "history": [
+    {
+      "year": "1925",
+      "title": "보전·연전 정구전의 출발",
+      "text": "보성전문학교와 연희전문학교 학생 체육 대항전의 기원이 된 첫 교류 경기가 시작됐다.",
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": "1946–1964",
+      "title": "비정기 친선 대항전 시기",
+      "text": "해방 이후 농구·축구·야구·럭비 종목에서 비정기적으로 대항전이 이어졌다(한국전쟁기 중단).",
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": "1965",
+      "title": "5개 종목 정기 고연전 체제 확립",
+      "text": "야구·농구·아이스하키(빙구)·럭비·축구 5개 종목의 정기 대항전이 본격적으로 정착했다. 공식 통산 전적은 이 해를 원년으로 삼는다.",
+      "sourceIds": [
+        "wiki_koyonjeon",
+        "ku_official_2025"
+      ]
+    },
+    {
+      "year": "1972·1975·1980·1996",
+      "title": "사회·학내 사정으로 인한 미개최",
+      "text": "계엄·휴교·학내 사태 등으로 정기전이 열리지 못한 해가 있었다. 본 DB에서는 무승부가 아닌 '미개최'로 구분한다.",
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": "2014",
+      "title": "사상 첫 전승을 향한 4승 1패",
+      "text": "야구·농구·빙구·럭비를 모두 이기고 축구만 아쉽게 내주며 4승 1패로 종합 우승을 거뒀다.",
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": "2020–2021",
+      "title": "코로나19로 오프라인 정기전 취소",
+      "text": "감염병 확산으로 2년 연속 오프라인 정기전이 취소됐고 일부 사이버 교류전으로 대체됐다.",
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": "2025",
+      "title": "60주년 정기 고연전, 3승 2패 종합 우승",
+      "text": "연세대 주최로 잠실·목동·고양에서 열린 60주년 정기전에서 야구·농구·럭비 승리로 종합 우승을 거두며 공식 보도 기준 통산 전적 우세(21승 11무 20패)를 회복했다.",
+      "sourceIds": [
+        "ku_official_2025"
+      ]
+    },
+    {
+      "year": "2026",
+      "title": "3승 2패 종합 우승, 최근 5년 무패 흐름",
+      "text": "10월 2~3일 열린 정기전에서 야구(2-0)·농구(69-53)·럭비(35-11)를 이기며 3승 2패로 종합 우승을 확정했다. 공식 보도 기준 통산 22승 11무 20패(원자료 개별 행 합산 22승 12무 20패 — 상충 안내 참조).",
+      "sourceIds": [
+        "kunews_2026_basket",
+        "kunews_2026_soccer",
+        "kunews_2026_rugby",
+        "ku_2026_baseball"
+      ]
+    }
+  ],
+  "classics": [
+    {
+      "year": 2026,
+      "sport": "야구",
+      "score": "고려 2 : 0 연세",
+      "title": "한규혁 결승 솔로 홈런과 정원진 7이닝 무실점",
+      "text": "잠실야구장에서 정원진이 7이닝 5탈삼진 무실점으로 마운드를 지켰고, 한규혁의 홈런과 이정진의 적시타로 승기를 굳혔다.",
+      "videoId": "Zb4H_3lnRPU",
+      "outlet": "SPORTS KU",
+      "sourceIds": [
+        "ku_2026_baseball"
+      ]
+    },
+    {
+      "year": 2026,
+      "sport": "럭비",
+      "score": "고려 35 : 11 연세",
+      "title": "전반 0-8 열세를 뒤집은 후반 대역전",
+      "text": "목동종합운동장에서 전반 0-8로 뒤졌으나 후반 연속 트라이를 터뜨리며 24점 차 대승으로 종합 우승을 확정 지었다.",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51553",
+      "outlet": "고대신문",
+      "sourceIds": [
+        "kunews_2026_rugby",
+        "kunews_2026_photo"
+      ]
+    },
+    {
+      "year": 2026,
+      "sport": "농구",
+      "score": "고려 69 : 53 연세",
+      "title": "16점 차 완승, 코트 위의 압도적 에너지",
+      "text": "공수 균형 속에 연세대를 16점 차로 제압하며 정규 시즌과 정기전 상승세를 이어 갔다.",
+      "videoId": "kh0PU23F_is",
+      "outlet": "SPORTS KU",
+      "sourceIds": [
+        "kunews_2026_basket"
+      ]
+    },
+    {
+      "year": 2025,
+      "sport": "럭비",
+      "score": "고려 21 : 19 연세",
+      "title": "두 점 차 혈투 끝에 60주년 종합 우승",
+      "text": "고양종합운동장에서 끝까지 손에 땀을 쥐는 2점 차 승부 끝에 승리를 따내며 통산 전적 우세를 이끌었다.",
+      "url": "https://www.korea.edu/bbs/ko/44/121216/artclView.do",
+      "outlet": "고려대학교(고대투데이)",
+      "sourceIds": [
+        "ku_official_2025"
+      ]
+    },
+    {
+      "year": 2024,
+      "sport": "농구",
+      "score": "고려 54 : 57 연세",
+      "title": "마지막 버저까지 맞선 3점 차 승부",
+      "text": "종료 직전까지 포기하지 않은 명승부. SPORTS KU가 벤치캠과 경기 스케치를 기록했다.",
+      "videoId": "z4u47NTU9ro",
+      "outlet": "SPORTS KU",
+      "sourceIds": [
+        "wiki_koyonjeon",
+        "sportsku_yt"
+      ]
+    }
+  ],
+  "mediaHub": [
+    {
+      "priority": "최우선",
+      "name": "SPORTS KU 유튜브",
+      "desc": "2024·2026 정기 고연전 경기 하이라이트, 벤치캠, 선수 인터뷰 공식 채널.",
+      "url": "https://www.youtube.com/channel/UCAEYihfRjePWfM9_663Z6pQ"
+    },
+    {
+      "priority": "최우선",
+      "name": "SPORTS KU 네이버 블로그",
+      "desc": "종목별 시즌 결산, 고연전 프리뷰·리뷰, 선수 인터뷰 기사 아카이브.",
+      "url": "https://blog.naver.com/sportsku"
+    },
+    {
+      "priority": "최우선",
+      "name": "SPORTS KU 인스타그램 (@sports_ku)",
+      "desc": "현장 사진·속보·숏폼 소식 공식 계정.",
+      "url": "https://www.instagram.com/sports_ku/"
+    },
+    {
+      "priority": "최우선",
+      "name": "캠퍼스프레스 · SPORTS KU 모음",
+      "desc": "SPORTS KU의 최신 기사와 영상을 한곳에 모은 피드.",
+      "url": "https://campuspress.kr/outlet/SPORTS%20KU"
+    },
+    {
+      "priority": "사진·기록",
+      "name": "Photo KU (2011~2019)",
+      "desc": "고려대학교 공식 사진 아카이브. 2011~2019년 정기 고연전 사진이 연도별로 분류돼 있다(허락 확인 전 링크만 제공).",
+      "url": "https://photo.korea.ac.kr/"
+    },
+    {
+      "priority": "언론·아카이브",
+      "name": "고대신문 고연전 특집",
+      "desc": "종목별 속보·전력분석·사진기획 기사.",
+      "url": "https://www.kunews.ac.kr/"
+    },
+    {
+      "priority": "공식·연맹",
+      "name": "KUSF 한국대학스포츠협의회",
+      "desc": "대학스포츠 U-리그 및 경기 기록.",
+      "url": "https://www.kusf.or.kr/"
+    },
+    {
+      "priority": "공식·아카이브",
+      "name": "고려대학교 디지털아카이브",
+      "desc": "과거 고연전 및 대학 체육 사료 검색.",
+      "url": "https://archives.korea.ac.kr/"
+    }
+  ],
+  "conflicts": [
+    {
+      "year": "1965~2025 통산 (2026 포함)",
+      "topic": "원자료 자동 합산 통산 전적 vs 고려대 공식 보도(2025) 무승부 1회 차이",
+      "detail": "원자료(위키백과) 합산: 1965~2025 21승 12무 20패 (2026 포함 22승 12무 20패). 고려대 공식 보도(2025.11.26)는 21승 11무 20패(2026 포함 22승 11무 20패)로 무승부 1회 차이가 있다. 2019년(2경기 취소, 1승 2패) 및 2024년(럭비 취소, 2승 2패) 등 취소 경기 포함 연도의 무승부 산정 기준 차이로 추정되며 추가 아카이브 확인이 필요하다.",
+      "sourceIds": [
+        "ku_official_2025",
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": "농구 무승부(1965~2025)",
+      "topic": "위키백과 농구 표 합계 행(5무) vs 개별 연도 행(4무) 불일치",
+      "detail": "위키백과 요약 행에는 농구 '25고 5무 23연'으로 적혀 있으나, 개별 연도 행 전수 합산 시 1969·1977·1979·2016년 4회 무승부 및 고려대 26승 4무 23패로 계산된다. 본 DB는 원자료 행에서 자동 계산한 수치를 사용한다.",
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    },
+    {
+      "year": "1925~1964 비정기전 포함 여부",
+      "topic": "정기전과 비정기전 합산 기준 차이",
+      "detail": "정기 고연전은 5개 종목 체제가 확립된 1965년을 공식 원년으로 삼는다. 본 DB는 정기전(1965~2026)과 비정기전(1946~1964)을 완전히 분리해 집계하며 통산 전적에 비정기전을 섞지 않는다.",
+      "sourceIds": [
+        "wiki_koyonjeon",
+        "ku_official_2025"
+      ]
+    },
+    {
+      "year": "우천·태풍·서스펜디드 경기 판정",
+      "topic": "취소 경기 포함 연도의 종합 승패 및 주최 명칭",
+      "detail": "2019년(럭비·축구 취소) 및 2024년(럭비 취소) 등 일부 경기가 취소된 해는 실제 치러진 경기의 승·패 수만으로 계산했다. 짝수 해는 고려대 주최('고연전'), 홀수 해는 연세대 주최('연고전')가 관례다.",
+      "sourceIds": [
+        "wiki_koyonjeon"
+      ]
+    }
+  ],
+  "missingData": [
+    {
+      "area": "1965~2023 개별 경기 일자·경기장",
+      "reason": "위키백과 원자료 테이블에 스코어는 전수 포함돼 있으나 개별 경기의 정확한 날짜·구장 정보는 빠져 있음.",
+      "nextAction": "고대신문 아카이브·고려대 디지털아카이브에서 연도별 날짜·경기장 보강"
+    },
+    {
+      "area": "1925~1945 보전·연전 기록",
+      "reason": "정기전 원년(1965) 및 해방 이후 비정기전(1946~1964) 표만 확보됨.",
+      "nextAction": "고려대 100년사·디지털아카이브 사료와 대조해 보강"
+    },
+    {
+      "area": "2026 럭비·야구 고대신문 개별 기사 URL",
+      "reason": "고대신문 검색 페이지 JS 렌더링으로 야구·럭비 기사 정확한 idxno 미확보(스코어·일자는 korea.edu/SPORTS KU/고대신문 보도 요약으로 교차 확인).",
+      "nextAction": "고대신문 특집 메뉴에서 idxno 직접 확인 후 링크 교체"
+    },
+    {
+      "area": "기록사진 직접 게재 이용 허락",
+      "reason": "Photo KU·SPORTS KU·고대신문·고대투데이 사진은 이용 허락 미확인 상태라 본 사이트에 복제·직접 삽입하지 않고 원문 링크 카드로 연결함.",
+      "nextAction": "각 매체 허락 확보 시에만 출처 표기와 함께 게재"
+    }
+  ]
+}

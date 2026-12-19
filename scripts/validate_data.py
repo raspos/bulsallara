@@ -1,0 +1,208 @@
+import json
+import os
+import pathlib
+import subprocess
+import sys
+
+ROOT = pathlib.Path(r"c:\Users\kimwo\OneDrive\바탕 화면\_Projects\bulsallara")
+DATA_DIR = ROOT / "data"
+REPORT_PATH = ROOT / "research" / "validation_report.json"
+
+errors = []
+warnings = []
+summary = {}
+
+
+def err(msg):
+    errors.append(msg)
+    print(f"[FAIL] {msg}")
+
+
+def warn(msg):
+    warnings.append(msg)
+    print(f"[WARN] {msg}")
+
+
+def ok(msg):
+    print(f"[OK]   {msg}")
+
+
+# 1. Valid JSON parse for every file in data/*.json
+loaded = {}
+for p in sorted(DATA_DIR.glob("*.json")):
+    try:
+        loaded[p.name] = json.loads(p.read_text(encoding="utf-8"))
+        ok(f"JSON valid: data/{p.name}")
+    except Exception as e:
+        err(f"JSON invalid: data/{p.name} ({e})")
+
+# 2. admissions_explorer.json checks
+ae = loaded.get("admissions_explorer.json")
+if ae:
+    depts = ae.get("departments", [])
+    recs = ae.get("records", [])
+    srcs = ae.get("sources", {})
+    seoul_d = [d for d in depts if d.get("campus") == "seoul"]
+    sejong_d = [d for d in depts if d.get("campus") == "sejong"]
+    other_d = [d for d in depts if d.get("campus") not in ("seoul", "sejong")]
+    if other_d:
+        err(f"admissions_explorer: {len(other_d)} departments missing valid campus")
+    dept_campus = {d["id"]: d["campus"] for d in depts}
+    allowed_metrics = {"grade50", "grade70", "gradeMean", "gradeMin", "csatPct50", "csatPct70", "csatPctMean", "converted70", "waitlistRank"}
+    bad_campus = 0
+    bad_src = 0
+    bad_metric_key = 0
+    bad_verified = 0
+    mixed_metrics = 0
+    for r in recs:
+        if r.get("campus") != dept_campus.get(r.get("deptId")):
+            bad_campus += 1
+        if r.get("sourceId") not in srcs:
+            bad_src += 1
+        if not r.get("verifiedAt"):
+            bad_verified += 1
+        m = r.get("metrics") or {}
+        if set(m.keys()) != allowed_metrics:
+            bad_metric_key += 1
+        # Confirm no string mixing in numeric fields
+        for k, v in m.items():
+            if v is not None and not isinstance(v, (int, float)):
+                mixed_metrics += 1
+    if bad_campus: err(f"admissions_explorer: {bad_campus} records campus mismatch")
+    if bad_src: err(f"admissions_explorer: {bad_src} records missing sourceId")
+    if bad_verified: err(f"admissions_explorer: {bad_verified} records missing verifiedAt")
+    if bad_metric_key: err(f"admissions_explorer: {bad_metric_key} records bad metric keys")
+    if mixed_metrics: err(f"admissions_explorer: {mixed_metrics} non-numeric metric values")
+    summary["admissions"] = {
+        "departments_total": len(depts),
+        "departments_seoul": len(seoul_d),
+        "departments_sejong": len(sejong_d),
+        "records_total": len(recs),
+        "years_in_records": sorted(set(r["year"] for r in recs)),
+        "macro_trends": len(ae.get("macroTrends", [])),
+    }
+    ok(f"admissions_explorer checked: seoul={len(seoul_d)}, sejong={len(sejong_d)}, records={len(recs)}")
+
+# 3. koyonjeon.json checks & independent tally recomputation
+kj = loaded.get("koyonjeon.json")
+if kj:
+    reg = kj.get("regular", [])
+    years = [r["year"] for r in reg]
+    expected_years = list(range(1965, 2027))
+    if sorted(years) != expected_years:
+        err(f"koyonjeon: regular years mismatch (got {len(years)}, expected {len(expected_years)})")
+    sports = ["baseball", "basketball", "icehockey", "rugby", "soccer"]
+    ov = {"ku": 0, "draw": 0, "yu": 0, "cancelled_years": 0, "held_years": 0}
+    sp_tot = {sp: {"ku": 0, "draw": 0, "yu": 0, "cancelled": 0, "unverified": 0} for sp in sports}
+    bad_results = 0
+    for y in reg:
+        if y["status"] != "held":
+            ov["cancelled_years"] += 1
+            for sp in sports:
+                m = y["matches"][sp]
+                if m["result"] != "X":
+                    bad_results += 1
+                sp_tot[sp]["cancelled"] += 1
+            continue
+        ov["held_years"] += 1
+        kw = yw = 0
+        for sp in sports:
+            m = y["matches"][sp]
+            if m["status"] == "played":
+                if m["ku"] is None or m["yu"] is None:
+                    bad_results += 1
+                exp_r = "KU" if m["ku"] > m["yu"] else "YU" if m["yu"] > m["ku"] else "D"
+                if m["result"] != exp_r:
+                    bad_results += 1
+            if m["result"] == "KU":
+                kw += 1; sp_tot[sp]["ku"] += 1
+            elif m["result"] == "YU":
+                yw += 1; sp_tot[sp]["yu"] += 1
+            elif m["result"] == "D":
+                sp_tot[sp]["draw"] += 1
+            elif m["result"] == "X":
+                sp_tot[sp]["cancelled"] += 1
+            else:
+                sp_tot[sp]["unverified"] += 1
+        if kw > yw: ov["ku"] += 1
+        elif yw > kw: ov["yu"] += 1
+        else: ov["draw"] += 1
+    if bad_results:
+        err(f"koyonjeon: {bad_results} match result logic mismatches")
+    # Compare 1965-2025 note vs official 21W 11D 20L
+    if (ov["ku"], ov["draw"], ov["yu"]) != (22, 11, 20):
+        warn(f"koyonjeon 1965-2026 auto tally {ov['ku']}W-{ov['draw']}D-{ov['yu']}L differs from press 22W-11D-20L (documented in conflicts[])")
+    summary["koyonjeon"] = {
+        "regular_years": len(reg),
+        "irregular_entries": len(kj.get("irregular", [])),
+        "overall_1965_2026": ov,
+        "by_sport": sp_tot,
+    }
+    ok(f"koyonjeon checked: {len(reg)} regular years, {len(kj.get('irregular', []))} irregular entries, tally={ov['ku']}W-{ov['draw']}D-{ov['yu']}L")
+
+# 4. voices102.json checks
+v102 = loaded.get("voices102.json")
+if v102:
+    vs = v102.get("voices", [])
+    ids = [v["id"] for v in vs]
+    if len(ids) != len(set(ids)):
+        err("voices102: duplicate IDs detected")
+    bad_grp = [v["id"] for v in vs if v.get("group") not in ("floor", "interview", "scene")]
+    if bad_grp:
+        err(f"voices102: invalid group on {bad_grp}")
+    floor = [v for v in vs if v.get("group") == "floor"]
+    floor_vid = [v for v in floor if v.get("kutv") or v.get("video") or v.get("threads")]
+    interviews = [v for v in vs if v.get("group") == "interview"]
+    scenes = [v for v in vs if v.get("group") == "scene"]
+    summary["voices102"] = {
+        "total_cards": len(vs),
+        "floor": len(floor),
+        "floor_with_video": len(floor_vid),
+        "interviews": len(interviews),
+        "interviews_with_video": sum(1 for v in interviews if v.get("video") or v.get("kutv") or v.get("threads")),
+        "scenes": len(scenes),
+    }
+    ok(f"voices102 checked: total={len(vs)}, floor={len(floor)} (video={len(floor_vid)}), interview={len(interviews)}, scene={len(scenes)}")
+
+# 5. history.json vs chronicle.json consistency (2011 & 2016)
+hist = loaded.get("history.json")
+chron = loaded.get("chronicle.json")
+if hist and chron:
+    a11 = next((a for a in hist["assemblies"] if a["year"] == "2011"), None)
+    a16 = next((a for a in hist["assemblies"] if a["year"] == "2016"), None)
+    c11 = next((e for e in chron["events"] if e["id"] == "ku-history-32"), None)
+    c16 = next((e for e in chron["events"] if e["id"] == "ku-history-34"), None)
+    if not (a11 and "2011년 3월 31일" in a11["date"] and c11 and c11["date"] == "2011-03-31"):
+        err("2011 student assembly date mismatch between history.json and chronicle.json")
+    else:
+        ok("2011 student assembly date aligned (2011-03-31)")
+    if not (a16 and "4개 안건" in a16["agenda"] and "네 개 안건" in a16["note"] and c16 and "네 안건" in c16["title"]):
+        err("2016 student assembly agenda count mismatch between history.json and chronicle.json")
+    else:
+        ok("2016 student assembly agenda count aligned (4 agendas)")
+
+# 6. Ban 'ANAM 1905' across all public files
+banned = "ANAM 1905"
+hits = []
+for sub in list(ROOT.glob("*.html")) + list((ROOT / "js").glob("*.js")) + list((ROOT / "css").glob("*.css")) + list(DATA_DIR.glob("*.json")):
+    txt = sub.read_text(encoding="utf-8", errors="ignore")
+    if banned in txt.upper():
+        hits.append(str(sub.relative_to(ROOT)))
+if hits:
+    err(f"Banned string '{banned}' found in: {hits}")
+else:
+    ok(f"Zero occurrences of '{banned}' in public HTML/JS/CSS/JSON")
+
+# 7. Verify css/style.css is completely untouched
+diff = subprocess.run(["git", "-C", str(ROOT), "diff", "--", "css/style.css"], capture_output=True, text=True).stdout.strip()
+if diff:
+    err("css/style.css was modified (user requested design preservation)")
+else:
+    ok("css/style.css untouched (0 lines changed)")
+
+# 8. Save report
+REPORT_PATH.parent.mkdir(parents=True, exist_ok=True)
+report = {"errors": errors, "warnings": warnings, "summary": summary}
+REPORT_PATH.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+print(f"\nVALIDATION DONE: {len(errors)} errors, {len(warnings)} warnings -> {REPORT_PATH}")
+sys.exit(1 if errors else 0)

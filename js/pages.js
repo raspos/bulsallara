@@ -19,16 +19,28 @@
 
   /* ---------- 메인 ---------- */
   async function home() {
-    await load(["sources", "assembly", "voices102", "scenes", "news", "history", "rankings", "admissions"]);
+    await load(["sources", "assembly", "voices102", "scenes", "news", "history", "rankings", "admissions", "admissions_explorer", "koyonjeon"]);
     $("#homeNums").innerHTML = numsHTML(false) + `<a class="more" href="assembly.html">그날의 숫자와 시간 전체 보기</a>`;
     $("#homeClips").innerHTML = `<div class="vgrid home">${pick(D.voices102.voices, D.voices102.home).map((v) => voiceCard(v, { short: true })).join("")}</div><a class="more" href="voices.html">102개의 목소리 전체 보기</a>`;
     $("#homeScenes").innerHTML = `<div class="scenes">${pick(D.scenes.scenes, ["s-cold", "s-count", "s-pass"]).map(sceneHTML).join("")}</div><a class="more" href="assembly.html#scenes">장면 더 보기</a>`;
     $("#homeNews").innerHTML = newsRows(D.news.items.slice(0, 5)) + `<a class="more" href="today.html">고려대 TODAY</a>`;
-    const r = D.rankings.headline, e = D.history.eras.find((x) => x.id === "e1960");
+    const r = D.rankings.headline;
+    const AE = D.admissions_explorer;
+    const seoulDeptN = AE.departments.filter((d) => d.campus === "seoul").length;
+    const sejongDeptN = AE.departments.filter((d) => d.campus === "sejong").length;
+    const kjStats = window.KOYONJEON_DB ? window.KOYONJEON_DB.computeStats(D.koyonjeon.regular) : null;
+    const kjLine = kjStats ? `정기전(1965–2026) 원자료 기준 ${kjStats.overall.ku}승 ${kjStats.overall.draw}무 ${kjStats.overall.yu}패` : "1965–2026 연도별·종목별 기록";
+    if ($("#homeHub")) {
+      $("#homeHub").innerHTML = `<div class="cats">
+        <a class="cat" href="admission.html"><span class="k">입시 탐색기</span><div class="t">최근 5개년 서울·세종 입시 데이터</div><p>서울 ${seoulDeptN}개 · 세종 ${sejongDeptN}개 모집단위, ${fmt(AE.records.length)}건 기록, 2028 시행계획 변경사항.</p></a>
+        <a class="cat" href="koyonjeon.html"><span class="k">고연전 DB</span><div class="t">${esc(kjLine)}</div><p>야구·농구·아이스하키·럭비·축구 연도×종목 승패 히트맵과 SPORTS KU 영상.</p></a>
+        <a class="cat" href="voices.html"><span class="k">102개의 목소리</span><div class="t">그날 밤 단상에 선 학생들의 기록</div><p>실제 총회 발언과 인터뷰를 구분해 집계하고 원 영상으로 연결.</p></a>
+      </div>`;
+    }
     $("#homeCats").innerHTML = `<div class="cats">
       <a class="cat" href="history.html"><span class="k">고대의 역사</span><div class="t">1960년 4월 18일, 3천여 명이 거리로</div><p>보성전문에서 2026년 학생총회까지. 학생들이 함께 결정한 순간들.</p></a>
       <a class="cat" href="today.html"><span class="k">고려대 TODAY</span><div class="t">중앙일보 대학평가 공동 1위</div><p>${r.score}점 / ${r.maxScore}점 · 학생성과 부문 1위</p></a>
-      <a class="cat" href="admission.html"><span class="k">우리 아이 고대 보내기</span><div class="t">초등학생부터 고3까지</div><p>입시 경쟁보다 관심사와 읽기, 진로 탐색부터.</p></a>
+      <a class="cat" href="admission.html#roadmap"><span class="k">우리 아이 고대 보내기</span><div class="t">초등학생부터 고3까지</div><p>입시 경쟁보다 관심사와 읽기, 진로 탐색부터.</p></a>
     </div>`;
   }
 
@@ -112,7 +124,7 @@
       <div class="vw">${esc(who)}${v.role ? `<span>${esc(v.role)}</span>` : ""}</div>
       ${lines ? `<details class="fold"><summary>기사에 실린 발언 보기</summary><div class="fold-body"><ul class="vlines">${lines}</ul><p class="muted small">전체 발언은 위 영상에서 들을 수 있다.</p></div></details>` : ""}
       ${rel ? `<details class="fold"><summary>관련 영상</summary><div class="fold-body"><ul class="srcs">${rel}</ul></div></details>` : ""}
-      ${srcFold(v.sources || [])}
+      ${srcFold(v.sources || [], "출처 보기", v.verification ? `<p class="small muted">검증: ${esc(v.verification.quoteBasis || "")}${v.verification.timecodeNote ? " · " + esc(v.verification.timecodeNote) : ""} · 원본 음성 직접 대조: ${v.verification.audioVerified ? "완료" : "대기"}</p>` : "")}
       <button class="share" data-share="${esc(v.id)}">이 발언 공유</button>
     </article>`;
   }
@@ -127,8 +139,10 @@
     let kind = "all", q = "";
     const norm = (s) => String(s || "").toLowerCase();
     const recs = V.voices.filter((v) => v.counted !== false);
-    const vids = recs.filter((v) => v.kutv || v.video || v.threads);
-    $("#vCount").innerHTML = `<div class="num"><b>${fmt(V.total)}</b><span>마이크를 잡은 학생<small>${esc(V.totalSrc)}</small></span></div><div class="num"><b>${recs.length}</b><span>이 기록관이 확보한 발언</span></div><div class="num"><b>${vids.length}</b><span>영상으로 볼 수 있는 발언</span></div>`;
+    const floorRecs = recs.filter((v) => (v.group || (v.kind === "interview" ? "interview" : v.kind === "scene" ? "scene" : "floor")) === "floor");
+    const floorVids = floorRecs.filter((v) => v.kutv || v.video || v.threads);
+    const otherRecs = recs.filter((v) => v.group === "interview" || v.group === "scene" || v.kind === "interview" || v.kind === "scene");
+    $("#vCount").innerHTML = `<div class="num"><b>${fmt(V.total)}</b><span>마이크를 잡은 학생<small>${esc(V.totalSrc)}</small></span></div><div class="num"><b>${floorRecs.length}</b><span>확보한 총회 발언<small>인터뷰·현장 장면 제외</small></span></div><div class="num"><b>${floorVids.length}</b><span>영상 확보 총회 발언<small>KUTV·언론·SNS 원문</small></span></div><div class="num"><b>${otherRecs.length}</b><span>인터뷰 · 현장 장면<small>총회 발언과 별도 집계</small></span></div>`;
     const draw = () => {
       const list = V.voices.filter((v) => (kind === "all" || v.kind === kind) && (!q || norm([v.quote, v.headline, v.dept, v.year, v.role, (v.lines || []).map((l) => l.text).join(" ")].join(" ")).includes(norm(q))));
       $("#vList").innerHTML = list.length ? `<div class="vgrid">${list.map((v) => voiceCard(v)).join("")}</div>` : `<p class="muted">찾는 발언이 없다.</p>`;
@@ -185,6 +199,7 @@
   /* ---------- 입시 ---------- */
   async function admission() {
     await load(["admissions"]);
+    if (window.ADMISSION_EXPLORER) await window.ADMISSION_EXPLORER.init();
     const A = D.admissions; let st = 0;
     const draw = () => {
       const s = A.roadmap[st];
@@ -219,6 +234,11 @@
     $("#abTasks").innerHTML = `<details class="fold"><summary>아직 확인하지 못한 것 (${D.tasks.tasks.length}건)</summary><div class="fold-body"><ul>${D.tasks.tasks.map((t) => `<li><b>${esc(t.area)}</b> ${esc(t.item)} <span class="muted">— ${esc(t.why)}</span></li>`).join("")}</ul></div></details>`;
   }
 
-  const R = { home, assembly, voices, history: historyPage, today, admission, support, about };
+  /* ---------- 고연전 DB ---------- */
+  async function koyonjeon() {
+    if (window.KOYONJEON_DB) await window.KOYONJEON_DB.init();
+  }
+
+  const R = { home, assembly, voices, history: historyPage, today, admission, koyonjeon, support, about };
   (R[page] || (async () => {}))().catch((e) => { console.error(e); const m = document.querySelector("main"); m && m.insertAdjacentHTML("afterbegin", `<p class="notice wrap">데이터를 불러오지 못했다. 웹 서버로 열어야 한다.</p>`); }).finally(() => document.dispatchEvent(new Event("site:ready")));
 })();

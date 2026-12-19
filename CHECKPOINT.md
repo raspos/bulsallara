@@ -1,0 +1,99 @@
+# CHECKPOINT — 「압제를 불살라라」 2.0 STEP 1
+
+최종 갱신: 2026-12-19
+
+## 1. 완료 작업
+- **기존 현황 및 1.1 배포 대조**:
+  - 운영 사이트(`https://ku.databrew.co.kr/`) 16개 주요 파일이 로컬 `main`(`dc22f13`)과 LF 기준 100% 일치 확인 (1.1 모션 개선은 이미 운영 배포 완료 → 중복 배포 방지).
+  - 운영 게시판 API(`https://bulsallara-board.raspos.workers.dev/api/posts`) 정상 응답 및 실제 게시글 1건(`30ebea7b05b7`, "나의 사랑, 나의 고대") 보존 확인.
+  - 데이터 사용 맵 정리: 실제 사용 12개(`assembly`, `voices102`, `chronicle`, `history`, `scenes`, `videos`, `rankings`, `admissions`, `news`, `support`, `tasks`, `sources`) + 미사용 레거시 2개(`clips.json`, `voices.json`, 삭제 않고 유지).
+- **백업 및 브랜치**:
+  - Git 주석 태그 `backup/v1.1-pre-2.0` (`dc22f13`) 생성.
+  - 로컬 번들 백업 `research/backup_v1.1_dc22f13.bundle` 생성.
+  - 개발 브랜치 `feat/2.0-step1` 생성.
+- **디자인 보존 원칙 준수**:
+  - 사용자 지시("디자인은 웬만하면 손 안댔으면 좋겠어") 반영 → **`css/style.css` 0줄 변경**.
+  - 신규 데이터 페이지(`admission.html`, `koyonjeon.html`)에만 최소 scoped `css/datahub.css` 추가.
+- **2.0 STEP 1 A. 고려대학교 입시 탐색기 구축**:
+  - `scripts/collect_admissions.py` → `data/admissions_explorer.json` 생성.
+  - 서울캠퍼스 75개 / 세종캠퍼스 47개(총 122개 모집단위), 2022~2027학년도 공식 최종경쟁률(`ratio.uwayapply.com`) **3,881건** 레코드(모집·지원·경쟁률) 및 거시 추이 22건 파싱 완료.
+  - 서울·세종 2028학년도 대입전형 시행계획 PDF 원문 파싱 완료(수능 최저 변경표, 2028 주요 변경사항 반영).
+  - `js/admissions-explorer.js` + `admission.html` 구현: 캠퍼스 분리 전환, 학년도/시기/전형/단과대 필터, 검색, URL 동기화, SVG 추이 차트, 최대 4개 학과 비교, 학과 상세 공유 URL(`#dept/<id>`), 2028 변경표, 등록금/장학금/기숙사 공식 링크, 기존 초등~고3 학부모 가이드(`#roadmap`) 완전 보존.
+- **2.0 STEP 1 B. 고연전 데이터베이스 구축**:
+  - `scripts/collect_koyonjeon.py` → `data/koyonjeon.json` 생성.
+  - 정기전 **1965~2026년 62개년 전수** + 비정기전(1946~1964) 20건 완전 분리.
+  - 원자료(`regular[]`) 기반 자동 계산 통산 전적: **22승 12무 20패**(개최 54회 / 미개최 8회), 종목별 전적(야구 28-6-19, 농구 27-4-23, 아이스하키 18-9-26, 럭비 23-3-25, 축구 21-12-20), 최다 연승/연패, 시대별 추이 자동 계산.
+  - `koyonjeon.html` + `js/koyonjeon.js` 구현: 연도×5종목 승패 히트맵(고려 크림슨/연세 블루/무 회색/미개최 사선/미확인 점선 + 텍스트·기호), 셀/연도 클릭 상세(`#year/<YYYY>`, `#match/<YYYY>-<sport>`), SPORTS KU 유튜브 임베드(2024·2026), Photo KU(2011~2019)·고대신문·고려대 2025 공식 보도 링크 허브, 명승부·역사·비정기전 분리.
+- **2.0 STEP 1 C. 102개의 목소리 보완**:
+  - 전 카드에 `group`(`floor`/`interview`/`scene`) 및 `verification`(`quoteBasis`/`timecodeVerified`/`audioVerified`) 부여.
+  - 검증된 신규 영상 2건 추가: 조선일보 개별 자유발언(`sX0d6-qKy14`, KUTV 출처), KBS 바이오공학부 인터뷰(`Z9zHqYkyPcM`).
+  - 최신 자동 집계: 총 25카드 = **실제 총회 발언 18건(영상 확보 16건)** + 총회 이후 인터뷰 6건(영상 1건) + 현장 장면 1건.
+- **D.1~D.5 기존 오류 수정 및 검증**:
+  - D.1: `history.json` 2016년 학생총회 안건 수 3개 → **4개 안건 가결**(고대신문 `idxno=23701` 대조: 1안 1,816 / 2안 1,892 / 3안 2,054 / 4안 가결).
+  - D.2: `history.json` 2011년 학생총회 일자 미확인 → **2011년 3월 31일**(개의 1,555명/정족수 1,519명, `chronicle.json`과 일치).
+  - D.3: `index.html` 학생총회 섹션에 안건·배경 요약 및 `<details class="fold">` 추가.
+  - D.4: 모든 `voices102.json` 카드에 `quoteBasis`/`timecodeVerified`/`audioVerified` 투명 기록(자동 자막은 인용 근거로 미사용).
+  - D.5: 역사 기록사진 5건 Wikimedia Commons API 라이선스 확인 완료(아래 표 참조).
+
+### D.5 역사 기록사진 Wikimedia Commons API 검수 결과
+| ID | 연도 | HTTP | 저장 라이선스 | Wikimedia 라이선스 | 저작자 |
+|---|---|---|---|---|---|
+| `ku-history-06` | 1934 | 200 | CC BY-SA 3.0 | CC BY-SA 3.0 | Ksiom |
+| `ku-history-12` | 1964 | 200 | 공공누리 제1유형 | KOGL Type 1 | 한국정책방송원(KTV) |
+| `ku-history-15` | 1971 | 200 | 공공누리 제0유형(자유이용) | N/A (공유마당 출처) | 셀수스협동조합 |
+| `ku-history-31` | 2006 | 200 | CC BY-SA 3.0 | CC BY-SA 3.0 | Mineralsab |
+| `ku-history-33` | 2013 | 429(요청제한) | 퍼블릭 도메인 | Public domain | Self-made |
+
+## 2. 수정 및 추가한 파일
+- 신규: `css/datahub.css`, `koyonjeon.html`, `js/koyonjeon.js`, `js/admissions-explorer.js`, `data/admissions_explorer.json`, `data/koyonjeon.json`, `scripts/collect_admissions.py`, `scripts/collect_koyonjeon.py`, `scripts/validate_data.py`, `CHECKPOINT.md`
+- 수정: `index.html`, `admission.html`, `js/site.js`, `js/pages.js`, `data/history.json`, `data/sources.json`, `data/voices102.json`, `sitemap.xml`, 기존 HTML 캐시 버전 쿼리(`?v=20261219v2`)
+- **무수정 보존**: `css/style.css` (0줄 변경), `assets/poster/*`, `js/motion.js`, `js/board.js`, `js/config.js`, `worker/*`, `data/clips.json`, `data/voices.json`, `HANDOFF.md`
+
+## 3. 현재 브랜치와 커밋
+- 브랜치: `feat/2.0-step1` (기준 `dc22f13`, 태그 `backup/v1.1-pre-2.0`)
+- 푸시 여부: **미푸시 (로컬 커밋만 완료, `main` 미병합)**
+
+## 4. 확보한 자료와 출처
+- 서울·세종 입학처 공식 최종경쟁률 (`ratio.uwayapply.com`, 2022~2027)
+- 서울 2028·2027 입학전형시행계획 PDF, 세종 2028 대학입학전형 시행계획 PDF (`oku.korea.ac.kr`)
+- 서울 전공안내 PDF 링크 64건 (`oku.korea.ac.kr/oku/cms/FR_CON/index.do?MENU_ID=820`)
+- 한국어 위키백과 `고려대학교–연세대학교 정기전` (1946~2025)
+- 고려대 공식 2025 정기 고연전 보도 (`korea.edu/bbs/ko/44/121216/artclView.do`)
+- 고대신문 2026 고연전 농구(`51518`)·아이스하키(`51536`)·축구(`51567`)·사진기획(`51553`) 및 2016 학생총회(`23701`)
+- SPORTS KU 유튜브(`UCAEYihfRjePWfM9_663Z6pQ`, 2024·2026 영상), 블로그, 인스타(`@sports_ku`), 캠퍼스프레스
+- Photo KU (`photo.korea.ac.kr`, 2011~2019 분류)
+- 조선일보(`sX0d6-qKy14`), KBS 뉴스(`Z9zHqYkyPcM`)
+
+## 5. 미확인 데이터 (후속 수집 목록)
+1. **입시 성적 지표(70%컷·평균·백분위)**: 서울은 영상/어디가 중심, 세종 2026 정시 리플릿 PDF는 이미지형이라 추정치 입력 없이 `null` 결측 처리. 어디가(adiga.kr) 원자료 확보 후 분리 키에 입력 예정.
+2. **학과별 교육과정·진로 요약 텍스트** (서울 PDF 64건 본문 정제, 세종 학과도감 6종).
+3. **등록금·장학금·기숙사 수용률 정량 수치** (대학알리미 2026 공시 서울·세종 분리 원자료).
+4. **2027학년도 정시 최종경쟁률** (2026-12-19 기준 마감 전).
+5. **고연전 상충/미확인**:
+   - 원자료(위키백과) 합산 1965~2026 **22승 12무 20패** vs 고려대 공식 보도(2025년 21승 11무 20패 → 2026년 22승 11무 20패) 무승부 1회 차이(취소 경기 포함 2019/2024년 산입 기준 확인 필요).
+   - 위키백과 농구 요약 행(5무) vs 개별 행 합산(4무: 1969·1977·1979·2016) 불일치.
+   - 1965~2023 개별 경기 일자·구장, 1925~1945 보전·연전 기록, 2026 고대신문 야구·럭비 개별 `idxno`.
+   - Photo KU·SPORTS KU·고대신문 사진 직접 게재 허락(현재 원문 링크 연결만 수행).
+6. **102개의 목소리**: 남은 발언자(약 84명) 수집, 원본 음성 직접 대조, `wZUiGWFTzjY` 단서 35명 KUTV 원본 교차 검증.
+
+## 6. 다음 작업
+1. 사용자 검토 후 운영 배포 승인 시 `main` 병합 및 푸시.
+2. STEP 1 보강: 어디가 성적 지표·대학알리미 정량 공시·고연전 무승부 1회 기준 대조(고대신문/응원단 아카이브)·102개의 목소리 지속 확충.
+3. 2027년 1월 정시 최종경쟁률 발표 시 `scripts/collect_admissions.py` 재실행 갱신.
+
+## 7. 검증 결과
+- `scripts/validate_data.py`: **0 errors, 1 warning** (고연전 무승부 1회 차이 `conflicts[]` 문서화).
+  - 전 16개 `data/*.json` 유효 JSON 통과.
+  - `ANAM 1905` 공개 파일 0건.
+  - `css/style.css` 0줄 변경 확인.
+  - `history.json` vs `chronicle.json` 2011/2016 일치 확인.
+- Playwright 검수 (`research/qa_report.json`): **flagged=0**.
+  - PC 1024px / 모바일 375px 전 7개 페이지 가로 넘침 0건, JS 콘솔 에러 0건.
+  - 1280px 데스크톱 헤더 8개 메뉴 1줄 정렬 확인(`mastOv=False`).
+  - 입시 탐색기(비교 패널·학과 상세 `#dept/...`·세종 전환) 및 고연전 DB(62행 히트맵·2020년대 7행 필터·2026 야구 클릭 상세/SPORTS KU 영상) 동작 통과.
+  - **1.1 `prefers-reduced-motion: reduce` 별도 검수 통과**: `index.html`, `voices.html`, `history.html` 모두 `html.m=false`, 포스터 `animationName=none`, 2,151명 Canvas 비어있지 않은 정지 완성 화면 확인(`cvNonEmpty=true`), 카드 `opacity=1`.
+  - **운영 게시판(`https://ku.databrew.co.kr/board.html`) 읽기 전용 검수 통과**: 모바일 375px·PC 1024px 모두 기존 게시글 로드(`loaded_existing_post=true`), 가로 넘침 0건, 에러 0건(글 작성·삭제 없음).
+
+## 8. 배포 상태
+- **로컬 완료 / 운영 배포 전 (사용자 승인 대기)**.
+- `git push`, `main` 병합, Worker 변경 일절 미실행.
