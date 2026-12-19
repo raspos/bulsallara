@@ -1,0 +1,756 @@
+{
+  "title": "압제를 불살라라 | 고대의 역사적 정신",
+  "as_of": "2026-12-19",
+  "editorial_note": "선별 연대기. 모든 사건은 고려대 직접 관련 근거를 갖춘 기록이며, 시기별 전수 목록은 아니다. 각 시대의 정치적 맥락과 사건의 성격은 다르다. 역사적 사건 중 논쟁적 사례도 포함한다. 출처 페이지의 사진은 이용 허락 확인 전 복제하지 말고 링크만 제공한다. 영상은 공식 임베드 허용 여부 확인 후 표시한다. 날짜가 불명확하면 표시일 범위 유지.",
+  "events": [
+    {
+      "id": "ku-history-01",
+      "date": "1905",
+      "date_label": "1905",
+      "title": "교육으로 나라를 지키겠다는 약속",
+      "category": "설립",
+      "body": "이용익이 교육구국을 내걸고 보성전문학교를 세웠다. 고려대학교의 출발점이다.",
+      "sources": [
+        {
+          "name": "고려대 공식 약사",
+          "url": "https://www.korea.ac.kr/ko/398/subview.do"
+        },
+        {
+          "name": "대한민국역사박물관",
+          "url": "https://archive.much.go.kr/data/01/folderView.do?idnbr=2016015452&jobdirSeq=355"
+        }
+      ],
+      "media_hint": "개교 당시 사진·학교 자료",
+      "featured": false
+    },
+    {
+      "id": "ku-history-02",
+      "date": "1919-03-01",
+      "date_label": "1919.03.01",
+      "title": "독립을 외친 보성전문 학생들",
+      "category": "독립운동",
+      "body": "보성전문 법과 학생 강기덕이 학생 대표로 3·1운동에 참여했다. 교장 윤익선과 학생 방정환은 독립 소식을 알리는 신문 제작에 관여했다.",
+      "sources": [
+        {
+          "name": "고려대 법학전문대학원 역사 자료",
+          "url": "https://lawschool.korea.ac.kr/law/history.do?article.offset=0&articleLimit=10&articleNo=125850&mode=view"
+        },
+        {
+          "name": "고려대 공식 연표",
+          "url": "https://www.korea.ac.kr/ko/399/subview.do?enc=Zm5jdDF8QEB8JTJGaGlzdCUyRmtvJTJGMiUyRnZpZXcuZG8lM0ZmaW5kQ2xTZXElM0QxMSUyNg%3D%3D"
+        }
+      ],
+      "media_hint": "강기덕 사진 및 조선독립신문",
+      "featured": true
+    },
+    {
+      "id": "ku-history-03",
+      "date": "1926-06-10",
+      "date_label": "1926.06.10",
+      "title": "6·10만세운동에 함께하다",
+      "category": "독립운동",
+      "body": "순종의 장례를 계기로 일어난 독립운동에 보성전문 학생들도 동참했다. 당시 학생들의 참여와 체포 기록이 남아 있다.",
+      "sources": [
+        {
+          "name": "국사편찬위원회 우리역사넷",
+          "url": "https://contents.history.go.kr/mobile/nh/view.do?levelId=nh_049_0040_0060_0040_0030"
+        }
+      ],
+      "media_hint": null,
+      "featured": false
+    },
+    {
+      "id": "ku-history-04",
+      "date": "1927",
+      "date_label": "1927",
+      "title": "울산 강연에서 일제 통치를 비판하다",
+      "category": "독립운동",
+      "body": "보성전문 학생 서정관이 순회강연 중 식민통치를 비판했다. 이 발언이 문제시되며 보전학생 울산설화사건으로 기록됐다.",
+      "sources": [
+        {
+          "name": "한국민족문화대백과사전",
+          "url": "https://encykorea.aks.ac.kr/Article/E0003440"
+        }
+      ],
+      "media_hint": null,
+      "featured": false
+    },
+    {
+      "id": "ku-history-05",
+      "date": "1929",
+      "date_label": "1929–1930",
+      "title": "광주에서 시작된 항일운동에 연대하다",
+      "category": "독립운동",
+      "body": "광주학생항일운동이 전국으로 확산되자 보성전문 학생들도 일본 제국주의를 비판하는 동조시위에 나섰다.",
+      "sources": [
+        {
+          "name": "한국민족문화대백과사전",
+          "url": "https://encykorea.aks.ac.kr/Article/E0003440"
+        },
+        {
+          "name": "국사편찬위원회",
+          "url": "https://contents.history.go.kr/mobile/kc/view.do?levelId=kc_i401100"
+        }
+      ],
+      "media_hint": null,
+      "featured": false
+    },
+    {
+      "id": "ku-history-06",
+      "date": "1934",
+      "date_label": "1934",
+      "title": "안암에 터를 잡다",
+      "category": "학교 역사",
+      "body": "재정난을 겪던 보성전문학교는 1932년 재단 인수를 거쳐 1934년 안암의 새 교사로 이전했다.",
+      "sources": [
+        {
+          "name": "대한민국역사박물관",
+          "url": "https://archive.much.go.kr/data/01/folderView.do?idnbr=2016015452&jobdirSeq=355"
+        },
+        {
+          "name": "성북마을아카이브",
+          "url": "https://archive.sb.go.kr/story/482"
+        }
+      ],
+      "media_hint": "초기 안암 교사 기록",
+      "featured": false,
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Korea_University_Main_Hall.jpg/1280px-Korea_University_Main_Hall.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Korea_University_Main_Hall.jpg",
+        "caption": "고려대학교 본관 (2009년 촬영)",
+        "credit": "Ksiom",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    },
+    {
+      "id": "ku-history-07",
+      "date": "1946-08-15",
+      "date_label": "1946.08.15",
+      "title": "고려대학교의 탄생",
+      "category": "학교 역사",
+      "body": "광복 이후 종합대학 설립 인가를 받고 고려대학교라는 이름으로 출범했다. 초대 총장은 현상윤이다.",
+      "sources": [
+        {
+          "name": "고려대 공식 연표",
+          "url": "https://www.korea.ac.kr/ko/399/subview.do?enc=Zm5jdDF8QEB8JTJGaGlzdCUyRmtvJTJGMiUyRnZpZXcuZG8lM0ZmaW5kQ2xTZXElM0Q5JTI2"
+        }
+      ],
+      "media_hint": null,
+      "featured": false
+    },
+    {
+      "id": "ku-history-08",
+      "date": "1947-11-03",
+      "date_label": "1947.11.03",
+      "title": "학생의 날, 고대신문 창간",
+      "category": "언론·학생자치",
+      "body": "광주학생항일운동 기념일에 고대신문이 창간됐다. 창간호 발행량은 2,000부였다.",
+      "sources": [
+        {
+          "name": "고려대 공식 연표",
+          "url": "https://www.korea.ac.kr/ko/399/subview.do?enc=Zm5jdDF8QEB8JTJGaGlzdCUyRmtvJTJGMiUyRnZpZXcuZG8lM0ZmaW5kQ2xTZXElM0Q5JTI2"
+        }
+      ],
+      "media_hint": "고대신문 창간호",
+      "featured": false
+    },
+    {
+      "id": "ku-history-09",
+      "date": "1949-12-04",
+      "date_label": "1949.12.04",
+      "title": "학생들이 직접 만든 모의국회",
+      "category": "학생자치",
+      "body": "법률학회·정치학회·변론부가 제1차 모의국회인 아남민국국회를 개최했다.",
+      "sources": [
+        {
+          "name": "고려대 공식 연표",
+          "url": "https://www.korea.ac.kr/ko/399/subview.do?enc=Zm5jdDF8QEB8JTJGaGlzdCUyRmtvJTJGMiUyRnZpZXcuZG8lM0ZmaW5kQ2xTZXElM0Q5JTI2"
+        }
+      ],
+      "media_hint": "1950년대 모의국회 기록",
+      "featured": false
+    },
+    {
+      "id": "ku-history-10",
+      "date": "1950-06-27",
+      "date_label": "1950–1954",
+      "title": "전쟁으로 멈췄던 대학, 다시 문을 열다",
+      "category": "학교 역사",
+      "body": "한국전쟁으로 휴교했다가 1951년 대구 피난 교사에서 강의를 재개했다. 1954년 안암 교사로 복귀했다.",
+      "sources": [
+        {
+          "name": "고려대 공식 연표",
+          "url": "https://www.korea.ac.kr/ko/399/subview.do?enc=Zm5jdDF8QEB8JTJGaGlzdCUyRmtvJTJGMiUyRnZpZXcuZG8lM0ZmaW5kQ2xTZXElM0Q5JTI2"
+        }
+      ],
+      "media_hint": null,
+      "featured": false
+    },
+    {
+      "id": "ku-history-11",
+      "date": "1960-04-18",
+      "date_label": "1960.04.18",
+      "title": "4·18 고대학생 의거",
+      "category": "민주화",
+      "body": "학생 약 3,000명이 부정선거와 독재에 항의했다. 귀교 과정에서 정치폭력배의 습격을 당한 사건은 다음 날 4·19혁명으로 이어지는 계기 중 하나가 됐다.",
+      "sources": [
+        {
+          "name": "고려대 박물관 4·18 특별전",
+          "url": "https://archives.korea.ac.kr/cybr/exbt/plan/plan_09.jsp"
+        },
+        {
+          "name": "민주화운동기념사업회 4·18 선언문",
+          "url": "https://archives.kdemo.or.kr/isad/view/00849711"
+        },
+        {
+          "name": "한국민족문화대백과사전",
+          "url": "https://encykorea.aks.ac.kr/Article/E0073457"
+        }
+      ],
+      "media_hint": "4·18 선언문·특별전 소장자료",
+      "featured": true,
+      "video": {
+        "id": "WuYlPIEQ65E",
+        "outlet": "KUTV",
+        "date": "2017-05-24",
+        "title": "KUTV 418 특별방송",
+        "kutv": true
+      }
+    },
+    {
+      "id": "ku-history-12",
+      "date": "1964-03-24",
+      "date_label": "1964.03.24–06.03",
+      "title": "한일회담 반대와 6·3항쟁",
+      "category": "민주화",
+      "body": "고려대·서울대·연세대 학생들이 한일회담의 방식과 내용에 항의하는 시위에 나섰다. 6월 3일 정부가 계엄을 선포하며 고려대 등 여러 대학이 휴교했다.",
+      "sources": [
+        {
+          "name": "국사편찬위원회 사료",
+          "url": "https://contents.history.go.kr/front/hm/view.do?levelId=hm_150_0050&tabId=01&treeId=020108"
+        },
+        {
+          "name": "성북마을아카이브",
+          "url": "https://archive.sb.go.kr/story/1960"
+        }
+      ],
+      "media_hint": null,
+      "featured": true,
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/June_3_Resistance_movement.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:June_3_Resistance_movement.jpg",
+        "caption": "1964년 6·3 항쟁 당시 시위 풍경 (촬영 장소 미상)",
+        "credit": "한국정책방송원(KTV), 공유마당",
+        "license": "공공누리 제1유형",
+        "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do"
+      }
+    },
+    {
+      "id": "ku-history-13",
+      "date": "1965-06-22",
+      "date_label": "1965.06 이후",
+      "title": "한일협정 체결 이후에도 이어진 반대",
+      "category": "민주화",
+      "body": "한일협정이 조인된 뒤에도 고려대 학생은 협정 철회를 요구했다. 군 병력이 교내에 들어오는 등 강한 탄압이 이어졌다.",
+      "sources": [
+        {
+          "name": "성북마을아카이브",
+          "url": "https://archive.sb.go.kr/story/1960"
+        },
+        {
+          "name": "한국민족문화대백과사전",
+          "url": "https://encykorea.aks.ac.kr/Article/E0068579"
+        }
+      ],
+      "media_hint": null,
+      "featured": false
+    },
+    {
+      "id": "ku-history-14",
+      "date": "1969-06-19",
+      "date_label": "1969.06.19",
+      "title": "3선 개헌에 반대하다",
+      "category": "민주화",
+      "body": "고려대 법대 학생 약 700명이 대통령의 3선 허용을 위한 개헌 추진에 반대하는 집회를 열었다.",
+      "sources": [
+        {
+          "name": "성북마을아카이브",
+          "url": "https://archive.sb.go.kr/story/1961"
+        }
+      ],
+      "media_hint": null,
+      "featured": false
+    },
+    {
+      "id": "ku-history-15",
+      "date": "1971-09-06",
+      "date_label": "1971.09–10",
+      "title": "교련 반대와 학원의 자유",
+      "category": "민주화",
+      "body": "고려대 총학생회가 교련백서를 발간했다. 교련 폐지 요구는 여러 대학의 연대와 군의 학원 개입에 대한 항의로 확대됐다.",
+      "sources": [
+        {
+          "name": "민주화운동기념사업회 사건사전",
+          "url": "https://dict.kdemo.or.kr/entry/139/"
+        },
+        {
+          "name": "민주화운동 일지",
+          "url": "https://archives.kdemo.or.kr/workoutlog/workoutlog/view/BRR_1971_09_30_n003"
+        },
+        {
+          "name": "학원 난입 규탄 기록",
+          "url": "https://dict.kdemo.or.kr/entry/144/"
+        }
+      ],
+      "media_hint": null,
+      "featured": false,
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/1971%EB%85%84_%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EA%B5%90_%EC%A0%84%EA%B2%BD.jpg/1280px-1971%EB%85%84_%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EA%B5%90_%EC%A0%84%EA%B2%BD.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:1971%EB%85%84_%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EA%B5%90_%EC%A0%84%EA%B2%BD.jpg",
+        "caption": "1971년 고려대학교 전경 (자료 제목 그대로)",
+        "credit": "셀수스협동조합, 공유마당",
+        "license": "공공누리 제0유형(자유이용)",
+        "licenseUrl": "https://www.kogl.or.kr/"
+      }
+    },
+    {
+      "id": "ku-history-16",
+      "date": "1972-12-02",
+      "date_label": "1972.12.02",
+      "title": "유신체제에 반대하는 학생들",
+      "category": "민주화",
+      "body": "고려대 NH회 학생들이 유신체제를 선전하는 교내 현수막을 제거하고 항의했다. 유신 초기 학내 저항의 기록이다.",
+      "sources": [
+        {
+          "name": "민주화운동 일지",
+          "url": "https://archives.kdemo.or.kr/workoutlog/workoutlog/view/FRR_1972_12_02_n004"
+        }
+      ],
+      "media_hint": null,
+      "featured": false
+    },
+    {
+      "id": "ku-history-17",
+      "date": "1973",
+      "date_label": "1972–1973",
+      "title": "민우지 사건 — 학생과 노동의 연대 모색",
+      "category": "민주화",
+      "body": "한맥 출신 학생들은 노동문제연구소 관계자들과 교류하며 학생운동과 노동운동을 연결하는 방향을 모색했다. 민우지 사건으로 이어져 1973년 선고공판이 열렸다.",
+      "sources": [
+        {
+          "name": "민주화운동기념사업회 사건사전",
+          "url": "https://dict.kdemo.or.kr/entry/173/"
+        }
+      ],
+      "media_hint": "1973년 선고공판 사진",
+      "featured": false
+    },
+    {
+      "id": "ku-history-18",
+      "date": "1973-07-25",
+      "date_label": "1973.07.25",
+      "title": "야생화 사건, 석방을 요구한 대학 공동체",
+      "category": "민주화",
+      "body": "검찰이 지하신문 발행 등을 이유로 학생 7명을 구속 기소했다. 김상협 총장과 재학생 2,544명이 학생 석방을 요청하는 연명부를 제출했다.",
+      "sources": [
+        {
+          "name": "민주화운동 일지",
+          "url": "https://archives.kdemo.or.kr/workoutlog/workoutlog/view/FRR_1973_07_25_n001"
+        }
+      ],
+      "media_hint": null,
+      "featured": false
+    },
+    {
+      "id": "ku-history-19",
+      "date": "1974-10-14",
+      "date_label": "1974.10",
+      "title": "계속된 학내시위와 연행",
+      "category": "민주화",
+      "body": "10월 9~13일 고려대 학내시위에 관련해 학생 22명이 경찰에 연행됐다가 14일까지 석방됐다는 당시 고대신문 기록이 남아 있다.",
+      "sources": [
+        {
+          "name": "민주화운동 일지·고대신문 인용",
+          "url": "https://archives.kdemo.or.kr/workoutlog/workoutlog/view/FRR_1974_10_14_n007"
+        }
+      ],
+      "media_hint": null,
+      "featured": false
+    },
+    {
+      "id": "ku-history-20",
+      "date": "1975-03-31",
+      "date_label": "1975.03.31",
+      "title": "1,500여 명의 비상학생총회",
+      "category": "민주화",
+      "body": "학생 약 1,500명이 비상학생총회를 열고 유신헌법 폐지와 구금 학생 석방 등을 요구했다.",
+      "sources": [
+        {
+          "name": "민주화운동기념사업회 4·7 사건 기록",
+          "url": "https://dict.kdemo.or.kr/entry/202/"
+        }
+      ],
+      "media_hint": "고대신문사 당시 기록사진",
+      "featured": false
+    },
+    {
+      "id": "ku-history-21",
+      "date": "1975-04-07",
+      "date_label": "1975.04.07",
+      "title": "석탑선언과 도서관 농성",
+      "category": "민주화",
+      "body": "약 1,500명의 학생이 모여 석탑선언문을 채택했다. 민주헌정 회복과 인권 보장 등을 요구했고 일부 학생들은 도서관에서 밤을 지새웠다.",
+      "sources": [
+        {
+          "name": "민주화운동기념사업회 4·7 사건 기록",
+          "url": "https://dict.kdemo.or.kr/entry/202/"
+        }
+      ],
+      "media_hint": "1975년 4월 7일 기록사진",
+      "featured": true
+    },
+    {
+      "id": "ku-history-22",
+      "date": "1975-04-08",
+      "date_label": "1975.04.08–05.13",
+      "title": "고려대에 내려진 긴급조치 7호",
+      "category": "민주화",
+      "body": "정부는 고려대학교에 휴교를 명하고 집회를 금지하는 긴급조치를 발동했다. 학교는 35일 뒤인 5월 13일 긴급조치 8호에 따라 휴교령에서 벗어났다.",
+      "sources": [
+        {
+          "name": "국가법령정보센터 긴급조치 7호",
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=16786"
+        },
+        {
+          "name": "민주화운동 일지",
+          "url": "https://archives.kdemo.or.kr/workoutlog/workoutlog/view/BRR_1975_05_13_n002"
+        },
+        {
+          "name": "민주화운동기념사업회 사건사전",
+          "url": "https://dict.kdemo.or.kr/entry/202/"
+        }
+      ],
+      "media_hint": "휴교령 원문과 당시 기록사진",
+      "featured": true
+    },
+    {
+      "id": "ku-history-23",
+      "date": "1980-05-14",
+      "date_label": "1980.05.14",
+      "title": "서울의 봄, 민주화를 요구하다",
+      "category": "민주화",
+      "body": "고려대 학생들이 교외에서 민주화를 요구하는 시위를 벌였다. 당시 사진이 민주화운동기념사업회에 보존돼 있다.",
+      "sources": [
+        {
+          "name": "민주화운동기념사업회 사진사료",
+          "url": "https://archives.kdemo.or.kr/isad/view/00917122"
+        }
+      ],
+      "media_hint": "당시 거리시위 기록사진",
+      "featured": false
+    },
+    {
+      "id": "ku-history-24",
+      "date": "1980-10-18",
+      "date_label": "1980.10.17–11.06",
+      "title": "다시 내려진 휴업령",
+      "category": "민주화",
+      "body": "문과대 학생 약 200명이 민주화를 요구하는 선언문을 배포하고 항의했다. 학교는 10월 18일부터 11월 6일까지 휴업에 들어갔다.",
+      "sources": [
+        {
+          "name": "민주화운동기념사업회 사진사료",
+          "url": "https://archives.kdemo.or.kr/isad/view/00713067"
+        }
+      ],
+      "media_hint": "휴업령 당시 교문 사진",
+      "featured": false
+    },
+    {
+      "id": "ku-history-25",
+      "date": "1984-03-22",
+      "date_label": "1984.03.22",
+      "title": "사진으로 남은 학생총회",
+      "category": "학생자치",
+      "body": "1984년 3월 22일 고려대 학생총회 모습이 사진으로 남아 있다. 안건과 표결 결과는 확인되지 않았다.",
+      "sources": [
+        {
+          "name": "민주화운동기념사업회 사진사료",
+          "url": "https://archives.kdemo.or.kr/isad/view/00736102"
+        }
+      ],
+      "media_hint": "학생총회 기록사진",
+      "featured": false
+    },
+    {
+      "id": "ku-history-26",
+      "date": "1985-09-05",
+      "date_label": "1985.09.05",
+      "title": "여러 대학 학생들의 민주수호 선언",
+      "category": "민주화",
+      "body": "고려대에서 여러 대학 학생 약 1,000명이 공동 선언대회를 열고 민주화와 학원 탄압 중단을 요구했다.",
+      "sources": [
+        {
+          "name": "민주화운동기념사업회 사진사료",
+          "url": "https://archives.kdemo.or.kr/photo-archives/view/00757763"
+        },
+        {
+          "name": "선언대회 기록",
+          "url": "https://archives.kdemo.or.kr/photo-archives/view/00757764"
+        }
+      ],
+      "media_hint": "연합 집회 및 도서관 사진",
+      "featured": false
+    },
+    {
+      "id": "ku-history-27",
+      "date": "1986-07-03",
+      "date_label": "1986.07.03",
+      "title": "철거민 문제에 목소리를 내다",
+      "category": "사회연대",
+      "body": "고려대 학생 약 200명이 상계동 강제철거 문제를 규탄하는 총학생회 주최 집회에 참여했다.",
+      "sources": [
+        {
+          "name": "민주화운동기념사업회 사진사료",
+          "url": "https://archives.kdemo.or.kr/isad/view/00957025"
+        }
+      ],
+      "media_hint": "민주광장 집회 사진",
+      "featured": false
+    },
+    {
+      "id": "ku-history-28",
+      "date": "1987-06-10",
+      "date_label": "1987.06.10",
+      "title": "6월 민주항쟁",
+      "category": "민주화",
+      "body": "고려대 학생 약 2,000명이 교내 출정식에 참가하고 대통령 직선제와 민주화를 요구하는 6월항쟁에 합류했다.",
+      "sources": [
+        {
+          "name": "성북마을아카이브",
+          "url": "https://archive.sb.go.kr/story/1963"
+        }
+      ],
+      "media_hint": null,
+      "featured": true
+    },
+    {
+      "id": "ku-history-29",
+      "date": "1991-09-06",
+      "date_label": "1991.09.06",
+      "title": "민주광장의 연합집회와 시위 논쟁",
+      "category": "학생운동",
+      "body": "고려대에서 서울 지역 여러 대학 학생 약 500명이 국가보안법 폐지와 양심수 석방을 요구하는 연합집회를 열었다. 이후 충돌이 발생했고 인근 주민은 학생과 경찰 양쪽의 시위·진압 행위를 자제해 달라고 요구했다.",
+      "sources": [
+        {
+          "name": "연합뉴스 당시 보도",
+          "url": "https://www.yna.co.kr/view/AKR19910906003900004"
+        }
+      ],
+      "media_hint": null,
+      "featured": false
+    },
+    {
+      "id": "ku-history-30",
+      "date": "2005-05-02",
+      "date_label": "2005.05.02",
+      "title": "명예박사 학위수여를 둘러싼 논쟁",
+      "category": "학생자치",
+      "body": "일부 학생들이 이건희 삼성 회장에게 명예철학박사 학위를 수여하는 데 반대했다. 예정된 수여식은 약식으로 진행됐다. 이후 학생 징계와 총학생회 책임을 둘러싼 논란도 이어졌다.",
+      "sources": [
+        {
+          "name": "서울신문",
+          "url": "https://www.seoul.co.kr/news/society/2005/05/03/20050503008006"
+        },
+        {
+          "name": "서울신문 총학생회 탄핵안 보도",
+          "url": "https://www.seoul.co.kr/news/society/2005/05/20/20050520007005"
+        }
+      ],
+      "media_hint": null,
+      "featured": false
+    },
+    {
+      "id": "ku-history-31",
+      "date": "2006-04-05",
+      "date_label": "2006.04",
+      "title": "선거권 요구와 출교 논쟁",
+      "category": "학생자치",
+      "body": "병설 보건전문대 재학생의 총학생회 선거권을 둘러싼 항의 중 교수들이 장시간 건물에 갇히는 일이 발생했다. 학교는 학생 7명에게 출교 처분을 내렸다. 학생 대표권과 항의 방식, 징계의 적정성이 쟁점이었다.",
+      "sources": [
+        {
+          "name": "경향신문",
+          "url": "https://www.khan.co.kr/article/200604061817311"
+        },
+        {
+          "name": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1000100671"
+        }
+      ],
+      "media_hint": null,
+      "featured": false,
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/23/Against_President_of_Korea_University.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Against_President_of_Korea_University.jpg",
+        "caption": "2006년 5월 22일, 출교된 학생들의 복학을 요구하는 시위",
+        "credit": "Mineralsab",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    },
+    {
+      "id": "ku-history-32",
+      "date": "2011-03-31",
+      "date_label": "2011.03.31",
+      "title": "6년 만에 성사된 등록금 비상학생총회",
+      "category": "학생총회",
+      "body": "등록금 인상 철회와 학생자치·교육환경 개선 등을 논의했다. 정족수 1,519명을 넘긴 1,555명이 집계돼 개의했다.",
+      "sources": [
+        {
+          "name": "경향신문 당시 보도",
+          "url": "https://www.khan.co.kr/article/201104012311052"
+        }
+      ],
+      "media_hint": "기사 내 총회 사진 및 투표 비표",
+      "featured": false
+    },
+    {
+      "id": "ku-history-33",
+      "date": "2013-12-10",
+      "date_label": "2013.12.10",
+      "title": "안녕들 하십니까",
+      "category": "사회연대",
+      "body": "경영학과 학생 주현우가 철도파업과 당시 사회 현안을 다룬 대자보를 붙였다. 대자보는 다른 대학과 온라인으로 확산됐다.",
+      "sources": [
+        {
+          "name": "경향신문",
+          "url": "https://www.khan.co.kr/article/201312121926141"
+        },
+        {
+          "name": "SBS 학생 인터뷰",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1002134980"
+        }
+      ],
+      "media_hint": null,
+      "featured": true,
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/Cantbeokay_seoul_city_hall_plaza_2.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cantbeokay_seoul_city_hall_plaza_2.jpg",
+        "caption": "2013년 12월 19일 서울시청 광장에 붙은 '안녕들 하십니까' 대자보",
+        "credit": "위키미디어 공용 이용자",
+        "license": "퍼블릭 도메인",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Cantbeokay_seoul_city_hall_plaza_2.jpg"
+      }
+    },
+    {
+      "id": "ku-history-34",
+      "date": "2016-11-28",
+      "date_label": "2016.11.28",
+      "title": "5년 만의 학생총회, 네 안건 가결",
+      "category": "학생총회",
+      "body": "2,000명 이상이 모여 박근혜 퇴진 운동 참여, 미래대학 설립안 철회, 학사제도 개정안 철회, 대학 의사결정의 학생 참여 확대 요구를 의결했다.",
+      "sources": [
+        {
+          "name": "고대신문",
+          "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=23701"
+        }
+      ],
+      "media_hint": "고대신문 학생총회 사진",
+      "featured": true,
+      "video": {
+        "id": "CGeKS5IydTY",
+        "outlet": "KUTV",
+        "date": "2016-12-05",
+        "title": "2016년도 12월 둘째 주 KUTV NEWS",
+        "kutv": true
+      }
+    },
+    {
+      "id": "ku-history-35",
+      "date": "2019-08-23",
+      "date_label": "2019.08.23",
+      "title": "입학 과정의 공정성을 묻다",
+      "category": "사회참여",
+      "body": "고려대 재학생과 졸업생들이 조국 당시 법무부 장관 후보자 딸의 입학 과정에 관한 진상규명을 요구하는 집회를 열었다.",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20190823148751004"
+        },
+        {
+          "name": "중앙일보",
+          "url": "https://www.joongang.co.kr/article/23560566"
+        },
+        {
+          "name": "KBS 보도 영상",
+          "url": "https://www.youtube.com/watch?v=FZu2Kfk5LPg"
+        }
+      ],
+      "media_hint": "KBS 보도 영상",
+      "featured": false
+    },
+    {
+      "id": "ku-history-36",
+      "date": "2024-12-06",
+      "date_label": "2024.12.06",
+      "title": "8년 만에 열린 학생총회, 비상계엄 규탄",
+      "category": "학생총회",
+      "body": "12·3 비상계엄 사태를 논의하기 위해 소집된 학생총회가 2,085명 출석으로 개의했다. 첫 안건 표결에는 2,152명이 참여했고 2,145명이 찬성했다. 첫 안건 처리 후 정족수 미달로 산회했으나 같은 날 밤 재소집돼 후속 행동 안건도 가결됐다.",
+      "sources": [
+        {
+          "name": "고대신문",
+          "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=43330"
+        },
+        {
+          "name": "KUTV 생중계",
+          "url": "https://www.youtube.com/watch?v=-mlCdBwPakc"
+        }
+      ],
+      "media_hint": "KUTV 생중계",
+      "featured": true,
+      "video": {
+        "id": "-mlCdBwPakc",
+        "outlet": "KUTV",
+        "date": "2024-12-06",
+        "title": "2024 고려대학교 학생총회 생중계",
+        "kutv": true
+      }
+    },
+    {
+      "id": "ku-history-37",
+      "date": "2026-12-17",
+      "date_label": "2026.12.17–18",
+      "title": "안암의 밤 — 6시간 34분 만의 개의",
+      "category": "학생총회",
+      "body": "조희대 대법원장 탄핵소추안 국회 통과에 대한 규탄 결의 등을 논의했다. 2,151명 출석으로 총회가 열렸고, 첫 안건 투표자 2,201명 중 찬성 2,166명·반대 9명·기권 26명으로 가결됐다. 두 번째 안건도 투표자 2,034명 중 찬성 2,009명으로 통과됐다.",
+      "sources": [
+        {
+          "name": "고대신문 개의 보도",
+          "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=52003"
+        },
+        {
+          "name": "아시아경제 표결 보도",
+          "url": "https://www.asiae.co.kr/article/2026121807480591002"
+        },
+        {
+          "name": "KUTV 생중계",
+          "url": "https://www.youtube.com/watch?v=y66tYxay3q0"
+        },
+        {
+          "name": "연합뉴스 종합",
+          "url": "https://www.yna.co.kr/view/AKR20261218002152004?section=politics%2Fall"
+        }
+      ],
+      "media_hint": "KUTV 생중계",
+      "featured": true,
+      "video": {
+        "id": "y66tYxay3q0",
+        "outlet": "KUTV",
+        "date": "2026-12-17",
+        "title": "2026 고려대학교 학생총회 생중계",
+        "kutv": true
+      }
+    }
+  ],
+  "mediaPolicy": "사진은 이용 허락이 확인된 것만 싣는다. 위키미디어 공용의 공공누리·CC·퍼블릭 도메인 사진은 원본 주소에서 불러오고 저작자와 라이선스를 적었다. 그 밖의 사료 사진은 이용 허락을 확인하기 전까지 원본 링크로만 연결한다. 영상은 KUTV가 비영리·출처 표기 조건으로 허락한 유튜브 플레이어만 싣는다."
+}

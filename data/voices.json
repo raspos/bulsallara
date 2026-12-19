@@ -1,0 +1,26 @@
+{
+  "asOf": "2026-12-19",
+  "policy": "발언은 언론 보도와 KUTV 리포트에 실린 내용만 옮긴다. 발언자는 공개된 학과·학번까지만 적고 이름은 적지 않는다(이름은 원문 기사에서 확인 가능). 인용은 기사에 따옴표로 실린 짧은 구절만 쓰고 나머지는 요약했다. KUTV 자동 생성 자막은 원본 음성과 대조하지 못해 쓰지 않았다. 생중계 속 발언 타임코드는 검수 뒤 추가한다.",
+  "themes": [
+    {"id": "freedom", "label": "자유와 민주주의"},
+    {"id": "law", "label": "법치주의와 사법부 독립"},
+    {"id": "autonomy", "label": "학생자치"},
+    {"id": "conscience", "label": "정치적 중립과 소신"},
+    {"id": "community", "label": "공동체와 참여"},
+    {"id": "debate", "label": "찬성·반대 의견"}
+  ],
+  "voices": [
+    {"id": "v-chair", "speaker": "학생총회 의장", "role": "의장", "stance": "진행", "themes": ["autonomy"], "quote": "현재 2천151명 출석으로 고려대학교 학생총회 성사되었음을 알립니다.", "summary": "18일 오전 1시 4분, 출석 인원을 확인하고 총회 성사를 선언했다.", "timecode": null, "sources": ["mbc"], "sourceNote": "MBC가 KUTV 생중계 화면을 인용 보도"},
+    {"id": "v-convener", "speaker": "국어교육과 21학번", "role": "학생총회 대표 소집 요구인", "stance": "규탄 결의 찬성", "themes": ["law", "debate"], "quote": null, "summary": "안건 설명에서 국회가 탄핵 사유를 충분히 소명하지 않았다고 지적했다. 사법부 독립에 미칠 영향을 따지지 않은 국회 권한의 과도한 행사라고 주장했다.", "timecode": null, "sources": ["inews24", "hankyung", "kutv_news"]},
+    {"id": "v-econ", "speaker": "경제학과 재학생", "role": "토론 발언", "stance": "규탄 결의 찬성", "themes": ["law", "debate"], "quote": "탄핵은 그에 맞는 당위가 있어야 마땅하다", "summary": "헌법상 탄핵소추가 가능하다는 것과 개별 탄핵이 정당하다는 것은 다른 문제라고 주장했다.", "timecode": null, "sources": ["hankyung", "khan", "inews24"]},
+    {"id": "v-soc", "speaker": "사회학과 재학생", "role": "토론 발언", "stance": "규탄 결의 찬성", "themes": ["law", "freedom", "debate"], "quote": null, "summary": "입법부의 견제 권한이 사법부 위에 군림할 권한은 아니라고 주장했다. 2년 전 비상계엄 때 확인한 헌법적 한계를 함께 들었다.", "timecode": null, "sources": ["inews24", "khan", "mbc"]},
+    {"id": "v-pol", "speaker": "정치외교학과 24학번", "role": "토론 발언", "stance": "규탄 결의 반대", "themes": ["law", "debate"], "quote": "조희대 탄핵은 삼권분립 위배가 아니라고 생각한다", "summary": "사법부 독립이 위헌·위법 행위에 대한 책임 면제를 뜻하지는 않는다고 반박했다.", "timecode": null, "sources": ["hankyung", "khan", "inews24"]},
+    {"id": "v-free", "speaker": "자유전공학부 26학번", "role": "토론 발언", "stance": "규탄 결의 반대", "themes": ["law", "debate"], "quote": null, "summary": "탄핵이 몇 번 발의됐는지보다 구체적인 위헌·위법 행위가 있었는지를 따져야 한다고 주장했다. 규탄안이 책임을 묻는 길을 막을 수 있다고 우려했다.", "timecode": null, "sources": ["inews24", "khan"]},
+    {"id": "v-dorm", "speaker": "재학생들", "role": "현장 인터뷰", "stance": "참여", "themes": ["community"], "quote": null, "summary": "기숙사에 돌아갔다가 정족수를 채우려고 다시 광장으로 나왔다고 말했다.", "timecode": null, "sources": ["mbc"]},
+    {"id": "v-voice", "speaker": "재학생", "role": "현장 인터뷰", "stance": "참여", "themes": ["freedom", "community"], "quote": null, "summary": "민주주의를 지키기 위해 학생들이 목소리를 내야 한다는 취지로 말했다.", "timecode": null, "sources": ["mbc"]},
+    {"id": "v-alumni", "speaker": "졸업생들", "role": "현장 지원", "stance": "참여", "themes": ["community"], "quote": null, "summary": "기말고사 기간에 추위 속 야외에서 자리를 지킨 재학생들에게 졸업생들이 핫팩과 간식을 보냈다.", "timecode": null, "sources": ["shinailbo"]},
+    {"id": "v-yonsei", "speaker": "연세대 재학생", "role": "현장 인터뷰", "stance": "응원", "themes": ["community"], "quote": null, "summary": "다른 학교 학생으로서 응원하러 왔다고 말했다.", "timecode": null, "sources": ["mbc"]},
+    {"id": "v-cmte", "speaker": "총학생회 중앙비상대책위원장", "role": "총회 뒤 소감", "stance": "진행", "themes": ["autonomy", "freedom"], "quote": null, "summary": "이번 총회가 자유·정의·진리의 정신을 잇는 고려대 학생자치의 역사에 뜻깊은 장으로 남았다고 밝혔다.", "timecode": null, "sources": ["asiae"]},
+    {"id": "v-dissent", "speaker": "학내 일부", "role": "총회 밖 의견", "stance": "비판", "themes": ["conscience", "debate"], "quote": null, "summary": "토론과 표결이 학생 의견을 고르게 담은 공론장으로 보기엔 부족했다는 지적이 나왔다. 중앙광장 근처에서 총회에 반대하는 발언을 한 학생들도 있었다.", "timecode": null, "sources": ["khan"]}
+  ]
+}

@@ -1,0 +1,605 @@
+{
+ "asOf": "2026-12-19",
+ "total": 102,
+ "totalSrc": "동아일보 보도 기준",
+ "home": [
+  "v-minseo",
+  "v-jhpark",
+  "v-minchan",
+  "v-con2",
+  "v-yeseo",
+  "v-seojin",
+  "v-chair"
+ ],
+ "policy": [
+  "제목은 학생이 실제로 한 말이다. 기사에 따옴표로 실린 문장만 썼고, 그런 문장이 없으면 학과·학번만 적었다.",
+  "영상은 KUTV 생중계를 기준으로 삼아 발언 구간부터 재생한다. 구간은 생중계 화면과 자막으로 확인했다. 언론사 편집본은 관련 영상으로 함께 둔다.",
+  "이름은 싣지 않고 공개된 학과·학번까지만 적는다.",
+  "기사에 실린 발언은 원문 기사 그대로 옮겼다. 전체 발언은 영상으로 들을 수 있다.",
+  "영상은 원 게시처의 플레이어로만 보여 주고 내려받거나 다시 올리지 않는다.",
+  "출처: 고려대학교 교육TV방송국 KUTV"
+ ],
+ "others": [
+  {
+   "label": "Threads @naesiflower",
+   "url": "https://www.threads.com/@naesiflower/post/DhDfm6Xj2iy",
+   "note": "총회 영상을 본 시민의 소감 게시물"
+  },
+  {
+   "label": "Threads @joaneeeeeee_",
+   "url": "https://www.threads.com/@joaneeeeeee_/post/DhG5xUeAZx8",
+   "note": "총회 결론을 비판하는 개인 영상 게시물"
+  },
+  {
+   "label": "KUTV 생중계 전체",
+   "url": "https://www.youtube.com/watch?v=y66tYxay3q0",
+   "note": "17일 18시 23분부터 이어진 전체 생중계"
+  }
+ ],
+ "voices": [
+  {
+   "id": "v-chair",
+   "kind": "chair",
+   "who": "학생총회 의장",
+   "role": "중앙비상대책위원장",
+   "quote": "현재 2천151명 출석으로 고려대학교 학생총회 성사되었음을 알립니다.",
+   "kutv": {
+    "id": "y66tYxay3q0",
+    "start": 23700,
+    "end": 23985
+   },
+   "lines": [
+    {
+     "text": "현재 2천151명 출석으로 고려대학교 학생총회 성사되었음을 알립니다.",
+     "src": "mbc"
+    },
+    {
+     "text": "고려대가 지켜온 가치가 이어질 수 있음을 증명해 냈다",
+     "src": "donga_102"
+    }
+   ],
+   "sources": [
+    "mbc",
+    "donga_102",
+    "kutv_live"
+   ]
+  },
+  {
+   "id": "v-agenda",
+   "kind": "agenda",
+   "dept": "국어교육과",
+   "year": "21",
+   "role": "대표 소집 요구인 · 안건 설명",
+   "quote": "대법원장의 행위가 어떤 법적 의무 위반에 해당하는지 소명이 충분치 않았다",
+   "kutv": {
+    "id": "y66tYxay3q0",
+    "start": 23985,
+    "end": 24165
+   },
+   "lines": [
+    {
+     "text": "대법원장의 행위가 어떤 법적 의무 위반에 해당하는지 소명이 충분치 않았다",
+     "src": "donga_102"
+    }
+   ],
+   "sources": [
+    "donga_102",
+    "inews24",
+    "kutv_live"
+   ]
+  },
+  {
+   "id": "v-minseo",
+   "kind": "pro",
+   "order": 1,
+   "dept": "경제학과",
+   "year": "25",
+   "role": "첫 번째 찬성 토론",
+   "quote": "가능과 당위는 다른 것",
+   "kutv": {
+    "id": "y66tYxay3q0",
+    "start": 24700,
+    "end": 24940
+   },
+   "lines": [
+    {
+     "text": "저 살면서 저보다 좌파적인 사람 많이 못 봤어요",
+     "src": "maeil_debate"
+    },
+    {
+     "text": "가능과 당위는 다른 것",
+     "src": "maeil_debate"
+    },
+    {
+     "text": "현재 행태는 대법원을 길들여서 장악하려는 것으로 밖에 안 보입니다.",
+     "src": "donga_102"
+    },
+    {
+     "text": "저희가 대법원장 '빠돌이(지지자)'라서 모인 것도 아니고, 뭐 보수파를 지키기 위해서 모인 것도 아니고.",
+     "src": "sbs_tool",
+     "at": "총회 뒤 인터뷰"
+    }
+   ],
+   "related": [
+    {
+     "outlet": "서울신문",
+     "id": "R-RODNvKVF4",
+     "edited": true
+    },
+    {
+     "outlet": "뉴스핌TV",
+     "id": "Q8YN58Eh0yE",
+     "edited": true
+    },
+    {
+     "outlet": "채널A",
+     "id": "TrcH2vZBLbM",
+     "edited": true
+    },
+    {
+     "outlet": "한국경제",
+     "id": "OSuF2R7f-rA",
+     "edited": true
+    },
+    {
+     "outlet": "Threads @muskmustmusk",
+     "url": "https://www.threads.com/@muskmustmusk/post/DhDmuQDE5KT",
+     "note": "게시자 문구는 발언과 무관",
+     "edited": true
+    }
+   ],
+   "sources": [
+    "maeil_debate",
+    "donga_102",
+    "sbs_tool",
+    "hankyung",
+    "kutv_live"
+   ]
+  },
+  {
+   "id": "v-jhpark",
+   "kind": "con",
+   "order": 2,
+   "dept": "정치외교학과",
+   "year": "24",
+   "role": "첫 번째 반대 토론",
+   "quote": "조희대 탄핵은 삼권분립 위배가 아니라고 생각한다",
+   "kutv": {
+    "id": "y66tYxay3q0",
+    "start": 24940,
+    "end": 25228
+   },
+   "lines": [
+    {
+     "text": "조희대 탄핵은 삼권분립 위배가 아니라고 생각한다",
+     "src": "hankyung"
+    },
+    {
+     "text": "조희대 탄핵 규탄은 극우의 메시지 그리고 극우의 정치적 구호를 승인하는 것입니다.",
+     "src": "ytn_v"
+    }
+   ],
+   "related": [
+    {
+     "outlet": "한국일보",
+     "id": "JIjFssxuMvc",
+     "start": 55,
+     "edited": true
+    },
+    {
+     "outlet": "YTN",
+     "id": "VfT2H3TU5AQ",
+     "edited": true
+    }
+   ],
+   "sources": [
+    "hankyung",
+    "inews24",
+    "khan",
+    "kutv_live"
+   ]
+  },
+  {
+   "id": "v-minchan",
+   "kind": "pro",
+   "order": 3,
+   "dept": "사회학과",
+   "year": "25",
+   "role": "두 번째 찬성 토론",
+   "quote": "옐로카드가 마음에 안 든다고 심판을 바꿔선 안 된다",
+   "kutv": {
+    "id": "y66tYxay3q0",
+    "start": 25228,
+    "end": 25508
+   },
+   "lines": [
+    {
+     "text": "탄핵소추는 ‘아니면 말고’ 식의 가벼운 권한이 아니",
+     "src": "donga_102"
+    },
+    {
+     "text": "옐로카드가 마음에 안 든다고 심판을 바꿔선 안 된다",
+     "src": "donga_102"
+    }
+   ],
+   "related": [
+    {
+     "outlet": "한국일보",
+     "id": "JIjFssxuMvc",
+     "start": 82,
+     "edited": true
+    }
+   ],
+   "sources": [
+    "donga_102",
+    "inews24",
+    "khan",
+    "kutv_live"
+   ]
+  },
+  {
+   "id": "v-con2",
+   "kind": "con",
+   "order": 4,
+   "who": "반대 토론자",
+   "role": "두 번째 반대 토론",
+   "quote": "조희대의 위헌·위법 행위를 더 이상 좌시할 수 없다",
+   "kutv": {
+    "id": "y66tYxay3q0",
+    "start": 25508,
+    "end": 25745
+   },
+   "lines": [
+    {
+     "text": "조희대 대법원장 탄핵소추를 규탄하고자 모인 이 자리에서 저는 반대 토론을 하고자 한다",
+     "src": "maeil_debate"
+    },
+    {
+     "text": "조희대의 위헌·위법 행위를 더 이상 좌시할 수 없다",
+     "src": "maeil_debate"
+    }
+   ],
+   "sources": [
+    "maeil_debate",
+    "kutv_live"
+   ]
+  },
+  {
+   "id": "v-closure",
+   "kind": "con",
+   "who": "노어노문학과",
+   "role": "반대 토론 차례에 토론 종결 동의",
+   "quote": "앞에서 충분한 논의가 이루어진 것 같습니다. 토론 종결 동의하겠습니다.",
+   "video": {
+    "id": "leD15twip1s",
+    "outlet": "SBS 뉴스",
+    "origin": "KUTV 생중계 화면 포함"
+   },
+   "lines": [
+    {
+     "text": "앞에서 충분한 논의가 이루어진 것 같습니다. 토론 종결 동의하겠습니다.",
+     "src": "sbs_v"
+    },
+    {
+     "text": "반대할 거 없고 토론 종결 동의안 제출하겠다",
+     "src": "maeil_debate"
+    }
+   ],
+   "sources": [
+    "maeil_debate"
+   ]
+  },
+  {
+   "id": "v-yeseo",
+   "kind": "free",
+   "dept": "경제학과",
+   "year": "22",
+   "role": "자유발언",
+   "quote": "굳게 닫힌 성벽에 누군가가 계속해서 돌을 던졌기에, 문을 두드렸기에 결국 그 문이 열렸습니다",
+   "kutv": {
+    "id": "y66tYxay3q0",
+    "start": 12680,
+    "end": 12905
+   },
+   "lines": [
+    {
+     "text": "좌파에서는 우리를 아마 매도할 겁니다. 우파에서는 우릴 이용할 거고요",
+     "src": "sbs_v"
+    },
+    {
+     "text": "무의미함이 유의미함으로 바뀌기 위해서는 많은 사람들의 피와 땀, 눈물이 필요하다",
+     "src": "maeil_debate"
+    },
+    {
+     "text": "굳게 닫힌 성벽에 누군가가 계속해서 돌을 던졌기에, 문을 두드렸기에 결국 그 문이 열렸습니다",
+     "src": "donga_102"
+    }
+   ],
+   "related": [
+    {
+     "outlet": "SBS 뉴스",
+     "id": "leD15twip1s",
+     "edited": true
+    }
+   ],
+   "sources": [
+    "donga_102",
+    "maeil_debate",
+    "kutv_live"
+   ]
+  },
+  {
+   "id": "v-seojin",
+   "kind": "free",
+   "dept": "영어영문학과",
+   "role": "자유발언",
+   "quote": "더 나은 사회를 바라는 마음이 대체 왜 부끄러운 일이 됩니까?",
+   "kutv": {
+    "id": "y66tYxay3q0",
+    "start": 17060,
+    "end": 17258
+   },
+   "lines": [
+    {
+     "text": "자신이 살아가는 나라에 관심을 갖고 더 나은 사회를 바라는 마음이 대체 왜 부끄러운 일이 됩니까?",
+     "src": "maeil_debate"
+    },
+    {
+     "text": "찬성이든 반대든 상관없습니다. 여러분의 의견이 필요합니다",
+     "src": "maeil_debate"
+    }
+   ],
+   "sources": [
+    "maeil_debate",
+    "kutv_live"
+   ]
+  },
+  {
+   "id": "v-jhkim",
+   "kind": "free",
+   "dept": "경영학과",
+   "year": "26",
+   "role": "자유발언(첫 발언자)",
+   "headline": "경영학과 26학번의 자유발언",
+   "kutv": {
+    "id": "y66tYxay3q0",
+    "start": 9300,
+    "end": 9500
+   },
+   "lines": [
+    {
+     "text": "실패하더라도 헛된 것이 아니다. 민주주의 시민의 마땅한 행동이고 나 같은 소시민이 모이면 세상을 바꿀 힘이 생긴다",
+     "src": "donga_102",
+     "at": "기자에게 한 말"
+    }
+   ],
+   "sources": [
+    "donga_102",
+    "kutv_live"
+   ]
+  },
+  {
+   "id": "v-daehwan",
+   "kind": "free",
+   "dept": "서어서문학과",
+   "year": "26",
+   "role": "자유발언",
+   "headline": "서어서문학과 26학번의 자유발언",
+   "kutv": {
+    "id": "y66tYxay3q0",
+    "start": 14400,
+    "end": 14545
+   },
+   "sources": [
+    "kutv_live"
+   ]
+  },
+  {
+   "id": "v-chanyun",
+   "kind": "free",
+   "dept": "스마트모빌리티학부",
+   "year": "25",
+   "role": "자유발언",
+   "headline": "스마트모빌리티학부 25학번의 자유발언",
+   "kutv": {
+    "id": "y66tYxay3q0",
+    "start": 18480,
+    "end": 18662
+   },
+   "sources": [
+    "kutv_live"
+   ]
+  },
+  {
+   "id": "v-beomyoung",
+   "kind": "free",
+   "dept": "한국사학과",
+   "year": "22",
+   "role": "자유발언",
+   "headline": "한국사학과 22학번의 자유발언",
+   "kutv": {
+    "id": "y66tYxay3q0",
+    "start": 18800,
+    "end": 18900
+   },
+   "sources": [
+    "kutv_live"
+   ]
+  },
+  {
+   "id": "v-ryu",
+   "kind": "free",
+   "who": "재학생",
+   "role": "자유발언 (17일 23시 50분께)",
+   "headline": "재학생의 자유발언",
+   "threads": {
+    "url": "https://www.threads.com/@paul_trequrtista/post/DhDb3zdAY3q",
+    "handle": "@paul_trequrtista",
+    "coverText": "KUTV 화면 · 3분 6초"
+   },
+   "sources": [
+    "kutv_live"
+   ]
+  },
+  {
+   "id": "v-yuchan",
+   "kind": "free",
+   "who": "재학생",
+   "role": "자유발언",
+   "headline": "재학생의 자유발언",
+   "threads": {
+    "url": "https://www.threads.com/@jongsu8796/post/DhEVSZAjxEG",
+    "handle": "@jongsu8796",
+    "coverText": "KUTV 화면 · 36초"
+   },
+   "sources": [
+    "kutv_live"
+   ]
+  },
+  {
+   "id": "v-minjae",
+   "kind": "etc",
+   "dept": "정치외교학과",
+   "year": "25",
+   "role": "총회 발언 · 영상 위치 확인 중",
+   "quote": "조 대법원장의 부작위를 내란에 동조한 논거라고 했는데, 국회에서 계엄 해제 의결에 참여하지 않은 여권 정당 인사들도 내란 동조로 봐야 하는 것이냐",
+   "lines": [
+    {
+     "text": "조 대법원장의 부작위를 내란에 동조한 논거라고 했는데, 국회에서 계엄 해제 의결에 참여하지 않은 여권 정당 인사들도 내란 동조로 봐야 하는 것이냐",
+     "src": "donga_102"
+    }
+   ],
+   "sources": [
+    "donga_102"
+   ]
+  },
+  {
+   "id": "v-wooseok",
+   "kind": "etc",
+   "dept": "자유전공학부",
+   "year": "26",
+   "role": "총회 발언 · 탄핵 찬성 주장",
+   "quote": "판례에 따라 위헌·위법 행위를 일부라도 소명했다면 정치적 목적이 있다고 해도 탄핵소추권 남용에 해당하지 않는다",
+   "lines": [
+    {
+     "text": "다수의 의견을 누르는 총회가 되지 않을까 하는 걱정을 했다",
+     "src": "donga_102"
+    },
+    {
+     "text": "판례에 따라 위헌·위법 행위를 일부라도 소명했다면 정치적 목적이 있다고 해도 탄핵소추권 남용에 해당하지 않는다",
+     "src": "donga_102"
+    }
+   ],
+   "related": [
+    {
+     "outlet": "한국일보",
+     "id": "JIjFssxuMvc",
+     "start": 97,
+     "edited": true
+    }
+   ],
+   "sources": [
+    "donga_102",
+    "inews24"
+   ]
+  },
+  {
+   "id": "v-vote",
+   "kind": "scene",
+   "who": "학생총회",
+   "role": "표결 결과 발표",
+   "headline": "찬성 2,166표, 반대 9표, 기권 26표",
+   "sources": [
+    "seoul_night",
+    "kutv_live"
+   ],
+   "related": [
+    {
+     "outlet": "Threads @palabasas",
+     "url": "https://www.threads.com/@palabasas/post/DhDx_Xck0SX",
+     "note": "KUTV 화면 19초, 게시자 문구는 이 기록과 무관"
+    }
+   ]
+  },
+  {
+   "id": "v-i-oh",
+   "kind": "interview",
+   "dept": "국제학부",
+   "year": "26",
+   "quote": "정치와 법(강의)에서 민주주의의 전제 조건 중 하나로 사법부의 독립을 배웠고",
+   "lines": [
+    {
+     "text": "정치와 법(강의)에서 민주주의의 전제 조건 중 하나로 사법부의 독립을 배웠고, 또 삼권분립이 얼마나 중요한지.",
+     "src": "sbs_tool"
+    }
+   ],
+   "sources": [
+    "sbs_tool"
+   ]
+  },
+  {
+   "id": "v-i-ahn",
+   "kind": "interview",
+   "dept": "기계공학과",
+   "year": "26",
+   "quote": "하나가 이렇게 무너지게 되면 균형이 안 잡힌다",
+   "lines": [
+    {
+     "text": "세 곳이 서로를 견제하면서 존재해야 우리나라가 한쪽으로 편파되지 않고. 하나가 이렇게 무너지게 되면 균형이 안 잡힌다라는 생각이 자연스럽게 들어서.",
+     "src": "sbs_tool"
+    }
+   ],
+   "sources": [
+    "sbs_tool"
+   ]
+  },
+  {
+   "id": "v-i-minji",
+   "kind": "interview",
+   "dept": "언어학과",
+   "year": "24",
+   "quote": "(정치적) 도구로 활용되지 않았으면 좋겠어요",
+   "lines": [
+    {
+     "text": "어떤 정치 성향을 가지고 있든 간에 모두 심각하게 바라보고 있었고. 그런 쪽으로 뭔가 (정치적) 도구로 활용되지 않았으면 좋겠어요.",
+     "src": "sbs_tool"
+    }
+   ],
+   "sources": [
+    "sbs_tool"
+   ]
+  },
+  {
+   "id": "v-i-bang",
+   "kind": "interview",
+   "dept": "전기전자공학부",
+   "year": "24",
+   "quote": "현장에 나와 행동으로 실천하는 것이 진정한 배움이라 생각했다",
+   "lines": [
+    {
+     "text": "책상 앞에서 머리로만 암기하기보다 현장에 나와 행동으로 실천하는 것이 진정한 배움이라 생각했다",
+     "src": "donga_102"
+    }
+   ],
+   "sources": [
+    "donga_102"
+   ]
+  },
+  {
+   "id": "v-i-campus",
+   "kind": "interview",
+   "who": "재학생들",
+   "role": "총회 뒤 캠퍼스",
+   "headline": "\"고대생인 게 자랑스럽다\"",
+   "related": [
+    {
+     "outlet": "더팩트",
+     "url": "https://news.tf.co.kr/read/video/2403015.htm"
+    }
+   ],
+   "sources": [
+    "tf_campus"
+   ]
+  }
+ ]
+}

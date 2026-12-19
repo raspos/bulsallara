@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /admin.html
+Disallow: /research/
+Sitemap: https://ku.databrew.co.kr/sitemap.xml

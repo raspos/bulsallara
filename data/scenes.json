@@ -1,0 +1,118 @@
+{
+  "asOf": "2026-12-19",
+  "scenes": [
+    {
+      "id": "s-wait",
+      "title": "오후 10시 30분까지 기다리기로",
+      "caption": "정족수 미달. 총학생회는 대기 시간을 늘렸다.",
+      "video": {
+        "id": "aXSbP4cbIaY",
+        "outlet": "고대신문",
+        "date": "2026-12-17",
+        "duration": "0:31",
+        "short": true
+      }
+    },
+    {
+      "id": "s-cold",
+      "title": "\"너무 춥지만…\"",
+      "caption": "겨울밤 중앙광장에서 자리를 지킨 학생들.",
+      "video": {
+        "id": "2B6EUTOsiSk",
+        "outlet": "KBS",
+        "date": "2026-12-18",
+        "duration": "1:29",
+        "short": true
+      }
+    },
+    {
+      "id": "s-open",
+      "title": "개의 뒤 첫 안건 설명",
+      "caption": "생중계 6시간 40분 지점. 화면 하단에 '안건명 안내 및 설명'이 뜬다.",
+      "video": {
+        "id": "y66tYxay3q0",
+        "start": 24037,
+        "outlet": "KUTV",
+        "date": "2026-12-18",
+        "duration": "생중계 6:40:37",
+        "kutv": true
+      }
+    },
+    {
+      "id": "s-count",
+      "title": "빼곡한 피켓, 집계의 순간",
+      "caption": "손팻말 표결. 찬성 2,166 · 반대 9 · 기권 26.",
+      "video": {
+        "id": "UTMXKDtWE0E",
+        "outlet": "뉴스핌TV",
+        "date": "2026-12-18",
+        "duration": "2:54",
+        "origin": "KUTV 화면"
+      }
+    },
+    {
+      "id": "s-pass",
+      "title": "가결, 그리고 함성",
+      "caption": "규탄 결의안이 가결되자 광장에서 환호가 터졌다.",
+      "video": {
+        "id": "qwM6TLXH4k8",
+        "outlet": "뉴스핌TV",
+        "date": "2026-12-18",
+        "duration": "16:37",
+        "origin": "KUTV 화면"
+      }
+    },
+    {
+      "id": "s-night",
+      "title": "시험 앞두고 새벽까지",
+      "caption": "개의, 무기명 투표 논쟁, 정회와 속회, 마지막 안건 가결까지.",
+      "video": {
+        "id": "rruLmGvoYRo",
+        "outlet": "서울신문",
+        "date": "2026-12-18",
+        "duration": "11:11"
+      }
+    },
+    {
+      "id": "s-kubs",
+      "title": "\"압제를 불살라라 민족고대여\"",
+      "caption": "교육방송국 KUBS가 기록한 1시간 15분의 현장.",
+      "video": {
+        "id": "4lFS-2igETQ",
+        "outlet": "고려대학교 교육방송국 KUBS",
+        "date": "2026-12-18",
+        "duration": "1:14:58"
+      }
+    }
+  ],
+  "reports": [
+    {
+      "id": "Z9zHqYkyPcM",
+      "outlet": "KBS",
+      "title": "고려대 학생총회, '조희대 탄핵소추 규탄안' 가결",
+      "date": "2026-12-18",
+      "duration": "2:10"
+    },
+    {
+      "id": "RsjqAlODonA",
+      "outlet": "MBC",
+      "title": "고려대 학생총회 '탄핵 규탄' 결의‥찬성 98.4%",
+      "date": "2026-12-18",
+      "duration": "2:31"
+    },
+    {
+      "id": "XjcwPWdERjA",
+      "outlet": "연합뉴스",
+      "title": "2년 만에 열린 고려대 학생총회서 '조희대 탄핵 규탄' 결의",
+      "date": "2026-12-18",
+      "duration": "2:22"
+    },
+    {
+      "id": "4y2MF6CR-Mg",
+      "outlet": "YTN",
+      "title": "고려대 학생총회, 시험기간에도 새벽 3시까지 '끝장 토론'",
+      "date": "2026-12-18",
+      "duration": "2:06"
+    }
+  ]
+}

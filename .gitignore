@@ -1,0 +1,6 @@
+research/
+.wrangler/
+node_modules/
+.dev.vars
+worker/.dev.vars
+.claude/

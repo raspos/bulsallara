@@ -1,0 +1,144 @@
+{
+  "asOf": "2026-12-19",
+  "license": "KUTV 생중계 영상은 출처를 명확히 표기하는 조건으로 언론 보도·비영리 목적에 한해 사용할 수 있다(KUTV 영상 설명란 고지). 이 사이트는 영상을 내려받거나 다시 올리지 않고, 유튜브 공식 플레이어로만 보여 준다.",
+  "credit": "출처: 고려대학교 교육TV방송국 KUTV",
+  "survey": "KUTV 채널(@KUTV1989)의 동영상·라이브·쇼츠 탭 첫 화면과 채널 내 '학생총회'·'시국선언'·'총회' 검색 결과를 2026-12-19에 조사했다. 더 오래된 영상은 수집 과제로 남겼다.",
+  "categories": [
+    {
+      "id": "live",
+      "label": "전체 생중계"
+    },
+    {
+      "id": "scene",
+      "label": "현장 장면"
+    },
+    {
+      "id": "news",
+      "label": "후속 취재"
+    },
+    {
+      "id": "past",
+      "label": "지난 학생총회"
+    },
+    {
+      "id": "history",
+      "label": "고대의 기억"
+    }
+  ],
+  "videos": [
+    {
+      "id": "y66tYxay3q0",
+      "cat": "live",
+      "featured": true,
+      "title": "[KUTV LIVE] 2026 고려대학교 학생총회",
+      "channel": "고려대학교 교육TV방송국 KUTV",
+      "date": "2026-12-17",
+      "dateNote": "생중계 17일 18:23 ~ 18일 03:42 (KST)",
+      "duration": "9:07:40",
+      "summary": "소집 예정 시각 직전부터 산회 뒤까지 중앙광장을 비춘 전체 생중계다. 정족수를 기다린 6시간 반과 개의, 안건 설명, 찬반 토론, 두 차례 표결이 모두 담겼다.",
+      "kutv": true
+    },
+    {
+      "id": "y66tYxay3q0",
+      "cat": "scene",
+      "start": 24037,
+      "title": "안건명 안내 및 설명",
+      "channel": "고려대학교 교육TV방송국 KUTV",
+      "date": "2026-12-18",
+      "duration": "생중계 6:40:37 지점",
+      "summary": "개의 뒤 첫 번째 안건의 제목과 취지를 설명하는 장면이다. KUTV 화면 하단에 '안건명 안내 및 설명' 자막이 나온다.",
+      "kutv": true,
+      "verified": "2026-12-19 화면 확인"
+    },
+    {
+      "id": "MWGJNT8adfk",
+      "cat": "news",
+      "featured": true,
+      "title": "[KUTV NEWS] 고려대 2년 만의 학생총회서 '대법원장 탄핵소추안 가결 규탄 결의' 채택",
+      "channel": "고려대학교 교육TV방송국 KUTV",
+      "date": "2026-12-18",
+      "duration": "2:25",
+      "summary": "소집 과정(748명 유효 서명, 중앙비대위 의결)과 개의 요건, 약 7시간의 대기 끝 개의, 두 안건 가결까지 정리한 KUTV 리포트다. 대표 소집 요구인과 총회 의장 인터뷰가 담겼다.",
+      "kutv": true
+    },
+    {
+      "id": "-mlCdBwPakc",
+      "cat": "past",
+      "title": "[KUTV LIVE] 2024 고려대학교 학생총회",
+      "channel": "고려대학교 교육TV방송국 KUTV",
+      "date": "2024-12-06",
+      "dateNote": "생중계 12:51 ~ 15:59 (KST)",
+      "duration": "3:07:45",
+      "summary": "12·3 비상계엄 사흘 뒤 열린 학생총회 생중계다. KUTV는 '8년 만의 학생총회'로 소개했다. 첫 번째 안건 가결 뒤 정족수가 모자라 산회했다.",
+      "kutv": true
+    },
+    {
+      "id": "5r_GVuE_1pU",
+      "cat": "past",
+      "title": "[KUTV LIVE] 2024 고려대학교 학생총회 재소집",
+      "channel": "고려대학교 교육TV방송국 KUTV",
+      "date": "2024-12-06",
+      "dateNote": "생중계 12월 6일 23:36 ~ 7일 02:04 (KST)",
+      "duration": "2:27:05",
+      "summary": "같은 날 밤 다시 소집된 학생총회 생중계다. 자정을 넘겨 2,030명이 모여 개의했고, 두 번째 안건(후속 행동 논의)을 처리했다.",
+      "kutv": true
+    },
+    {
+      "id": "CGeKS5IydTY",
+      "cat": "past",
+      "title": "2016년도 12월 둘째 주 KUTV NEWS",
+      "channel": "고려대학교 교육TV방송국 KUTV",
+      "date": "2016-12-05",
+      "duration": "4:31",
+      "summary": "'학생총회가 5년 만에 성사되었다'는 현장 리포트가 담긴 KUTV 주간 뉴스다(2016년 11월 28일 총회).",
+      "kutv": true
+    },
+    {
+      "id": "W9KHiIQVfhc",
+      "cat": "past",
+      "title": "2011년 4월 1주 한소리뉴스 (잡음 많았던 비상학생 총회)",
+      "channel": "고려대학교 교육TV방송국 KUTV",
+      "date": "2011-04-05",
+      "duration": "2:04",
+      "summary": "2011년 열린 비상학생총회를 다룬 KUTV 뉴스다(2011년 4월 첫 주 방송). 총회 일자와 세부 내용은 아직 검수하지 않았다.",
+      "kutv": true
+    },
+    {
+      "id": "WuYlPIEQ65E",
+      "cat": "history",
+      "title": "[민족고대 영상문화의 심장 KUTV] KUTV 418 특별방송",
+      "channel": "고려대학교 교육TV방송국 KUTV",
+      "date": "2017-05-24",
+      "duration": "10:36",
+      "summary": "1960년 4·18 고대학생 의거를 기억하는 KUTV 특별방송이다.",
+      "kutv": true
+    },
+    {
+      "id": "Ajxn1uTMM1o",
+      "cat": "history",
+      "title": "고려대학교 시국선언",
+      "channel": "고려대학교 교육TV방송국 KUTV",
+      "date": "2016-11-03",
+      "duration": "4:01",
+      "summary": "2016년 고려대 학생들의 시국선언문 낭독 현장이다(영상 설명 기준).",
+      "kutv": true
+    },
+    {
+      "id": "78Y4vo8JDLM",
+      "cat": "history",
+      "title": "[KUTV NEWS] 고려대 교수진 긴급 시국선언",
+      "channel": "고려대학교 교육TV방송국 KUTV",
+      "date": "2024-12-04",
+      "duration": "1:57",
+      "summary": "12·3 비상계엄 다음 날 나온 고려대 교수진의 긴급 시국선언을 다룬 KUTV 뉴스다.",
+      "kutv": true
+    }
+  ],
+  "excluded": [
+    {
+      "id": "GzNmUN698XA",
+      "title": "[KUTV LIVE] 고려대학교 시국선언 ｜ 6.3 지방선거 참정권 침해 규탄",
+      "reason": "학생총회와 직접 관련이 없고 내용을 검수하지 않아 이번 판에서는 뺐다."
+    }
+  ]
+}

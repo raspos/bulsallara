@@ -1,0 +1,16 @@
+# 안암광장 게시판 Worker 설정 (배포 전 — database_id 는 `wrangler d1 create bulsallara-board` 결과로 채운다)
+name = "bulsallara-board"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://ku.databrew.co.kr"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "bulsallara-board"
+database_id = "REPLACE_AFTER_D1_CREATE"
+
+# 비밀 값은 파일에 적지 않는다:
+#   wrangler secret put ADMIN_TOKEN   (16자 이상 무작위 문자열)
+#   wrangler secret put IP_SALT
