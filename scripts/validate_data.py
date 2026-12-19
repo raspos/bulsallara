@@ -194,6 +194,65 @@ if hist and chron:
     else:
         ok("2016 student assembly agenda count aligned (4 agendas)")
 
+# 5b. frontpages.json checks
+fp = loaded.get("frontpages.json")
+src_map = (loaded.get("sources.json") or {}).get("sources", {})
+if not fp:
+    err("frontpages.json missing")
+else:
+    from PIL import Image
+    papers = fp.get("papers", [])
+    expected_ids = ["kmib", "donga", "chosun", "joongang-sunday", "hankookilbo"]
+    got_ids = [p.get("id") for p in papers]
+    if got_ids != expected_ids:
+        err(f"frontpages: paper ids mismatch (got {got_ids}, expected {expected_ids})")
+    bad_fp = 0
+    for p in papers:
+        img_path = ROOT / p.get("image", "")
+        if not img_path.is_file():
+            err(f"frontpages: missing image {p.get('image')}")
+            bad_fp += 1
+        else:
+            with Image.open(img_path) as im:
+                if (im.width, im.height) != (p.get("width"), p.get("height")):
+                    err(f"frontpages: size mismatch for {p['id']} ({im.width}x{im.height} != {p.get('width')}x{p.get('height')})")
+                    bad_fp += 1
+        if not str(p.get("articleUrl", "")).startswith("https://"):
+            err(f"frontpages: articleUrl not https for {p['id']}")
+            bad_fp += 1
+        if p.get("relatedArticle") and not str(p["relatedArticle"].get("url", "")).startswith("https://"):
+            err(f"frontpages: relatedArticle.url not https for {p['id']}")
+            bad_fp += 1
+        if not isinstance(p.get("permissionCleared"), bool):
+            err(f"frontpages: permissionCleared must be boolean for {p['id']}")
+            bad_fp += 1
+        for sid in p.get("sourceIds", []):
+            if sid not in src_map:
+                err(f"frontpages: missing sourceId '{sid}' for {p['id']}")
+                bad_fp += 1
+    for sid in fp.get("sources", []):
+        if sid not in src_map:
+            err(f"frontpages: missing top-level sourceId '{sid}'")
+            bad_fp += 1
+    idx_html = (ROOT / "index.html").read_text(encoding="utf-8")
+    p_nums = idx_html.find('id="homeNums"')
+    p_fp = idx_html.find('id="homeFrontpages"')
+    p_clips = idx_html.find('id="homeClips"')
+    if not (0 < p_nums < p_fp < p_clips):
+        err(f"index.html order mismatch: homeNums={p_nums}, homeFrontpages={p_fp}, homeClips={p_clips}")
+        bad_fp += 1
+    asm_html = (ROOT / "assembly.html").read_text(encoding="utf-8")
+    if 'id="aFrontpages"' not in asm_html:
+        err("assembly.html missing id='aFrontpages'")
+        bad_fp += 1
+    summary["frontpages"] = {
+        "count": len(papers),
+        "cleared": sum(1 for p in papers if p.get("permissionCleared")),
+        "pending": sum(1 for p in papers if not p.get("permissionCleared")),
+    }
+    if not bad_fp:
+        ok(f"frontpages checked: {len(papers)} outlets, dims exact, order homeNums < homeFrontpages < homeClips, cleared={summary['frontpages']['cleared']}/{len(papers)}")
+
 # 6. Ban 'ANAM 1905' across all public files
 banned = "ANAM 1905"
 hits = []
@@ -206,12 +265,12 @@ if hits:
 else:
     ok(f"Zero occurrences of '{banned}' in public HTML/JS/CSS/JSON")
 
-# 7. Verify css/style.css is completely untouched
-diff = subprocess.run(["git", "-C", str(ROOT), "diff", "--", "css/style.css"], capture_output=True, text=True).stdout.strip()
+# 7. Verify css/style.css is completely untouched since backup dc22f13
+diff = subprocess.run(["git", "-C", str(ROOT), "diff", "dc22f13", "--", "css/style.css"], capture_output=True, text=True).stdout.strip()
 if diff:
     err("css/style.css was modified (user requested design preservation)")
 else:
-    ok("css/style.css untouched (0 lines changed)")
+    ok("css/style.css untouched vs dc22f13 (0 lines changed)")
 
 # 8. Save report
 REPORT_PATH.parent.mkdir(parents=True, exist_ok=True)

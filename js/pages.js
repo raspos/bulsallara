@@ -21,6 +21,7 @@
   async function home() {
     await load(["sources", "assembly", "voices102", "scenes", "news", "history", "rankings", "admissions", "admissions_explorer", "koyonjeon"]);
     $("#homeNums").innerHTML = numsHTML(false) + `<a class="more" href="assembly.html">그날의 숫자와 시간 전체 보기</a>`;
+    if (window.FRONTPAGES && $("#homeFrontpages")) await window.FRONTPAGES.render("#homeFrontpages");
     $("#homeClips").innerHTML = `<div class="vgrid home">${pick(D.voices102.voices, D.voices102.home).map((v) => voiceCard(v, { short: true })).join("")}</div><a class="more" href="voices.html">102개의 목소리 전체 보기</a>`;
     $("#homeScenes").innerHTML = `<div class="scenes">${pick(D.scenes.scenes, ["s-cold", "s-count", "s-pass"]).map(sceneHTML).join("")}</div><a class="more" href="assembly.html#scenes">장면 더 보기</a>`;
     $("#homeNews").innerHTML = newsRows(D.news.items.slice(0, 5)) + `<a class="more" href="today.html">고려대 TODAY</a>`;
@@ -64,6 +65,7 @@
       </div></details>${srcFold([...new Set(A.votes.flatMap((v) => v.sources).concat(P.sources, A.caveats.flatMap((c) => c.sources)))])}`;
     timeline();
     $("#aScenes").innerHTML = `<div class="scenes">${D.scenes.scenes.map(sceneHTML).join("")}</div>`;
+    if (window.FRONTPAGES && $("#aFrontpages")) await window.FRONTPAGES.render("#aFrontpages");
     $("#aReports").innerHTML = `<div class="scenes">${D.scenes.reports.map((r) => `<div class="scene">${frame(r)}${credit(r)}<div class="t">${esc(r.title)}</div></div>`).join("")}</div>`;
     const V = D.videos.videos.filter((v) => !v.start);
     $("#aArchive").innerHTML = `<ul class="rows">${V.map((v) => `<li><span class="date">${esc(v.date.replace(/-/g, "."))} · ${esc(v.duration)}</span><a class="t" href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener">${esc(v.title)}</a><p>${esc(v.summary)}</p></li>`).join("")}</ul>

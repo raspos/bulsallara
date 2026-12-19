@@ -1,0 +1,103 @@
+{
+  "title": "5개 신문의 1면을 장식한 고대",
+  "date": "2026-12-19",
+  "dateLabel": "2026년 12월 19일",
+  "lead": "2026년 12월 18일 새벽 고려대 학생총회 소식이 이튿날 5개 신문 1면에 실렸다. 지면을 누르면 크게 볼 수 있다.",
+  "orderNote": "가나다순: 국민일보 · 동아일보 · 조선일보 · 중앙SUNDAY · 한국일보",
+  "integrityNote": "원본 1면 모음 이미지에서 신문별 지면을 비율과 내용 변형 없이 분리했다. AI 복원이나 글자·사진 보정을 하지 않았다.",
+  "permissionPolicy": "각 신문 지면 이미지의 저작권은 해당 언론사에 있다. 지면 재게시 허락을 확인한 언론사부터 공개 화면에 지면 이미지를 표시하며, 확인 전에는 제목과 원문 링크만 안내한다.",
+  "sources": [
+    "fp_kmib_20261219",
+    "fp_donga_20261219",
+    "fp_chosun_20261219",
+    "fp_joongang_sunday_20261219",
+    "fp_hankookilbo_20261219",
+    "fp_yna_top_20261219"
+  ],
+  "papers": [
+    {
+      "id": "kmib",
+      "outlet": "국민일보",
+      "edition": "토요판 &",
+      "date": "2026-12-19",
+      "dateLabel": "2026년 12월 19일",
+      "printHeadline": "고대생 “曺 탄핵 규탄” 대학가 공동행동 확산",
+      "webTitle": "고대생 “曺 탄핵 규탄”⋯ 대학가 공동행동 확산",
+      "articleUrl": "https://www.kmib.co.kr/article/20261218500517",
+      "image": "assets/frontpages/kmib-20261219.jpg",
+      "width": 327,
+      "height": 312,
+      "permissionCleared": false,
+      "permissionStatus": "재게시 허락 확인 대기",
+      "sourceIds": ["fp_kmib_20261219"]
+    },
+    {
+      "id": "donga",
+      "outlet": "동아일보",
+      "edition": "Weekend",
+      "date": "2026-12-19",
+      "dateLabel": "2026년 12월 19일",
+      "printHeadline": "새벽 광장 지킨 고대생 2000여명 “曺탄핵 규탄”",
+      "webTitle": "새벽 광장 지킨 고대생 2000여명 “曺탄핵 규탄”",
+      "articleUrl": "https://www.donga.com/news/Society/article/all/20261219/135229048/2",
+      "image": "assets/frontpages/donga-20261219.jpg",
+      "width": 336,
+      "height": 335,
+      "permissionCleared": false,
+      "permissionStatus": "재게시 허락 확인 대기",
+      "sourceIds": ["fp_donga_20261219"]
+    },
+    {
+      "id": "chosun",
+      "outlet": "조선일보",
+      "edition": "조간",
+      "date": "2026-12-19",
+      "dateLabel": "2026년 12월 19일",
+      "printHeadline": "새벽 3시 고대에서 민주주의를 보았다",
+      "webTitle": "핫팩 쥐고 광장 지킨 고대 학생들… 찬반 의견에 똑같이 박수 보냈다",
+      "articleUrl": "https://www.chosun.com/national/national_general/2026/12/19/CMAYPSDLTZGAVMRDLCD3PEWNQQ/",
+      "image": "assets/frontpages/chosun-20261219.jpg",
+      "width": 335,
+      "height": 335,
+      "permissionCleared": false,
+      "permissionStatus": "재게시 허락 확인 대기",
+      "sourceIds": ["fp_chosun_20261219"]
+    },
+    {
+      "id": "joongang-sunday",
+      "outlet": "중앙SUNDAY",
+      "edition": "주말판",
+      "date": "2026-12-19",
+      "dateLabel": "2026년 12월 19일",
+      "printHeadline": "대학가 흔든 고려대발 ‘규탄’",
+      "webTitle": "대학가 흔든 고려대발 ‘규탄’",
+      "articleUrl": "https://www.joongang.co.kr/article/25488977",
+      "image": "assets/frontpages/joongang-sunday-20261219.jpg",
+      "width": 336,
+      "height": 334,
+      "permissionCleared": false,
+      "permissionStatus": "재게시 허락 확인 대기",
+      "sourceIds": ["fp_joongang_sunday_20261219"]
+    },
+    {
+      "id": "hankookilbo",
+      "outlet": "한국일보",
+      "edition": "조간",
+      "date": "2026-12-19",
+      "dateLabel": "2026년 12월 19일",
+      "printHeadline": "민심 맞선 탄핵·인사, 숫자가 보낸 경고",
+      "webTitle": "민심 거스른 인사 독주·사법수장 탄핵의 대가... 민주 32%, 국힘 33%",
+      "articleUrl": "https://www.hankookilbo.com/news/article/A2026121815150003900",
+      "relatedArticle": {
+        "title": "고대생 2000명 새벽 결의에 대학가 움직인다… '조희대 탄핵 규탄' 확산 조짐",
+        "url": "https://www.hankookilbo.com/news/article/A2026121809310001281"
+      },
+      "image": "assets/frontpages/hankookilbo-20261219.jpg",
+      "width": 314,
+      "height": 312,
+      "permissionCleared": false,
+      "permissionStatus": "재게시 허락 확인 대기",
+      "sourceIds": ["fp_hankookilbo_20261219", "fp_hankookilbo_ku_20261219"]
+    }
+  ]
+}

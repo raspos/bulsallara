@@ -34,6 +34,17 @@
   - D.3: `index.html` 학생총회 섹션에 안건·배경 요약 및 `<details class="fold">` 추가.
   - D.4: 모든 `voices102.json` 카드에 `quoteBasis`/`timecodeVerified`/`audioVerified` 투명 기록(자동 자막은 인용 근거로 미사용).
   - D.5: 역사 기록사진 5건 Wikimedia Commons API 라이선스 확인 완료(아래 표 참조).
+- **2026-12-19 5개 신문 1면 가판대 아카이브 추가 (`index.html`, `assembly.html`)**:
+  - `scripts/split_frontpages.py`: 원본 1면 모음(`1024×716`)에서 리사이즈·AI 복원·보정 없이 `PIL.Image.crop()`(`quality=95, subsampling=0`)으로 5개 지면 분리 저장:
+    - `assets/frontpages/kmib-20261219.jpg` (`327×312`, 국민일보)
+    - `assets/frontpages/donga-20261219.jpg` (`336×335`, 동아일보)
+    - `assets/frontpages/chosun-20261219.jpg` (`335×335`, 조선일보)
+    - `assets/frontpages/joongang-sunday-20261219.jpg` (`336×334`, 중앙SUNDAY)
+    - `assets/frontpages/hankookilbo-20261219.jpg` (`314×312`, 한국일보)
+  - `data/frontpages.json` + `data/sources.json`: 5개 언론사 검증된 직접 원문 URL(HTTP 200) 연결(한국일보 고대 학생총회 별도 기사 포함) 및 연합뉴스 조간 톱뉴스 출처 기록.
+  - `css/frontpages.css` + `js/frontpages.js`: `css/style.css` **0줄 변경** 원칙 유지. PC(`>=900px`) 5열 가판대, 모바일(`<900px`) 가로 스와이프(`scroll-snap-type: x mandatory`), 클릭 시 기존 `#detail` 모달 확대 보기(`맞춤 1×` / `1.6×` / `2.2×`, 이전/다음 신문 이동, 딥링크 `#/paper/<id>`, ESC 닫기).
+  - **재게시 허락 게이트 적용**: 5개 언론사 모두 `permissionCleared: false` (`재게시 허락 확인 대기`). 로컬 미리보기(`localhost` / `127.0.0.1` / `file:`)에서만 분리 이미지를 표시하며, 공개 도메인(또는 `?publicPreview=1`)에서는 허락 확인 전까지 지면 `<img>` 대신 제목·원문 링크 안내 카드로 대체.
+  - 메인 배치 순서 준수: **포스터 → 학생총회 숫자(`#homeNums`) → 신문 1면(`#homeFrontpages`) → 102개의 목소리(`#homeClips`)**. `assembly.html`에도 동일한 `#aFrontpages` 섹션 추가.
 
 ### D.5 역사 기록사진 Wikimedia Commons API 검수 결과
 | ID | 연도 | HTTP | 저장 라이선스 | Wikimedia 라이선스 | 저작자 |
@@ -45,9 +56,9 @@
 | `ku-history-33` | 2013 | 429(요청제한) | 퍼블릭 도메인 | Public domain | Self-made |
 
 ## 2. 수정 및 추가한 파일
-- 신규: `css/datahub.css`, `koyonjeon.html`, `js/koyonjeon.js`, `js/admissions-explorer.js`, `data/admissions_explorer.json`, `data/koyonjeon.json`, `scripts/collect_admissions.py`, `scripts/collect_koyonjeon.py`, `scripts/validate_data.py`, `CHECKPOINT.md`
-- 수정: `index.html`, `admission.html`, `js/site.js`, `js/pages.js`, `data/history.json`, `data/sources.json`, `data/voices102.json`, `sitemap.xml`, 기존 HTML 캐시 버전 쿼리(`?v=20261219v2`)
-- **무수정 보존**: `css/style.css` (0줄 변경), `assets/poster/*`, `js/motion.js`, `js/board.js`, `js/config.js`, `worker/*`, `data/clips.json`, `data/voices.json`, `HANDOFF.md`
+- 신규: `css/datahub.css`, `css/frontpages.css`, `koyonjeon.html`, `js/koyonjeon.js`, `js/admissions-explorer.js`, `js/frontpages.js`, `data/admissions_explorer.json`, `data/koyonjeon.json`, `data/frontpages.json`, `assets/frontpages/*-20261219.jpg` (5개), `scripts/collect_admissions.py`, `scripts/collect_koyonjeon.py`, `scripts/split_frontpages.py`, `scripts/validate_data.py`, `CHECKPOINT.md`
+- 수정: `index.html`, `assembly.html`, `admission.html`, `js/site.js`, `js/pages.js`, `data/history.json`, `data/sources.json`, `data/voices102.json`, `sitemap.xml`, 기존 HTML 캐시 버전 쿼리(`?v=20261219v2` / `v3`)
+- **무수정 보존**: `css/style.css` (`dc22f13` 대비 0줄 변경), `assets/poster/*`, `js/motion.js`, `js/board.js`, `js/config.js`, `worker/*`, `data/clips.json`, `data/voices.json`, `HANDOFF.md`
 
 ## 3. 현재 브랜치와 커밋
 - 브랜치: `feat/2.0-step1` (기준 `dc22f13`, 태그 `backup/v1.1-pre-2.0`)
@@ -73,6 +84,12 @@
    - 해결 완료: 1986년 농구 중단 무승부(25:21 → `D`) 및 2019년 태풍 2종목 취소 종합 무효(`overallStatus: "void"`) 반영으로 원자료 자동 계산이 고려대 공식 보도(2025년 `21승 11무 20패` → 2026년 `22승 11무 20패`) 및 5개 종목 합계와 100% 일치. 2014년 사상 최초 5전 전승 정정 완료. 서울 2028 `계열적합전형`(면접 폐지 → 서류 100% 일괄선발) 정정 완료.
    - 미확인 잔여: 1965~2023 개별 경기 일자·구장, 1925~1945 보전·연전 기록, 2026 고대신문 야구·럭비 개별 `idxno`, Photo KU·SPORTS KU·고대신문 사진 직접 게재 허락(현재 원문 링크 연결만 수행).
 6. **102개의 목소리**: 남은 발언자(약 84명) 수집, 원본 음성 직접 대조, `wZUiGWFTzjY` 단서 35명 KUTV 원본 교차 검증.
+7. **2026-12-19 5개 신문 1면 재게시 허락 현황** (`data/frontpages.json`, 허락 확인 시 해당 언론사만 `permissionCleared: true`로 전환):
+   - 국민일보: 대기 (`https://www.kmib.co.kr/article/20261218500517`)
+   - 동아일보: 대기 (`https://www.donga.com/news/Society/article/all/20261219/135229048/2`)
+   - 조선일보: 대기 (`https://www.chosun.com/national/national_general/2026/12/19/CMAYPSDLTZGAVMRDLCD3PEWNQQ/`)
+   - 중앙SUNDAY: 대기 (`https://www.joongang.co.kr/article/25488977`)
+   - 한국일보: 대기 (`https://www.hankookilbo.com/news/article/A2026121815150003900`, 고대 총회 별도 기사: `A2026121809310001281`)
 
 ## 6. 다음 작업
 1. 사용자 검토 후 운영 배포 승인 시 `main` 병합 및 푸시.
@@ -81,11 +98,19 @@
 
 ## 7. 검증 결과
 - `scripts/validate_data.py`: **0 errors, 0 warnings** (1965~2025 `21승 11무 20패`, 1965~2026 `22승 11무 20패` assert 통과).
-  - 전 16개 `data/*.json` 유효 JSON 통과.
+  - 전 17개 `data/*.json` 유효 JSON 통과.
+  - `frontpages.json` 5개 언론사·이미지 실측 크기·`index.html` 순서(`homeNums < homeFrontpages < homeClips`)·`assembly.html` 포함·`permissionCleared` boolean 통과 (`cleared=0/5`).
   - `ANAM 1905` 공개 파일 0건.
-  - `css/style.css` 0줄 변경 확인.
+  - `css/style.css` `dc22f13` 대비 0줄 변경 확인.
   - `history.json` vs `chronicle.json` 2011/2016 일치 확인.
 - Playwright 검수 (`research/qa_report.json`): **flagged=0**.
+- 신문 1면 Playwright 검수 (`research/qa_frontpages_report.json`): **11 checks, 0 failed**.
+  - PC `1024×768` & `1280×800` (`index.html`, `assembly.html`): 5개 신문 1줄 가판대 배치, 이미지 원본 비율 왜곡 0건, 가로 넘침 0건, 콘솔 에러 0건.
+  - `index.html` 배치 순서 확인: 포스터(64~746) → 학생총회 숫자(1221~1700) → 신문 1면(1764~2454) → 102개의 목소리(2640~4555).
+  - 모달 흐름 통과: 열기·메타(언론사/발행일/원문 링크)·`1.6×` 확대·다음 신문 전환·ESC 닫기·해시 정리.
+  - 모바일 `375×812` (`index.html`, `assembly.html`): 문서 가로 넘침 0건(`375px`), `.fp-stand` 가로 스와이프(`1510 > 338`, `scrollLeft` 이동) 정상, 모바일 모달 상단 바 1줄 정렬·넘침 0건.
+  - `prefers-reduced-motion: reduce`: 전환 효과 꺼짐(`transition: none`), 5개 카드 정상.
+  - 공개 권한 가드(`?publicPreview=1`): 미허락 지면 `<img>` **0건**, 안내 카드·원문 링크 5건 정상.
   - PC 1024px / 모바일 375px 전 7개 페이지 가로 넘침 0건, JS 콘솔 에러 0건.
   - 1280px 데스크톱 헤더 8개 메뉴 1줄 정렬 확인(`mastOv=False`).
   - 입시 탐색기(비교 패널·학과 상세 `#dept/...`·세종 전환) 및 고연전 DB(62행 히트맵·2020년대 7행 필터·2026 야구 클릭 상세/SPORTS KU 영상) 동작 통과.
