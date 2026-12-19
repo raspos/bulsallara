@@ -1,9 +1,9 @@
 /* 절제된 모션: CSS 애니메이션 + IntersectionObserver. 외부 라이브러리 없음.
-   모션 줄이기 설정이면 아무것도 숨기거나 움직이지 않는다. */
+   모션 줄이기 설정이면 움직임은 끄고, 집결 시각화는 완성된 정지 화면으로 보여 준다. */
 (function () {
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (reduce || !("IntersectionObserver" in window)) return;
-  document.documentElement.classList.add("m");
+  const still = reduce || !("IntersectionObserver" in window);
+  if (!still) document.documentElement.classList.add("m");
 
   // 화면에 들어오면 한 번 나타난다
   const io = new IntersectionObserver((es) => es.forEach((e) => {
@@ -47,6 +47,7 @@
     box.setAttribute("role", "img");
     box.setAttribute("aria-label", `점 하나가 학생 한 명. 개의 선언 때 출석 ${N}명, 정족수 ${Q}명.`);
     host.prepend(box);
+    let done = false;
     const cv = box.querySelector("canvas"), ctx = cv.getContext("2d");
     let W, H, cols, cell, pts, dpr;
     const layout = () => {
@@ -78,24 +79,24 @@
       }
       ctx.globalAlpha = 1;
     };
-    layout(); draw(0);
-    let done = false;
+    layout(); draw(still ? 2 : 0);
+    if (still) { done = true; box.classList.add("done"); }
     const run = () => {
       const t0 = performance.now(), dur = 2600;
       const f = (now) => { const t = Math.min(1.25, (now - t0) / dur * 1.25); draw(t); if (t < 1.25) requestAnimationFrame(f); else { done = true; box.classList.add("done"); } };
       requestAnimationFrame(f);
     };
-    const o = new IntersectionObserver((es) => { if (es[0].isIntersecting) { o.disconnect(); run(); } }, { threshold: 0.3 });
-    o.observe(box);
+    if (!still) { const o = new IntersectionObserver((es) => { if (es[0].isIntersecting) { o.disconnect(); run(); } }, { threshold: 0.3 }); o.observe(box); }
     let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { layout(); draw(done ? 2 : 0); }, 150); }, { passive: true });
   }
 
   document.addEventListener("site:ready", () => {
+    gather();
+    if (still) return;
     reveal(".nums .num", 110);
     reveal(".vgrid .vcard", 120);
     reveal(".clips .clip, .scenes > *, .cats .cat", 100);
     reveal(".chron .ev, .chron .era-head", 60);
     chronLine();
-    gather();
   });
 })();
