@@ -194,7 +194,7 @@
     };
     draw();
     $("#adTracks").innerHTML = `<ul class="rows">${A.tracks.map((t) => `<li><b>${esc(t.name)}</b><p style="opacity:1">${esc(t.text)}</p></li>`).join("")}</ul><details class="fold"><summary>더 알아보기</summary><div class="fold-body">${esc(A.tracksNote)}</div></details>`;
-    $("#adFields").innerHTML = `<div class="fields">${A.fields.map((f) => `<span>${esc(f.label)}</span>`).join("")}</div><p class="muted small">학과별 교과목·진로·홈페이지는 공식 자료와 맞춰 본 학과부터 공개한다.</p>`;
+    $("#adFields").innerHTML = `<div class="fieldgrid">${A.fields.map((f) => `<div class="field"><b>${esc(f.label)}</b>${(f.links || []).length ? `<ul>${f.links.map((l) => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.name)} ↗</a></li>`).join("")}</ul>` : `<ul><li><a href="${esc(A.official.url)}" target="_blank" rel="noopener">입학처 학과 안내 ↗</a></li></ul>`}</div>`).join("")}</div><p class="muted small">${esc(A.fieldsNote)} <a href="${esc(A.official.url)}" target="_blank" rel="noopener">${esc(A.official.label)} ↗</a></p>`;
     $("#adPrinciple").innerHTML = `<details class="fold"><summary>이 페이지의 원칙</summary><div class="fold-body">${esc(A.principle)}</div></details>`;
   }
 
