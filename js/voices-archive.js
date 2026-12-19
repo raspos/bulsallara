@@ -566,7 +566,7 @@
     }
 
     $("#vPolicy").innerHTML = `<details class="fold"><summary>수록 원칙과 집계 기준</summary><div class="fold-body">${V.policy.map((p) => `<p>${esc(p)}</p>`).join("")}</div></details>`;
-    $("#vOthers").innerHTML = (V.others || []).map((o) => `<li><a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.label)} ↗</a><span>${esc(o.note)}</span></li>`).join("");
+    if ($("#vOthers")) $("#vOthers").innerHTML = (V.others || []).map((o) => `<li><a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.label)} ↗</a><span>${esc(o.note)}</span></li>`).join("");
 
     if (location.hash) {
       const t = document.getElementById(location.hash.slice(1));

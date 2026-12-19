@@ -158,7 +158,7 @@
     $("#vKinds").onclick = (e) => { const b = e.target.closest(".chip"); if (!b) return; kind = b.dataset.k; $("#vKinds").querySelectorAll(".chip").forEach((x) => x.setAttribute("aria-pressed", x === b)); draw(); };
     $("#vq").oninput = (e) => { q = e.target.value.trim(); draw(); };
     $("#vPolicy").innerHTML = `<details class="fold"><summary>수록 원칙</summary><div class="fold-body">${V.policy.map((p) => `<p>${esc(p)}</p>`).join("")}</div></details>`;
-    $("#vOthers").innerHTML = (V.others || []).map((o) => `<li><a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.label)} ↗</a><span>${esc(o.note)}</span></li>`).join("");
+    if ($("#vOthers")) $("#vOthers").innerHTML = (V.others || []).map((o) => `<li><a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.label)} ↗</a><span>${esc(o.note)}</span></li>`).join("");
     draw();
     if (location.hash) { const t = document.getElementById(location.hash.slice(1)); if (t) setTimeout(() => t.scrollIntoView(), 80); }
   }
