@@ -1,0 +1,240 @@
+{
+ "intro": "2026년 12월 17일 저녁 소집부터 18일 새벽 폐회까지, KUTV 생중계 화면으로 다시 본 중앙광장의 시간.",
+ "phases": {
+  "stream": {
+   "text": "9시간 7분",
+   "note": "KUTV 생중계 영상 길이"
+  },
+  "wait": {
+   "text": "약 6시간 35분",
+   "note": "18:30 소집 ~ 01:04 개의"
+  },
+  "session": {
+   "text": "약 2시간 27분",
+   "note": "01:04 개의 ~ 폐회"
+  }
+ },
+ "scenes": [
+  {
+   "id": "01",
+   "slug": "convene",
+   "eventClock": "12/17 18:30경",
+   "startSec": 690,
+   "endSec": 780,
+   "title": "학생총회 소집과 첫 준비",
+   "desc": "영하권 기온과 기말고사 기간, 중앙광장에 학생들이 모이기 시작하며 방송·음향 점검과 입장이 진행됐다.",
+   "extractSec": 775,
+   "extractHMS": "00:12:55",
+   "paths": {
+    "lg": "assets/images/timeline/01.webp",
+    "s": "assets/images/timeline/s/01.webp"
+   },
+   "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=775s",
+   "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+  },
+  {
+   "id": "02",
+   "slug": "early-wait",
+   "eventClock": "12/17 19:00경",
+   "startSec": 2264,
+   "endSec": 2350,
+   "title": "초반 참석 인원 부족 광장",
+   "desc": "첫 성원 안내 당시 약 510명이 모인 상태로, 정족수 2,000명에 크게 못 미친 채 대기가 이어졌다.",
+   "extractSec": 2312,
+   "extractHMS": "00:38:32",
+   "paths": {
+    "lg": "assets/images/timeline/02.webp",
+    "s": "assets/images/timeline/s/02.webp"
+   },
+   "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=2312s",
+   "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+  },
+  {
+   "id": "03",
+   "slug": "open-mic-start",
+   "eventClock": "12/17 20:58경",
+   "startSec": 9310,
+   "endSec": 9490,
+   "title": "자유발언을 이어가는 학생들",
+   "desc": "대기 시간 중 오픈마이크가 열려 학번과 학과를 넘나드는 첫 학생 발언이 시작됐다.",
+   "extractSec": 9315,
+   "extractHMS": "02:35:15",
+   "paths": {
+    "lg": "assets/images/timeline/03.webp",
+    "s": "assets/images/timeline/s/03.webp"
+   },
+   "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=9315s",
+   "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+  },
+  {
+   "id": "04",
+   "slug": "after-exam",
+   "eventClock": "12/17 23:00경",
+   "startSec": 16460,
+   "endSec": 16560,
+   "title": "기말고사를 마치고 합류하는 학생들",
+   "desc": "오후 11시 무렵 대형 강의 시험 종료 이후 학생들이 속속 광장으로 돌아와 자리가 채워졌다.",
+   "extractSec": 16542,
+   "extractHMS": "04:35:42",
+   "paths": {
+    "lg": "assets/images/timeline/04.webp",
+    "s": "assets/images/timeline/s/04.webp"
+   },
+   "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=16542s",
+   "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+  },
+  {
+   "id": "05",
+   "slug": "support-goods",
+   "eventClock": "12/18 00:12경",
+   "startSec": 20935,
+   "endSec": 21000,
+   "title": "졸업생·익명의 간식과 핫팩 지원",
+   "desc": "선배와 후원자들의 커피·간식·핫팩 전달 안내가 이어지며 추위 속 대기를 지탱했다.",
+   "extractSec": 20940,
+   "extractHMS": "05:49:00",
+   "paths": {
+    "lg": "assets/images/timeline/05.webp",
+    "s": "assets/images/timeline/s/05.webp"
+   },
+   "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=20940s",
+   "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+  },
+  {
+   "id": "06",
+   "slug": "cheering",
+   "eventClock": "12/17 19:48경",
+   "startSec": 5110,
+   "endSec": 5200,
+   "title": "학생들의 응원가와 현장 분위기",
+   "desc": "개의를 기다리는 동안 응원가와 교가가 울려 퍼지며 추위 속 연대를 다졌다.",
+   "extractSec": 5138,
+   "extractHMS": "01:25:38",
+   "paths": {
+    "lg": "assets/images/timeline/06.webp",
+    "s": "assets/images/timeline/s/06.webp"
+   },
+   "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=5138s",
+   "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+  },
+  {
+   "id": "07",
+   "slug": "midnight",
+   "eventClock": "12/18 00:00경",
+   "startSec": 20129,
+   "endSec": 20200,
+   "title": "자정을 넘긴 중앙광장",
+   "desc": "자정 집계에서 1,532명을 기록하며, 막차를 포기하고 남은 학생들의 발길이 이어졌다.",
+   "extractSec": 20160,
+   "extractHMS": "05:36:00",
+   "paths": {
+    "lg": "assets/images/timeline/07.webp",
+    "s": "assets/images/timeline/s/07.webp"
+   },
+   "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=20160s",
+   "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+  },
+  {
+   "id": "08",
+   "slug": "quorum-near",
+   "eventClock": "12/18 00:52경",
+   "startSec": 23290,
+   "endSec": 23460,
+   "title": "정족수 2,000명 충족 직전 정렬",
+   "desc": "오픈마이크가 마무리되고 정확한 인원 집계와 표결을 위한 착석·오와열 정돈이 진행됐다.",
+   "extractSec": 23409,
+   "extractHMS": "06:30:09",
+   "paths": {
+    "lg": "assets/images/timeline/08.webp",
+    "s": "assets/images/timeline/s/08.webp"
+   },
+   "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=23409s",
+   "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+  },
+  {
+   "id": "09",
+   "slug": "opening",
+   "eventClock": "12/18 01:04",
+   "startSec": 23681,
+   "endSec": 23730,
+   "title": "2,151명 출석·공식 개의 선언",
+   "desc": "소집 약 6시간 반 만인 오전 1시 4분, 출석 2,151명으로 학생총회 성사와 개의가 선언됐다.",
+   "extractSec": 23697,
+   "extractHMS": "06:34:57",
+   "paths": {
+    "lg": "assets/images/timeline/09.webp",
+    "s": "assets/images/timeline/s/09.webp"
+   },
+   "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=23697s",
+   "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+  },
+  {
+   "id": "10",
+   "slug": "debate",
+   "eventClock": "12/18 01:20경",
+   "startSec": 24711,
+   "endSec": 24925,
+   "title": "안건 발의 및 찬반 토론",
+   "desc": "대표 소집 요구인의 안건 설명과 질의응답에 이어 찬성과 반대 토론이 번갈아 진행됐다.",
+   "extractSec": 24716,
+   "extractHMS": "06:51:56",
+   "paths": {
+    "lg": "assets/images/timeline/10.webp",
+    "s": "assets/images/timeline/s/10.webp"
+   },
+   "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=24716s",
+   "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+  },
+  {
+   "id": "11",
+   "slug": "voting",
+   "eventClock": "12/18 02:46경",
+   "startSec": 29470,
+   "endSec": 29720,
+   "title": "제1안건 거수 표결 진행",
+   "desc": "찬반 토론 종결 후 참석자들이 피켓을 들어 거수 표결에 참여하고 집행부가 집계했다.",
+   "extractSec": 29509,
+   "extractHMS": "08:11:49",
+   "paths": {
+    "lg": "assets/images/timeline/11.webp",
+    "s": "assets/images/timeline/s/11.webp"
+   },
+   "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=29509s",
+   "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+  },
+  {
+   "id": "12",
+   "slug": "result",
+   "eventClock": "12/18 02:58경",
+   "startSec": 30187,
+   "endSec": 30220,
+   "title": "제1안건 가결 결과 발표",
+   "desc": "총원 2,201명 중 찬성 2,166표, 반대 9표, 기권 26표로 규탄 결의안 가결이 발표됐다.",
+   "extractSec": 30213,
+   "extractHMS": "08:23:33",
+   "paths": {
+    "lg": "assets/images/timeline/12.webp",
+    "s": "assets/images/timeline/s/12.webp"
+   },
+   "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=30213s",
+   "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+  },
+  {
+   "id": "13",
+   "slug": "closing",
+   "eventClock": "12/18 03:36경",
+   "startSec": 32466,
+   "endSec": 32585,
+   "title": "학생총회 종료와 현장 정리",
+   "desc": "제2안건까지 가결(2,009:3:22)된 뒤 산회 선언과 함께 학생들이 자발적으로 뒷정리에 나섰다.",
+   "extractSec": 32564,
+   "extractHMS": "09:02:44",
+   "paths": {
+    "lg": "assets/images/timeline/13.webp",
+    "s": "assets/images/timeline/s/13.webp"
+   },
+   "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=32564s",
+   "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+  }
+ ]
+}

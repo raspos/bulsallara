@@ -139,9 +139,21 @@ def render_og(v: dict, out_path: pathlib.Path) -> None:
 
     text = display_title(v)
     # Pick font size based on length for balanced documentary poster look
-    fsize = 54 if len(text) <= 34 else 46 if len(text) <= 58 else 40
+    k = v.get("kthumb")
+    photo = ROOT / k["lg"] if k else None
+    if photo and photo.exists():
+        # KUTV 실제 발언 장면(원본 640x360, 확대 없음)을 오른쪽에 두고 출처를 붙인다
+        ph = Image.open(photo).convert("RGB").resize((560, 315), Image.Resampling.LANCZOS)
+        img.paste(ph, (W - 86 - ph.width, 100))
+        draw.text((W - 86 - ph.width, 100 + ph.height + 6), "사진 · KUTV 생중계 영상 갈무리 " + k["hms"],
+                  font=ImageFont.truetype(FONT_SANS, 18), fill=(200, 180, 170))
+        fsize = 34 if len(text) <= 40 else 30 if len(text) <= 70 else 26
+        max_w, max_lines = W - 86 - ph.width - 86 - 30, 6
+    else:
+        fsize = 54 if len(text) <= 34 else 46 if len(text) <= 58 else 40
+        max_w, max_lines = W - 172, 4
     f_quote = ImageFont.truetype(FONT_SERIF_BOLD, fsize)
-    lines = wrap_text(draw, text, f_quote, max_w=W - 172, max_lines=4)
+    lines = wrap_text(draw, text, f_quote, max_w=max_w, max_lines=max_lines)
     lh = int(fsize * 1.42)
     y_start = 186 if len(lines) >= 3 else 210
     for i, ln in enumerate(lines):
@@ -207,8 +219,8 @@ def render_html(v: dict, out_path: pathlib.Path) -> None:
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&family=Noto+Serif+KR:wght@500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/style.css?v=20261219v2">
-<link rel="stylesheet" href="../css/voices.css?v=20261219v5">
+<link rel="stylesheet" href="../css/style.css?v=20261219v7">
+<link rel="stylesheet" href="../css/voices.css?v=20261219v7">
 </head>
 <body data-page="voice-detail" data-voice-id="{e(vid_id)}" data-root="../">
 <main>
@@ -222,9 +234,9 @@ def render_html(v: dict, out_path: pathlib.Path) -> None:
   </div>
 </div></section>
 </main>
-<script src="../js/site.js?v=20261219v5"></script>
-<script src="../js/voices-archive.js?v=20261219v5"></script>
-<script src="../js/pages.js?v=20261219v5"></script>
+<script src="../js/site.js?v=20261219v7"></script>
+<script src="../js/voices-archive.js?v=20261219v7"></script>
+<script src="../js/pages.js?v=20261219v7"></script>
 </body>
 </html>
 """

@@ -1,378 +1,402 @@
 {
-  "asOf": "2026-12-19",
-  "note": "모든 수치·사실은 아래 출처 id 로 연결한다. 접속일은 2026-12-19.",
-  "sources": {
-    "khan": {
-      "outlet": "경향신문",
-      "title": "8시30분→10시30분→자정→될 때까지···우여곡절끝 열린 고려대 학생총회",
-      "date": "2026-12-18 16:17",
-      "url": "https://www.khan.co.kr/article/202612181617001/"
-    },
-    "hankyung": {
-      "outlet": "한국경제",
-      "title": "6시간 만에 성사된 고려대 학생총회…대법원장 탄핵 규탄 결의",
-      "date": "2026-12-18 08:32",
-      "url": "https://www.hankyung.com/article/202612187804i"
-    },
-    "asiae": {
-      "outlet": "아시아경제",
-      "title": "고려대 학생총회 2년 만에 성사…새벽까지 토론 끝 '조희대 탄핵 규탄' 채택(종합)",
-      "date": "2026-12-18 07:53",
-      "url": "https://view.asiae.co.kr/article/2026121807480591002"
-    },
-    "segye": {
-      "outlet": "세계일보",
-      "title": "2000여명 모인 고려대 학생총회…'曺탄핵 규탄' 공식입장으로 채택",
-      "date": "2026-12-18 11:09",
-      "url": "https://www.segye.com/newsView/20261218506263"
-    },
-    "inews24": {
-      "outlet": "아이뉴스24",
-      "title": "高大, 밤샘 학생총회서 '대법원장 탄핵 규탄' 결의[종합]",
-      "date": "2026-12-18 10:48",
-      "url": "http://inews24.com/view/2038912"
-    },
-    "theone": {
-      "outlet": "OBC 더원방송",
-      "title": "고려대가 국회에 던진 2166표...밤샘토론 9시간",
-      "date": "2026-12-18 08:24",
-      "url": "https://www.theonetv.kr/news/articleView.html?idxno=257818"
-    },
-    "shinailbo": {
-      "outlet": "신아일보",
-      "title": "고려대 학생총회, '조희대 탄핵 규탄' 결의…98.4% 찬성",
-      "date": "2026-12-18 08:18",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096581"
-    },
-    "pennmike": {
-      "outlet": "펜앤마이크",
-      "title": "시험기간에도 2151명 모여…고려대, 대법원장 탄핵 규탄 논의 학생총회 결국 성사",
-      "date": "2026-12-18 01:30",
-      "url": "https://www.pennmike.com/news/articleView.html?idxno=134687"
-    },
-    "mbc": {
-      "outlet": "MBC 뉴스",
-      "title": "고려대 학생총회 '탄핵 규탄' 결의‥찬성 98.4%",
-      "date": "2026-12-18 12:09",
-      "url": "https://imnews.imbc.com/replay/2026/nw1200/article/10001556_36967.html"
-    },
-    "kutv_live": {
-      "outlet": "KUTV",
-      "title": "[KUTV LIVE] 2026 고려대학교 학생총회",
-      "date": "2026-12-17",
-      "url": "https://www.youtube.com/watch?v=y66tYxay3q0"
-    },
-    "kutv_news": {
-      "outlet": "고려대학교 교육TV방송국 KUTV",
-      "title": "[KUTV NEWS] 고려대 2년 만의 학생총회서 '대법원장 탄핵소추안 가결 규탄 결의' 채택",
-      "date": "2026-12-18 20:00",
-      "url": "https://www.youtube.com/watch?v=MWGJNT8adfk"
-    },
-    "kunews2024": {
-      "outlet": "고대신문",
-      "title": "두 번의 학생총회 ··· 계엄 규탄하려 집결",
-      "date": "2025-01-19",
-      "url": "http://www.kunews.ac.kr/news/articleView.html?idxno=43330"
-    },
-    "ws2016": {
-      "outlet": "노동자 연대",
-      "title": "고려대 학생총회: 2천여 명이 박근혜 퇴진과 대학 구조조정 철회를 요구하다",
-      "date": "2016-11-29",
-      "url": "https://ws.or.kr/article/18038"
-    },
-    "kutv2016": {
-      "outlet": "고려대학교 교육TV방송국 KUTV",
-      "title": "2016년도 12월 둘째 주 KUTV NEWS",
-      "date": "2016-12-05",
-      "url": "https://www.youtube.com/watch?v=CGeKS5IydTY"
-    },
-    "kutv2011": {
-      "outlet": "고려대학교 교육TV방송국 KUTV",
-      "title": "2011년 4월 1주 한소리뉴스 (잡음 많았던 비상학생 총회)",
-      "date": "2011-04-05",
-      "url": "https://www.youtube.com/watch?v=W9KHiIQVfhc"
-    },
-    "joongang2026": {
-      "outlet": "중앙일보",
-      "title": "고려·연세 공동1위, 서울대 3위…'톱 대학' 경쟁이 경쟁력 키웠다 [2026 대학평가]",
-      "date": "2026-11-24",
-      "url": "https://www.joongang.co.kr/article/25481319"
-    },
-    "kutv_rank": {
-      "outlet": "고려대학교 교육TV방송국 KUTV",
-      "title": "[KUTV NEWS] 고려대 정상에 서다…대학평가 '1위'",
-      "date": "2026-12-11",
-      "url": "https://www.youtube.com/watch?v=6Cfih8W0sl4"
-    },
-    "qs2027": {
-      "outlet": "중앙일보(다음 뉴스)",
-      "title": "QS 대학평가 톱30에 중국 5곳, 한국은 올해도 0곳…서울대 38위",
-      "date": "2026-06-18",
-      "url": "https://v.daum.net/v/20260618141405479"
-    },
-    "archive418": {
-      "outlet": "고려대학교 디지털아카이브",
-      "title": "4.18 고대생 의거 50주년 기념 특별전 「자유! 너 영원한 활화산이여!」",
-      "date": "2010",
-      "url": "https://archives.korea.ac.kr/cybr/exbt/plan/plan_07.jsp"
-    },
-    "wiki_ku": {
-      "outlet": "위키백과",
-      "title": "고려대학교",
-      "date": "2026-12-19 열람",
-      "url": "https://ko.wikipedia.org/wiki/고려대학교"
-    },
-    "wiki_kuhist": {
-      "outlet": "위키백과",
-      "title": "고려대학교의 역사",
-      "date": "2026-12-19 열람",
-      "url": "https://ko.wikipedia.org/wiki/고려대학교의_역사"
-    },
-    "wiki_418": {
-      "outlet": "위키백과",
-      "title": "4·18 고려대학생 피습 사건",
-      "date": "2026-12-19 열람",
-      "url": "https://ko.wikipedia.org/wiki/4·18_고려대학생_피습_사건"
-    },
-    "wiki_sc": {
-      "outlet": "위키백과",
-      "title": "고려대학교 총학생회",
-      "date": "2026-12-19 열람",
-      "url": "https://ko.wikipedia.org/wiki/고려대학교_총학생회"
-    },
-    "kuaa_fee": {
-      "outlet": "고려대학교 교우회",
-      "title": "회비 소개 및 혜택",
-      "date": "2026-12-19 열람",
-      "url": "https://www.kuaa.or.kr/member/service/membershipFee.do"
-    },
-    "kuaa_pay": {
-      "outlet": "고려대학교 교우회",
-      "title": "회비 납부",
-      "date": "2026-12-19 열람",
-      "url": "https://www.kuaa.or.kr/member/service/payment1.do"
-    },
-    "oku": {
-      "outlet": "고려대학교 입학처",
-      "title": "고려대학교 입학처",
-      "date": "2026-12-19 열람",
-      "url": "https://oku.korea.ac.kr/"
-    },
-    "give": {
-      "outlet": "고려대학교 대외협력처",
-      "title": "고려대학교 발전기금",
-      "date": "2026-12-19 열람",
-      "url": "https://give.korea.ac.kr/sites/give/index.do"
-    },
-    "seoul_night": {
-      "outlet": "서울신문(영상)",
-      "title": "시험 앞두고도 담요 덮고 새벽까지 버틴 고대생들…고려대 학생총회 결정적 순간 총정리",
-      "date": "2026-12-18",
-      "url": "https://www.youtube.com/watch?v=rruLmGvoYRo"
-    },
-    "donga_102": {
-      "outlet": "동아일보",
-      "title": "‘핫팩’ 쥐고 버틴 고려대생들 모습에…서울대-연세대도 움직였다",
-      "date": "2026-12-18 21:07",
-      "url": "https://www.donga.com/news/article/all/20261218/135225772/1"
-    },
-    "maeil_debate": {
-      "outlet": "매일신문",
-      "title": "반대 단 9표…'반대 토론' 나선 고대생의 반전, 마이크 잡더니 \"반대할 거 없고\" [영상]",
-      "date": "2026-12-18 11:05",
-      "url": "https://www.imaeil.com/page/view/2026121811030570132"
-    },
-    "sbs_tool": {
-      "outlet": "SBS 뉴스",
-      "title": "\"대법원장 지지자 아냐…도구로 이용 말라\"",
-      "date": "2026-12-18 19:59",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900123"
-    },
-    "tf_campus": {
-      "outlet": "더팩트",
-      "title": "\"고대생인 게 자랑스럽다\"…'조희대 탄핵 규탄' 새벽 총회 뒤 캠퍼스에서 만난 학생들",
-      "date": "2026-12-18 16:36",
-      "url": "https://news.tf.co.kr/read/video/2403015.htm"
-    },
-    "ytn_v": {
-      "outlet": "YTN",
-      "title": "유튜브 보도 영상",
-      "date": "2026-12-18",
-      "url": "https://www.youtube.com/watch?v=VfT2H3TU5AQ"
-    },
-    "kunews2016": {
-      "outlet": "고대신문",
-      "title": "2000명이 만들어낸 하나의 목소리…미래대학, 12월 9일이 분수령",
-      "date": "2016-12-05",
-      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=23701"
-    },
-    "khan2011": {
-      "outlet": "경향신문",
-      "title": "2011년 3월 31일 고려대 등록금 비상학생총회 보도",
-      "date": "2011-04-01",
-      "url": "https://www.khan.co.kr/article/201104012311052"
-    },
-    "chosun_v": {
-      "outlet": "조선일보(영상)",
-      "title": "[고려대 학생총회] \"학생 회장도 학우 눈치 보는데 한 나라를 대표한다는 집단이...\"",
-      "date": "2026-12-18",
-      "url": "https://www.youtube.com/watch?v=sX0d6-qKy14"
-    },
-    "kbs_v": {
-      "outlet": "KBS 뉴스",
-      "title": "고려대 학생총회, '조희대 탄핵소추 규탄안' 가결",
-      "date": "2026-12-18",
-      "url": "https://www.youtube.com/watch?v=Z9zHqYkyPcM"
-    },
-    "sbs_v": {
-      "outlet": "SBS 뉴스",
-      "title": "유튜브 보도 영상",
-      "date": "2026-12-18",
-      "url": "https://www.youtube.com/watch?v=leD15twip1s"
-    },
-    "chosun_9hr": {
-      "outlet": "조선일보",
-      "title": "2200명이 외친 ‘자유·정의·진리’... 고대생들 9시간, 고개 숙인 정치",
-      "date": "2026-12-19",
-      "url": "https://www.chosun.com/national/court_law/2026/12/19/VQZJIBZR3JEKFAZI4Z5IEQXLJI/"
-    },
-    "chosun_hotpack": {
-      "outlet": "조선일보",
-      "title": "핫팩 쥐고 광장 지킨 고대 학생들… 찬반 의견에 똑같이 박수 보냈다",
-      "date": "2026-12-19",
-      "url": "https://www.chosun.com/national/national_general/2026/12/19/CMAYPSDLTZGAVMRDLCD3PEWNQQ/"
-    },
-    "chosun_18": {
-      "outlet": "조선일보",
-      "title": "“저 좌파지만, 대법원장 탄핵은 아니라고 생각”... 새벽을 깨운 고대생의 외침",
-      "date": "2026-12-18",
-      "url": "https://www.chosun.com/national/national_general/2026/12/18/HQ2E4RHYSBDTZAWTLDL43NNMII/"
-    },
-    "chosun_26": {
-      "outlet": "조선일보(네이버)",
-      "title": "몰려나온 26학번 새내기들 “더 나은 세상을 위해, 다양한 얘기 들으려 참석했어요”",
-      "date": "2026-12-19",
-      "url": "https://n.news.naver.com/article/newspaper/023/0004016318"
-    },
-    "kmib_guard": {
-      "outlet": "국민일보",
-      "title": "“좌파는 매도, 우파는 이용할 것” 그래도 광장 지킨 고대생들",
-      "date": "2026-12-18",
-      "url": "https://www.kmib.co.kr/article/20261218500336"
-    },
-    "maeil_m_series": {
-      "outlet": "매일신문 뉴스M",
-      "title": "[고려대학교 학생총회 연설] 개별 현장 연설 영상 시리즈 (출처: KUTV)",
-      "date": "2026-12-18",
-      "url": "https://www.youtube.com/channel/UCcF2D1ZILOzD0l3LCgPaZmw"
-    },
-    "chosun_sangjun_v": {
-      "outlet": "조선일보(영상)",
-      "title": "[고려대 학생총회] \"우리가 규탄해야 할 건 헌법기관의 제도적 자제 상실 그리고 정치문화입니다\"",
-      "date": "2026-12-18",
-      "url": "https://www.youtube.com/watch?v=hTMijN5P8KM"
-    },
-    "chosun_minseo_v": {
-      "outlet": "조선일보(영상)",
-      "title": "[고려대 학생총회] \"살면서 저보다 좌파적인 사람 못 봤습니다. 그런데 대법원장 탄핵은 아닙니다\"",
-      "date": "2026-12-18",
-      "url": "https://www.youtube.com/watch?v=mit56sjWdMw"
-    },
-    "seoul_after_v": {
-      "outlet": "서울신문(영상)",
-      "title": "\"좌파든 우파든...\" 고려대 학생이 전한 '조희대 탄핵 규탄' 학생총회 후일담",
-      "date": "2026-12-18",
-      "url": "https://www.youtube.com/watch?v=knEfwn_oDic"
-    },
-    "newspim_chair_v": {
-      "outlet": "뉴스핌TV(영상)",
-      "title": "[스팟Live] 기말고사·한파 속 정족수 미달에 학생총회 의장의 절절한 '호소'",
-      "date": "2026-12-18",
-      "url": "https://www.youtube.com/watch?v=XgP8sDedhxo"
-    },
-    "fp_kmib_20261219": {
-      "outlet": "국민일보",
-      "title": "고대생 “曺 탄핵 규탄”⋯ 대학가 공동행동 확산",
-      "date": "2026-12-19",
-      "url": "https://www.kmib.co.kr/article/20261218500517"
-    },
-    "fp_donga_20261219": {
-      "outlet": "동아일보",
-      "title": "새벽 광장 지킨 고대생 2000여명 “曺탄핵 규탄”",
-      "date": "2026-12-19",
-      "url": "https://www.donga.com/news/Society/article/all/20261219/135229048/2"
-    },
-    "fp_chosun_20261219": {
-      "outlet": "조선일보",
-      "title": "핫팩 쥐고 광장 지킨 고대 학생들… 찬반 의견에 똑같이 박수 보냈다",
-      "date": "2026-12-19",
-      "url": "https://www.chosun.com/national/national_general/2026/12/19/CMAYPSDLTZGAVMRDLCD3PEWNQQ/"
-    },
-    "fp_joongang_sunday_20261219": {
-      "outlet": "중앙SUNDAY",
-      "title": "대학가 흔든 고려대발 ‘규탄’",
-      "date": "2026-12-19",
-      "url": "https://www.joongang.co.kr/article/25488977"
-    },
-    "fp_hankookilbo_20261219": {
-      "outlet": "한국일보",
-      "title": "민심 거스른 인사 독주·사법수장 탄핵의 대가... 민주 32%, 국힘 33%",
-      "date": "2026-12-19",
-      "url": "https://www.hankookilbo.com/news/article/A2026121815150003900"
-    },
-    "fp_hankookilbo_ku_20261219": {
-      "outlet": "한국일보",
-      "title": "고대생 2000명 새벽 결의에 대학가 움직인다… '조희대 탄핵 규탄' 확산 조짐",
-      "date": "2026-12-19",
-      "url": "https://www.hankookilbo.com/news/article/A2026121809310001281"
-    },
-    "fp_yna_top_20261219": {
-      "outlet": "연합뉴스",
-      "title": "[전국 주요 신문 톱뉴스](19일 조간)",
-      "date": "2026-12-19",
-      "url": "https://www.yna.co.kr/view/AKR20261219025800011"
-    }
+ "asOf": "2026-12-19",
+ "note": "모든 수치·사실은 아래 출처 id 로 연결한다. 접속일은 2026-12-19.",
+ "sources": {
+  "khan": {
+   "outlet": "경향신문",
+   "title": "8시30분→10시30분→자정→될 때까지···우여곡절끝 열린 고려대 학생총회",
+   "date": "2026-12-18 16:17",
+   "url": "https://www.khan.co.kr/article/202612181617001/"
   },
-  "donga_9hr_135218779": {
-    "title": "“나는 좌파지만 曺탄핵 반대” 겨울밤 추위속 9시간 밤샘 총회",
-    "org": "동아일보",
-    "date": "2026-12-18",
-    "url": "https://www.donga.com/news/article/all/20261218/135218779/1",
-    "note": "고유 총회 발언자 학번(산업경영공학부 22학번 등) 교차 확인 및 102명 보도 출처"
+  "hankyung": {
+   "outlet": "한국경제",
+   "title": "6시간 만에 성사된 고려대 학생총회…대법원장 탄핵 규탄 결의",
+   "date": "2026-12-18 08:32",
+   "url": "https://www.hankyung.com/article/202612187804i"
   },
-  "seoul_chair_v": {
-    "title": "\"내일 1교시 시험인데 나왔습니다\" 고려대 의장의 한마디",
-    "org": "서울신문",
-    "date": "2026-12-18",
-    "url": "https://www.youtube.com/watch?v=spILGYn5Byg",
-    "note": "19:30 기준 707명 성원 보고 및 연서명 소집 호소 개별 클립"
+  "asiae": {
+   "outlet": "아시아경제",
+   "title": "고려대 학생총회 2년 만에 성사…새벽까지 토론 끝 '조희대 탄핵 규탄' 채택(종합)",
+   "date": "2026-12-18 07:53",
+   "url": "https://view.asiae.co.kr/article/2026121807480591002"
   },
-  "tvchosun_chair_iv": {
-    "title": "고려대 총학생회 비대위원장 [인터뷰] [뉴스9]",
-    "org": "뉴스TVCHOSUN",
-    "date": "2026-12-18",
-    "url": "https://www.youtube.com/watch?v=rtrvQ1HcdnY",
-    "note": "학생총회 종료 후 스튜디오 인터뷰 (총회 현장 발언과 별도 분류)"
+  "segye": {
+   "outlet": "세계일보",
+   "title": "2000여명 모인 고려대 학생총회…'曺탄핵 규탄' 공식입장으로 채택",
+   "date": "2026-12-18 11:09",
+   "url": "https://www.segye.com/newsView/20261218506263"
   },
-  "hankyung_seungeon_v": {
-    "title": "\"멈춘 자유를 다시 굴리자\" 고려대 탄핵 규탄 총회",
-    "org": "한국경제신문",
-    "date": "2026-12-18",
-    "url": "https://www.youtube.com/watch?v=E_xxJgo1LVg",
-    "note": "지구환경과학과 25학번 발언 관련 쇼츠 영상"
+  "inews24": {
+   "outlet": "아이뉴스24",
+   "title": "高大, 밤샘 학생총회서 '대법원장 탄핵 규탄' 결의[종합]",
+   "date": "2026-12-18 10:48",
+   "url": "http://inews24.com/view/2038912"
   },
-  "tvchosun_minseo_v": {
-    "title": "[시사팩트 오늘] 고대생 \"저 좌파인데, 탄핵은 아니라고 생각\"",
-    "org": "뉴스TVCHOSUN",
-    "date": "2026-12-18",
-    "url": "https://www.youtube.com/watch?v=_Z8Rp7iuTtU",
-    "note": "경제학과 25학번 자유발언/찬성토론 관련 보도"
+  "theone": {
+   "outlet": "OBC 더원방송",
+   "title": "고려대가 국회에 던진 2166표...밤샘토론 9시간",
+   "date": "2026-12-18 08:24",
+   "url": "https://www.theonetv.kr/news/articleView.html?idxno=257818"
+  },
+  "shinailbo": {
+   "outlet": "신아일보",
+   "title": "고려대 학생총회, '조희대 탄핵 규탄' 결의…98.4% 찬성",
+   "date": "2026-12-18 08:18",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096581"
+  },
+  "pennmike": {
+   "outlet": "펜앤마이크",
+   "title": "시험기간에도 2151명 모여…고려대, 대법원장 탄핵 규탄 논의 학생총회 결국 성사",
+   "date": "2026-12-18 01:30",
+   "url": "https://www.pennmike.com/news/articleView.html?idxno=134687"
+  },
+  "mbc": {
+   "outlet": "MBC 뉴스",
+   "title": "고려대 학생총회 '탄핵 규탄' 결의‥찬성 98.4%",
+   "date": "2026-12-18 12:09",
+   "url": "https://imnews.imbc.com/replay/2026/nw1200/article/10001556_36967.html"
+  },
+  "kutv_live": {
+   "outlet": "KUTV",
+   "title": "[KUTV LIVE] 2026 고려대학교 학생총회",
+   "date": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=y66tYxay3q0"
+  },
+  "kutv_news": {
+   "outlet": "고려대학교 교육TV방송국 KUTV",
+   "title": "[KUTV NEWS] 고려대 2년 만의 학생총회서 '대법원장 탄핵소추안 가결 규탄 결의' 채택",
+   "date": "2026-12-18 20:00",
+   "url": "https://www.youtube.com/watch?v=MWGJNT8adfk"
+  },
+  "kunews2024": {
+   "outlet": "고대신문",
+   "title": "두 번의 학생총회 ··· 계엄 규탄하려 집결",
+   "date": "2025-01-19",
+   "url": "http://www.kunews.ac.kr/news/articleView.html?idxno=43330"
+  },
+  "ws2016": {
+   "outlet": "노동자 연대",
+   "title": "고려대 학생총회: 2천여 명이 박근혜 퇴진과 대학 구조조정 철회를 요구하다",
+   "date": "2016-11-29",
+   "url": "https://ws.or.kr/article/18038"
+  },
+  "kutv2016": {
+   "outlet": "고려대학교 교육TV방송국 KUTV",
+   "title": "2016년도 12월 둘째 주 KUTV NEWS",
+   "date": "2016-12-05",
+   "url": "https://www.youtube.com/watch?v=CGeKS5IydTY"
+  },
+  "kutv2011": {
+   "outlet": "고려대학교 교육TV방송국 KUTV",
+   "title": "2011년 4월 1주 한소리뉴스 (잡음 많았던 비상학생 총회)",
+   "date": "2011-04-05",
+   "url": "https://www.youtube.com/watch?v=W9KHiIQVfhc"
+  },
+  "joongang2026": {
+   "outlet": "중앙일보",
+   "title": "고려·연세 공동1위, 서울대 3위…'톱 대학' 경쟁이 경쟁력 키웠다 [2026 대학평가]",
+   "date": "2026-11-24",
+   "url": "https://www.joongang.co.kr/article/25481319"
+  },
+  "kutv_rank": {
+   "outlet": "고려대학교 교육TV방송국 KUTV",
+   "title": "[KUTV NEWS] 고려대 정상에 서다…대학평가 '1위'",
+   "date": "2026-12-11",
+   "url": "https://www.youtube.com/watch?v=6Cfih8W0sl4"
+  },
+  "qs2027": {
+   "outlet": "중앙일보(다음 뉴스)",
+   "title": "QS 대학평가 톱30에 중국 5곳, 한국은 올해도 0곳…서울대 38위",
+   "date": "2026-06-18",
+   "url": "https://v.daum.net/v/20260618141405479"
+  },
+  "archive418": {
+   "outlet": "고려대학교 디지털아카이브",
+   "title": "4.18 고대생 의거 50주년 기념 특별전 「자유! 너 영원한 활화산이여!」",
+   "date": "2010",
+   "url": "https://archives.korea.ac.kr/cybr/exbt/plan/plan_07.jsp"
+  },
+  "wiki_ku": {
+   "outlet": "위키백과",
+   "title": "고려대학교",
+   "date": "2026-12-19 열람",
+   "url": "https://ko.wikipedia.org/wiki/고려대학교"
+  },
+  "wiki_kuhist": {
+   "outlet": "위키백과",
+   "title": "고려대학교의 역사",
+   "date": "2026-12-19 열람",
+   "url": "https://ko.wikipedia.org/wiki/고려대학교의_역사"
+  },
+  "wiki_418": {
+   "outlet": "위키백과",
+   "title": "4·18 고려대학생 피습 사건",
+   "date": "2026-12-19 열람",
+   "url": "https://ko.wikipedia.org/wiki/4·18_고려대학생_피습_사건"
+  },
+  "wiki_sc": {
+   "outlet": "위키백과",
+   "title": "고려대학교 총학생회",
+   "date": "2026-12-19 열람",
+   "url": "https://ko.wikipedia.org/wiki/고려대학교_총학생회"
+  },
+  "kuaa_fee": {
+   "outlet": "고려대학교 교우회",
+   "title": "회비 소개 및 혜택",
+   "date": "2026-12-19 열람",
+   "url": "https://www.kuaa.or.kr/member/service/membershipFee.do"
+  },
+  "kuaa_pay": {
+   "outlet": "고려대학교 교우회",
+   "title": "회비 납부",
+   "date": "2026-12-19 열람",
+   "url": "https://www.kuaa.or.kr/member/service/payment1.do"
+  },
+  "oku": {
+   "outlet": "고려대학교 입학처",
+   "title": "고려대학교 입학처",
+   "date": "2026-12-19 열람",
+   "url": "https://oku.korea.ac.kr/"
+  },
+  "give": {
+   "outlet": "고려대학교 대외협력처",
+   "title": "고려대학교 발전기금",
+   "date": "2026-12-19 열람",
+   "url": "https://give.korea.ac.kr/sites/give/index.do"
+  },
+  "seoul_night": {
+   "outlet": "서울신문(영상)",
+   "title": "시험 앞두고도 담요 덮고 새벽까지 버틴 고대생들…고려대 학생총회 결정적 순간 총정리",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=rruLmGvoYRo"
+  },
+  "donga_102": {
+   "outlet": "동아일보",
+   "title": "‘핫팩’ 쥐고 버틴 고려대생들 모습에…서울대-연세대도 움직였다",
+   "date": "2026-12-18 21:07",
+   "url": "https://www.donga.com/news/article/all/20261218/135225772/1"
+  },
+  "maeil_debate": {
+   "outlet": "매일신문",
+   "title": "반대 단 9표…'반대 토론' 나선 고대생의 반전, 마이크 잡더니 \"반대할 거 없고\" [영상]",
+   "date": "2026-12-18 11:05",
+   "url": "https://www.imaeil.com/page/view/2026121811030570132"
+  },
+  "sbs_tool": {
+   "outlet": "SBS 뉴스",
+   "title": "\"대법원장 지지자 아냐…도구로 이용 말라\"",
+   "date": "2026-12-18 19:59",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900123"
+  },
+  "tf_campus": {
+   "outlet": "더팩트",
+   "title": "\"고대생인 게 자랑스럽다\"…'조희대 탄핵 규탄' 새벽 총회 뒤 캠퍼스에서 만난 학생들",
+   "date": "2026-12-18 16:36",
+   "url": "https://news.tf.co.kr/read/video/2403015.htm"
+  },
+  "ytn_v": {
+   "outlet": "YTN",
+   "title": "유튜브 보도 영상",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=VfT2H3TU5AQ"
+  },
+  "kunews2016": {
+   "outlet": "고대신문",
+   "title": "2000명이 만들어낸 하나의 목소리…미래대학, 12월 9일이 분수령",
+   "date": "2016-12-05",
+   "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=23701"
+  },
+  "khan2011": {
+   "outlet": "경향신문",
+   "title": "2011년 3월 31일 고려대 등록금 비상학생총회 보도",
+   "date": "2011-04-01",
+   "url": "https://www.khan.co.kr/article/201104012311052"
+  },
+  "chosun_v": {
+   "outlet": "조선일보(영상)",
+   "title": "[고려대 학생총회] \"학생 회장도 학우 눈치 보는데 한 나라를 대표한다는 집단이...\"",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=sX0d6-qKy14"
+  },
+  "kbs_v": {
+   "outlet": "KBS 뉴스",
+   "title": "고려대 학생총회, '조희대 탄핵소추 규탄안' 가결",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=Z9zHqYkyPcM"
+  },
+  "sbs_v": {
+   "outlet": "SBS 뉴스",
+   "title": "유튜브 보도 영상",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=leD15twip1s"
+  },
+  "chosun_9hr": {
+   "outlet": "조선일보",
+   "title": "2200명이 외친 ‘자유·정의·진리’... 고대생들 9시간, 고개 숙인 정치",
+   "date": "2026-12-19",
+   "url": "https://www.chosun.com/national/court_law/2026/12/19/VQZJIBZR3JEKFAZI4Z5IEQXLJI/"
+  },
+  "chosun_hotpack": {
+   "outlet": "조선일보",
+   "title": "핫팩 쥐고 광장 지킨 고대 학생들… 찬반 의견에 똑같이 박수 보냈다",
+   "date": "2026-12-19",
+   "url": "https://www.chosun.com/national/national_general/2026/12/19/CMAYPSDLTZGAVMRDLCD3PEWNQQ/"
+  },
+  "chosun_18": {
+   "outlet": "조선일보",
+   "title": "“저 좌파지만, 대법원장 탄핵은 아니라고 생각”... 새벽을 깨운 고대생의 외침",
+   "date": "2026-12-18",
+   "url": "https://www.chosun.com/national/national_general/2026/12/18/HQ2E4RHYSBDTZAWTLDL43NNMII/"
+  },
+  "chosun_26": {
+   "outlet": "조선일보(네이버)",
+   "title": "몰려나온 26학번 새내기들 “더 나은 세상을 위해, 다양한 얘기 들으려 참석했어요”",
+   "date": "2026-12-19",
+   "url": "https://n.news.naver.com/article/newspaper/023/0004016318"
+  },
+  "kmib_guard": {
+   "outlet": "국민일보",
+   "title": "“좌파는 매도, 우파는 이용할 것” 그래도 광장 지킨 고대생들",
+   "date": "2026-12-18",
+   "url": "https://www.kmib.co.kr/article/20261218500336"
+  },
+  "maeil_m_series": {
+   "outlet": "매일신문 뉴스M",
+   "title": "[고려대학교 학생총회 연설] 개별 현장 연설 영상 시리즈 (출처: KUTV)",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/channel/UCcF2D1ZILOzD0l3LCgPaZmw"
+  },
+  "chosun_sangjun_v": {
+   "outlet": "조선일보(영상)",
+   "title": "[고려대 학생총회] \"우리가 규탄해야 할 건 헌법기관의 제도적 자제 상실 그리고 정치문화입니다\"",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=hTMijN5P8KM"
+  },
+  "chosun_minseo_v": {
+   "outlet": "조선일보(영상)",
+   "title": "[고려대 학생총회] \"살면서 저보다 좌파적인 사람 못 봤습니다. 그런데 대법원장 탄핵은 아닙니다\"",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=mit56sjWdMw"
+  },
+  "seoul_after_v": {
+   "outlet": "서울신문(영상)",
+   "title": "\"좌파든 우파든...\" 고려대 학생이 전한 '조희대 탄핵 규탄' 학생총회 후일담",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=knEfwn_oDic"
+  },
+  "newspim_chair_v": {
+   "outlet": "뉴스핌TV(영상)",
+   "title": "[스팟Live] 기말고사·한파 속 정족수 미달에 학생총회 의장의 절절한 '호소'",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=XgP8sDedhxo"
+  },
+  "fp_kmib_20261219": {
+   "outlet": "국민일보",
+   "title": "고대생 “曺 탄핵 규탄”⋯ 대학가 공동행동 확산",
+   "date": "2026-12-19",
+   "url": "https://www.kmib.co.kr/article/20261218500517"
+  },
+  "fp_donga_20261219": {
+   "outlet": "동아일보",
+   "title": "새벽 광장 지킨 고대생 2000여명 “曺탄핵 규탄”",
+   "date": "2026-12-19",
+   "url": "https://www.donga.com/news/Society/article/all/20261219/135229048/2"
+  },
+  "fp_chosun_20261219": {
+   "outlet": "조선일보",
+   "title": "핫팩 쥐고 광장 지킨 고대 학생들… 찬반 의견에 똑같이 박수 보냈다",
+   "date": "2026-12-19",
+   "url": "https://www.chosun.com/national/national_general/2026/12/19/CMAYPSDLTZGAVMRDLCD3PEWNQQ/"
+  },
+  "fp_joongang_sunday_20261219": {
+   "outlet": "중앙SUNDAY",
+   "title": "대학가 흔든 고려대발 ‘규탄’",
+   "date": "2026-12-19",
+   "url": "https://www.joongang.co.kr/article/25488977"
+  },
+  "fp_hankookilbo_20261219": {
+   "outlet": "한국일보",
+   "title": "민심 거스른 인사 독주·사법수장 탄핵의 대가... 민주 32%, 국힘 33%",
+   "date": "2026-12-19",
+   "url": "https://www.hankookilbo.com/news/article/A2026121815150003900"
+  },
+  "fp_hankookilbo_ku_20261219": {
+   "outlet": "한국일보",
+   "title": "고대생 2000명 새벽 결의에 대학가 움직인다… '조희대 탄핵 규탄' 확산 조짐",
+   "date": "2026-12-19",
+   "url": "https://www.hankookilbo.com/news/article/A2026121809310001281"
+  },
+  "fp_yna_top_20261219": {
+   "outlet": "연합뉴스",
+   "title": "[전국 주요 신문 톱뉴스](19일 조간)",
+   "date": "2026-12-19",
+   "url": "https://www.yna.co.kr/view/AKR20261219025800011"
   },
   "kutv_asr_audit": {
-    "title": "KUTV 생중계 YouTube 한국어 자동 생성 자막 전수 분석 (19구간)",
-    "org": "고려대학교 교육TV방송국 KUTV (자동자막 참고)",
-    "date": "2026-12-19",
-    "url": "https://www.youtube.com/watch?v=y66tYxay3q0",
-    "note": "3,430 세그먼트(00:11:06–09:05:59) 전수 열람. 자동자막은 원본 음성 대조 대기 상태이며 직접 인용으로 승격하지 않음."
+   "outlet": "고려대학교 교육TV방송국 KUTV",
+   "title": "[KUTV LIVE] 2026 고려대학교 학생총회 — 생중계 화면·자막 대조(발언 구간 확인용)",
+   "date": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=y66tYxay3q0"
+  },
+  "seoul_chair_v": {
+   "outlet": "서울신문",
+   "title": "유튜브 보도 영상(학생총회 의장)",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=spILGYn5Byg"
+  },
+  "tvchosun_chair_iv": {
+   "outlet": "TV조선",
+   "title": "고려대 총학생회 비대위원장 [인터뷰] [뉴스9]",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=rtrvQ1HcdnY"
+  },
+  "donga_9hr_135218779": {
+   "outlet": "동아일보",
+   "title": "겨울밤 추위 속 9시간 밤샘 총회",
+   "date": "2026-12-18",
+   "url": "https://www.donga.com/news/article/all/20261218/135218779/1"
   }
+ },
+ "donga_9hr_135218779": {
+  "title": "“나는 좌파지만 曺탄핵 반대” 겨울밤 추위속 9시간 밤샘 총회",
+  "org": "동아일보",
+  "date": "2026-12-18",
+  "url": "https://www.donga.com/news/article/all/20261218/135218779/1",
+  "note": "고유 총회 발언자 학번(산업경영공학부 22학번 등) 교차 확인 및 102명 보도 출처"
+ },
+ "seoul_chair_v": {
+  "title": "\"내일 1교시 시험인데 나왔습니다\" 고려대 의장의 한마디",
+  "org": "서울신문",
+  "date": "2026-12-18",
+  "url": "https://www.youtube.com/watch?v=spILGYn5Byg",
+  "note": "19:30 기준 707명 성원 보고 및 연서명 소집 호소 개별 클립"
+ },
+ "tvchosun_chair_iv": {
+  "title": "고려대 총학생회 비대위원장 [인터뷰] [뉴스9]",
+  "org": "뉴스TVCHOSUN",
+  "date": "2026-12-18",
+  "url": "https://www.youtube.com/watch?v=rtrvQ1HcdnY",
+  "note": "학생총회 종료 후 스튜디오 인터뷰 (총회 현장 발언과 별도 분류)"
+ },
+ "hankyung_seungeon_v": {
+  "title": "\"멈춘 자유를 다시 굴리자\" 고려대 탄핵 규탄 총회",
+  "org": "한국경제신문",
+  "date": "2026-12-18",
+  "url": "https://www.youtube.com/watch?v=E_xxJgo1LVg",
+  "note": "지구환경과학과 25학번 발언 관련 쇼츠 영상"
+ },
+ "tvchosun_minseo_v": {
+  "title": "[시사팩트 오늘] 고대생 \"저 좌파인데, 탄핵은 아니라고 생각\"",
+  "org": "뉴스TVCHOSUN",
+  "date": "2026-12-18",
+  "url": "https://www.youtube.com/watch?v=_Z8Rp7iuTtU",
+  "note": "경제학과 25학번 자유발언/찬성토론 관련 보도"
+ },
+ "kutv_asr_audit": {
+  "title": "KUTV 생중계 YouTube 한국어 자동 생성 자막 전수 분석 (19구간)",
+  "org": "고려대학교 교육TV방송국 KUTV (자동자막 참고)",
+  "date": "2026-12-19",
+  "url": "https://www.youtube.com/watch?v=y66tYxay3q0",
+  "note": "3,430 세그먼트(00:11:06–09:05:59) 전수 열람. 자동자막은 원본 음성 대조 대기 상태이며 직접 인용으로 승격하지 않음."
+ }
 }

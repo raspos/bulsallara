@@ -1,0 +1,2197 @@
+{
+  "asOf": "2026-12-19",
+  "videoId": "y66tYxay3q0",
+  "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV",
+  "mosaicSprite": {
+    "src": "assets/images/voices/mosaic-sprite.webp",
+    "cols": 14,
+    "rows": 7,
+    "tileW": 160,
+    "tileH": 90
+  },
+  "voices": [
+    {
+      "id": "v-jhkim",
+      "speechSeq": 1,
+      "extractSec": 9490,
+      "extractHMS": "02:38:10",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 81.96,
+      "sha256": "892aa98ce51a2f19",
+      "captionMasked": false,
+      "sprite": 0,
+      "paths": {
+        "lg": "assets/images/voices/001.webp",
+        "s": "assets/images/voices/s/001.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=9490s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-minseo",
+      "speechSeq": 2,
+      "extractSec": 24722,
+      "extractHMS": "06:52:02",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 82.6,
+      "sha256": "6350a171d5b6012f",
+      "captionMasked": false,
+      "sprite": 1,
+      "paths": {
+        "lg": "assets/images/voices/002.webp",
+        "s": "assets/images/voices/s/002.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=24722s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-001",
+      "speechSeq": 3,
+      "extractSec": 9711,
+      "extractHMS": "02:41:51",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 76.57,
+      "sha256": "1ed2c2102a8b129c",
+      "captionMasked": false,
+      "sprite": 2,
+      "paths": {
+        "lg": "assets/images/voices/003.webp",
+        "s": "assets/images/voices/s/003.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=9711s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-002",
+      "speechSeq": 4,
+      "extractSec": 9883,
+      "extractHMS": "02:44:43",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 85.74,
+      "sha256": "8142833009307686",
+      "captionMasked": false,
+      "sprite": 3,
+      "paths": {
+        "lg": "assets/images/voices/004.webp",
+        "s": "assets/images/voices/s/004.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=9883s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-22",
+      "speechSeq": 5,
+      "extractSec": 10051,
+      "extractHMS": "02:47:31",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 79.02,
+      "sha256": "a7733f3690837aac",
+      "captionMasked": false,
+      "sprite": 4,
+      "paths": {
+        "lg": "assets/images/voices/005.webp",
+        "s": "assets/images/voices/s/005.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=10051s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-003",
+      "speechSeq": 6,
+      "extractSec": 10203,
+      "extractHMS": "02:50:03",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 76.65,
+      "sha256": "b1c3eb703acad53e",
+      "captionMasked": false,
+      "sprite": 5,
+      "paths": {
+        "lg": "assets/images/voices/006.webp",
+        "s": "assets/images/voices/s/006.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=10203s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-004",
+      "speechSeq": 7,
+      "extractSec": 10296,
+      "extractHMS": "02:51:36",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 79.31,
+      "sha256": "935a4786ffbdbdeb",
+      "captionMasked": false,
+      "sprite": 6,
+      "paths": {
+        "lg": "assets/images/voices/007.webp",
+        "s": "assets/images/voices/s/007.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=10296s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-005",
+      "speechSeq": 8,
+      "extractSec": 10402,
+      "extractHMS": "02:53:22",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 81.13,
+      "sha256": "99c0cb3a64ec5938",
+      "captionMasked": false,
+      "sprite": 7,
+      "paths": {
+        "lg": "assets/images/voices/008.webp",
+        "s": "assets/images/voices/s/008.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=10402s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-006",
+      "speechSeq": 9,
+      "extractSec": 10526,
+      "extractHMS": "02:55:26",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 70.99,
+      "sha256": "ac7ed7613a653f41",
+      "captionMasked": false,
+      "sprite": 8,
+      "paths": {
+        "lg": "assets/images/voices/009.webp",
+        "s": "assets/images/voices/s/009.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=10526s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-27",
+      "speechSeq": 10,
+      "extractSec": 10678,
+      "extractHMS": "02:57:58",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 75.22,
+      "sha256": "2bb949cf2d7af353",
+      "captionMasked": false,
+      "sprite": 9,
+      "paths": {
+        "lg": "assets/images/voices/010.webp",
+        "s": "assets/images/voices/s/010.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=10678s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-04",
+      "speechSeq": 11,
+      "extractSec": 10774,
+      "extractHMS": "02:59:34",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 73.33,
+      "sha256": "0c5a712cdd206bde",
+      "captionMasked": false,
+      "sprite": 10,
+      "paths": {
+        "lg": "assets/images/voices/011.webp",
+        "s": "assets/images/voices/s/011.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=10774s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-18",
+      "speechSeq": 12,
+      "extractSec": 11783,
+      "extractHMS": "03:16:23",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 51.47,
+      "sha256": "89fce49f987680d4",
+      "captionMasked": true,
+      "sprite": 11,
+      "paths": {
+        "lg": "assets/images/voices/012.webp",
+        "s": "assets/images/voices/s/012.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=11783s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-007",
+      "speechSeq": 13,
+      "extractSec": 11978,
+      "extractHMS": "03:19:38",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 76.47,
+      "sha256": "34be8bf741383b80",
+      "captionMasked": false,
+      "sprite": 12,
+      "paths": {
+        "lg": "assets/images/voices/013.webp",
+        "s": "assets/images/voices/s/013.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=11978s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-008",
+      "speechSeq": 14,
+      "extractSec": 12037,
+      "extractHMS": "03:20:37",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 86.58,
+      "sha256": "28740102bf7667b5",
+      "captionMasked": false,
+      "sprite": 13,
+      "paths": {
+        "lg": "assets/images/voices/014.webp",
+        "s": "assets/images/voices/s/014.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=12037s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-24",
+      "speechSeq": 15,
+      "extractSec": 12326,
+      "extractHMS": "03:25:26",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 82.66,
+      "sha256": "2c7c3b13963a4636",
+      "captionMasked": false,
+      "sprite": 14,
+      "paths": {
+        "lg": "assets/images/voices/015.webp",
+        "s": "assets/images/voices/s/015.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=12326s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-agenda",
+      "speechSeq": 16,
+      "extractSec": 12448,
+      "extractHMS": "03:27:28",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 78.69,
+      "sha256": "d67e34493f6a005b",
+      "captionMasked": false,
+      "sprite": 15,
+      "paths": {
+        "lg": "assets/images/voices/016.webp",
+        "s": "assets/images/voices/s/016.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=12448s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-yeseo",
+      "speechSeq": 17,
+      "extractSec": 12853,
+      "extractHMS": "03:34:13",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 50.94,
+      "sha256": "5f05a0e98adff38c",
+      "captionMasked": true,
+      "sprite": 16,
+      "paths": {
+        "lg": "assets/images/voices/017.webp",
+        "s": "assets/images/voices/s/017.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=12853s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-009",
+      "speechSeq": 18,
+      "extractSec": 12915,
+      "extractHMS": "03:35:15",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 82.55,
+      "sha256": "b429aa3383e8c6c5",
+      "captionMasked": false,
+      "sprite": 17,
+      "paths": {
+        "lg": "assets/images/voices/018.webp",
+        "s": "assets/images/voices/s/018.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=12915s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-14",
+      "speechSeq": 19,
+      "extractSec": 13047,
+      "extractHMS": "03:37:27",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 76.8,
+      "sha256": "ad56beb417662fb5",
+      "captionMasked": false,
+      "sprite": 18,
+      "paths": {
+        "lg": "assets/images/voices/019.webp",
+        "s": "assets/images/voices/s/019.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=13047s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-010",
+      "speechSeq": 20,
+      "extractSec": 13177,
+      "extractHMS": "03:39:37",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 82.71,
+      "sha256": "e4507e295fd13550",
+      "captionMasked": false,
+      "sprite": 19,
+      "paths": {
+        "lg": "assets/images/voices/020.webp",
+        "s": "assets/images/voices/s/020.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=13177s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-10",
+      "speechSeq": 21,
+      "extractSec": 13366,
+      "extractHMS": "03:42:46",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 88.98,
+      "sha256": "8d889690491db83a",
+      "captionMasked": false,
+      "sprite": 20,
+      "paths": {
+        "lg": "assets/images/voices/021.webp",
+        "s": "assets/images/voices/s/021.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=13366s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-011",
+      "speechSeq": 22,
+      "extractSec": 13521,
+      "extractHMS": "03:45:21",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 84.89,
+      "sha256": "832d32e4b0c9fee3",
+      "captionMasked": false,
+      "sprite": 21,
+      "paths": {
+        "lg": "assets/images/voices/022.webp",
+        "s": "assets/images/voices/s/022.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=13521s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-01",
+      "speechSeq": 23,
+      "extractSec": 13691,
+      "extractHMS": "03:48:11",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 92.14,
+      "sha256": "b3e8dd1e120a0f32",
+      "captionMasked": false,
+      "sprite": 22,
+      "paths": {
+        "lg": "assets/images/voices/023.webp",
+        "s": "assets/images/voices/s/023.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=13691s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-25",
+      "speechSeq": 24,
+      "extractSec": 13957,
+      "extractHMS": "03:52:37",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 84.81,
+      "sha256": "ed87a7f237fbb051",
+      "captionMasked": false,
+      "sprite": 23,
+      "paths": {
+        "lg": "assets/images/voices/024.webp",
+        "s": "assets/images/voices/s/024.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=13957s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-donghyun",
+      "speechSeq": 25,
+      "extractSec": 14144,
+      "extractHMS": "03:55:44",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 81.53,
+      "sha256": "1bdbfdb3fa638d9f",
+      "captionMasked": false,
+      "sprite": 24,
+      "paths": {
+        "lg": "assets/images/voices/025.webp",
+        "s": "assets/images/voices/s/025.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=14144s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-012",
+      "speechSeq": 26,
+      "extractSec": 14245,
+      "extractHMS": "03:57:25",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 84.32,
+      "sha256": "6ddc6c08e1973ad2",
+      "captionMasked": false,
+      "sprite": 25,
+      "paths": {
+        "lg": "assets/images/voices/026.webp",
+        "s": "assets/images/voices/s/026.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=14245s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-daehwan",
+      "speechSeq": 27,
+      "extractSec": 14427,
+      "extractHMS": "04:00:27",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 75.34,
+      "sha256": "71237c41bc9e82f3",
+      "captionMasked": false,
+      "sprite": 26,
+      "paths": {
+        "lg": "assets/images/voices/027.webp",
+        "s": "assets/images/voices/s/027.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=14427s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-013",
+      "speechSeq": 28,
+      "extractSec": 14677,
+      "extractHMS": "04:04:37",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 78.62,
+      "sha256": "70e9f8a98eab01d3",
+      "captionMasked": false,
+      "sprite": 27,
+      "paths": {
+        "lg": "assets/images/voices/028.webp",
+        "s": "assets/images/voices/s/028.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=14677s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-03",
+      "speechSeq": 29,
+      "extractSec": 14805,
+      "extractHMS": "04:06:45",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 84.28,
+      "sha256": "f84a5dd907f717a4",
+      "captionMasked": false,
+      "sprite": 28,
+      "paths": {
+        "lg": "assets/images/voices/029.webp",
+        "s": "assets/images/voices/s/029.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=14805s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-014",
+      "speechSeq": 30,
+      "extractSec": 14968,
+      "extractHMS": "04:09:28",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 82.34,
+      "sha256": "12fef4975c08324c",
+      "captionMasked": false,
+      "sprite": 29,
+      "paths": {
+        "lg": "assets/images/voices/030.webp",
+        "s": "assets/images/voices/s/030.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=14968s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-015",
+      "speechSeq": 31,
+      "extractSec": 15134,
+      "extractHMS": "04:12:14",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 88.25,
+      "sha256": "12ed3c01c2089794",
+      "captionMasked": false,
+      "sprite": 30,
+      "paths": {
+        "lg": "assets/images/voices/031.webp",
+        "s": "assets/images/voices/s/031.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=15134s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-016",
+      "speechSeq": 32,
+      "extractSec": 15202,
+      "extractHMS": "04:13:22",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 81.23,
+      "sha256": "6682841b18119d97",
+      "captionMasked": false,
+      "sprite": 31,
+      "paths": {
+        "lg": "assets/images/voices/032.webp",
+        "s": "assets/images/voices/s/032.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=15202s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-017",
+      "speechSeq": 33,
+      "extractSec": 15289,
+      "extractHMS": "04:14:49",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 82.98,
+      "sha256": "a73fe7f34c198213",
+      "captionMasked": false,
+      "sprite": 32,
+      "paths": {
+        "lg": "assets/images/voices/033.webp",
+        "s": "assets/images/voices/s/033.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=15289s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-19",
+      "speechSeq": 34,
+      "extractSec": 15385,
+      "extractHMS": "04:16:25",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 83.13,
+      "sha256": "9ffa81c42bc3a79b",
+      "captionMasked": false,
+      "sprite": 33,
+      "paths": {
+        "lg": "assets/images/voices/034.webp",
+        "s": "assets/images/voices/s/034.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=15385s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-seokhun",
+      "speechSeq": 35,
+      "extractSec": 15542,
+      "extractHMS": "04:19:02",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 88.87,
+      "sha256": "fbf9b50cfb665ee3",
+      "captionMasked": true,
+      "sprite": 34,
+      "paths": {
+        "lg": "assets/images/voices/035.webp",
+        "s": "assets/images/voices/s/035.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=15542s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-018",
+      "speechSeq": 36,
+      "extractSec": 15668,
+      "extractHMS": "04:21:08",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 87.39,
+      "sha256": "b0dd4b4dd77e5d57",
+      "captionMasked": false,
+      "sprite": 35,
+      "paths": {
+        "lg": "assets/images/voices/036.webp",
+        "s": "assets/images/voices/s/036.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=15668s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-019",
+      "speechSeq": 37,
+      "extractSec": 15776,
+      "extractHMS": "04:22:56",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 86.8,
+      "sha256": "91e782c7ef022264",
+      "captionMasked": false,
+      "sprite": 36,
+      "paths": {
+        "lg": "assets/images/voices/037.webp",
+        "s": "assets/images/voices/s/037.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=15776s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-21",
+      "speechSeq": 38,
+      "extractSec": 15993,
+      "extractHMS": "04:26:33",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 53.88,
+      "sha256": "ae708fd72d6389e4",
+      "captionMasked": false,
+      "sprite": 37,
+      "paths": {
+        "lg": "assets/images/voices/038.webp",
+        "s": "assets/images/voices/s/038.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=15993s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-chosun-chair",
+      "speechSeq": 39,
+      "extractSec": 16082,
+      "extractHMS": "04:28:02",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 89.16,
+      "sha256": "64e9a9e23dad21ef",
+      "captionMasked": false,
+      "sprite": 38,
+      "paths": {
+        "lg": "assets/images/voices/039.webp",
+        "s": "assets/images/voices/s/039.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=16082s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-15",
+      "speechSeq": 40,
+      "extractSec": 16223,
+      "extractHMS": "04:30:23",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 81.37,
+      "sha256": "223077e58fa89f6a",
+      "captionMasked": false,
+      "sprite": 39,
+      "paths": {
+        "lg": "assets/images/voices/040.webp",
+        "s": "assets/images/voices/s/040.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=16223s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-020",
+      "speechSeq": 41,
+      "extractSec": 16572,
+      "extractHMS": "04:36:12",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 80.83,
+      "sha256": "f11cec683c95c87c",
+      "captionMasked": false,
+      "sprite": 40,
+      "paths": {
+        "lg": "assets/images/voices/041.webp",
+        "s": "assets/images/voices/s/041.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=16572s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-021",
+      "speechSeq": 42,
+      "extractSec": 16668,
+      "extractHMS": "04:37:48",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 82.15,
+      "sha256": "eb31345cf5a8419f",
+      "captionMasked": false,
+      "sprite": 41,
+      "paths": {
+        "lg": "assets/images/voices/042.webp",
+        "s": "assets/images/voices/s/042.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=16668s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-seungeon",
+      "speechSeq": 43,
+      "extractSec": 16817,
+      "extractHMS": "04:40:17",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 96.75,
+      "sha256": "b997f812aa882812",
+      "captionMasked": false,
+      "sprite": 42,
+      "paths": {
+        "lg": "assets/images/voices/043.webp",
+        "s": "assets/images/voices/s/043.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=16817s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-022",
+      "speechSeq": 44,
+      "extractSec": 16939,
+      "extractHMS": "04:42:19",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 94.67,
+      "sha256": "8d4b17f88afb18bc",
+      "captionMasked": false,
+      "sprite": 43,
+      "paths": {
+        "lg": "assets/images/voices/044.webp",
+        "s": "assets/images/voices/s/044.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=16939s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-seojin",
+      "speechSeq": 45,
+      "extractSec": 17121,
+      "extractHMS": "04:45:21",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 99.5,
+      "sha256": "e4646854a10f5296",
+      "captionMasked": false,
+      "sprite": 44,
+      "paths": {
+        "lg": "assets/images/voices/045.webp",
+        "s": "assets/images/voices/s/045.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=17121s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-02",
+      "speechSeq": 46,
+      "extractSec": 17282,
+      "extractHMS": "04:48:02",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 99.87,
+      "sha256": "ec05b02a92958d7c",
+      "captionMasked": false,
+      "sprite": 45,
+      "paths": {
+        "lg": "assets/images/voices/046.webp",
+        "s": "assets/images/voices/s/046.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=17282s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-023",
+      "speechSeq": 47,
+      "extractSec": 17478,
+      "extractHMS": "04:51:18",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 95.8,
+      "sha256": "8ceda269404d342c",
+      "captionMasked": false,
+      "sprite": 46,
+      "paths": {
+        "lg": "assets/images/voices/047.webp",
+        "s": "assets/images/voices/s/047.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=17478s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-minchan",
+      "speechSeq": 48,
+      "extractSec": 17594,
+      "extractHMS": "04:53:14",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 89.58,
+      "sha256": "568fa12d8c2568a1",
+      "captionMasked": true,
+      "sprite": 47,
+      "paths": {
+        "lg": "assets/images/voices/048.webp",
+        "s": "assets/images/voices/s/048.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=17594s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-024",
+      "speechSeq": 49,
+      "extractSec": 17778,
+      "extractHMS": "04:56:18",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 88.74,
+      "sha256": "7c026e560cf63cf5",
+      "captionMasked": false,
+      "sprite": 48,
+      "paths": {
+        "lg": "assets/images/voices/049.webp",
+        "s": "assets/images/voices/s/049.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=17778s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-munyoung",
+      "speechSeq": 50,
+      "extractSec": 17931,
+      "extractHMS": "04:58:51",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 93.42,
+      "sha256": "362cf597a1e08e3c",
+      "captionMasked": false,
+      "sprite": 49,
+      "paths": {
+        "lg": "assets/images/voices/050.webp",
+        "s": "assets/images/voices/s/050.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=17931s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-025",
+      "speechSeq": 51,
+      "extractSec": 18213,
+      "extractHMS": "05:03:33",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 87.6,
+      "sha256": "808a786dcb58219c",
+      "captionMasked": false,
+      "sprite": 50,
+      "paths": {
+        "lg": "assets/images/voices/051.webp",
+        "s": "assets/images/voices/s/051.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=18213s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-chanyun",
+      "speechSeq": 52,
+      "extractSec": 18491,
+      "extractHMS": "05:08:11",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 82.01,
+      "sha256": "9371b45b493aa4bc",
+      "captionMasked": false,
+      "sprite": 51,
+      "paths": {
+        "lg": "assets/images/voices/052.webp",
+        "s": "assets/images/voices/s/052.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=18491s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-13",
+      "speechSeq": 53,
+      "extractSec": 18711,
+      "extractHMS": "05:11:51",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 81.77,
+      "sha256": "4debc779631303ed",
+      "captionMasked": false,
+      "sprite": 52,
+      "paths": {
+        "lg": "assets/images/voices/053.webp",
+        "s": "assets/images/voices/s/053.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=18711s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-beomyoung",
+      "speechSeq": 54,
+      "extractSec": 18829,
+      "extractHMS": "05:13:49",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 84.58,
+      "sha256": "07878593d14dec91",
+      "captionMasked": false,
+      "sprite": 53,
+      "paths": {
+        "lg": "assets/images/voices/054.webp",
+        "s": "assets/images/voices/s/054.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=18829s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-ryu",
+      "speechSeq": 55,
+      "extractSec": 18919,
+      "extractHMS": "05:15:19",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 81.29,
+      "sha256": "2f13710fac9e8523",
+      "captionMasked": false,
+      "sprite": 54,
+      "paths": {
+        "lg": "assets/images/voices/055.webp",
+        "s": "assets/images/voices/s/055.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=18919s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-026",
+      "speechSeq": 56,
+      "extractSec": 19220,
+      "extractHMS": "05:20:20",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 84.12,
+      "sha256": "a1b35ac935e443e8",
+      "captionMasked": false,
+      "sprite": 55,
+      "paths": {
+        "lg": "assets/images/voices/056.webp",
+        "s": "assets/images/voices/s/056.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=19220s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-26",
+      "speechSeq": 57,
+      "extractSec": 19419,
+      "extractHMS": "05:23:39",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 89.78,
+      "sha256": "e2483f195c932974",
+      "captionMasked": false,
+      "sprite": 56,
+      "paths": {
+        "lg": "assets/images/voices/057.webp",
+        "s": "assets/images/voices/s/057.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=19419s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-seonggwang",
+      "speechSeq": 58,
+      "extractSec": 19656,
+      "extractHMS": "05:27:36",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 85.35,
+      "sha256": "96644cb5bba44f78",
+      "captionMasked": false,
+      "sprite": 57,
+      "paths": {
+        "lg": "assets/images/voices/058.webp",
+        "s": "assets/images/voices/s/058.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=19656s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-yuchan",
+      "speechSeq": 59,
+      "extractSec": 19852,
+      "extractHMS": "05:30:52",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 86.98,
+      "sha256": "9baa2735f0753eea",
+      "captionMasked": false,
+      "sprite": 58,
+      "paths": {
+        "lg": "assets/images/voices/059.webp",
+        "s": "assets/images/voices/s/059.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=19852s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-17",
+      "speechSeq": 60,
+      "extractSec": 19998,
+      "extractHMS": "05:33:18",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 90.44,
+      "sha256": "b26140abaa77feda",
+      "captionMasked": false,
+      "sprite": 59,
+      "paths": {
+        "lg": "assets/images/voices/060.webp",
+        "s": "assets/images/voices/s/060.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=19998s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-05",
+      "speechSeq": 61,
+      "extractSec": 20209,
+      "extractHMS": "05:36:49",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 85.25,
+      "sha256": "060c123dedf817ed",
+      "captionMasked": false,
+      "sprite": 60,
+      "paths": {
+        "lg": "assets/images/voices/061.webp",
+        "s": "assets/images/voices/s/061.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=20209s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-suwan",
+      "speechSeq": 62,
+      "extractSec": 20436,
+      "extractHMS": "05:40:36",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 87.22,
+      "sha256": "e9c1e593515c63a7",
+      "captionMasked": false,
+      "sprite": 61,
+      "paths": {
+        "lg": "assets/images/voices/062.webp",
+        "s": "assets/images/voices/s/062.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=20436s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-027",
+      "speechSeq": 63,
+      "extractSec": 20578,
+      "extractHMS": "05:42:58",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 84.78,
+      "sha256": "c4417868dd6eacd0",
+      "captionMasked": false,
+      "sprite": 62,
+      "paths": {
+        "lg": "assets/images/voices/063.webp",
+        "s": "assets/images/voices/s/063.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=20578s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-08",
+      "speechSeq": 64,
+      "extractSec": 20621,
+      "extractHMS": "05:43:41",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 80.41,
+      "sha256": "64184a867c4387b8",
+      "captionMasked": false,
+      "sprite": 63,
+      "paths": {
+        "lg": "assets/images/voices/064.webp",
+        "s": "assets/images/voices/s/064.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=20621s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-09",
+      "speechSeq": 65,
+      "extractSec": 20724,
+      "extractHMS": "05:45:24",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 82.64,
+      "sha256": "a37966aaf2b77c93",
+      "captionMasked": false,
+      "sprite": 64,
+      "paths": {
+        "lg": "assets/images/voices/065.webp",
+        "s": "assets/images/voices/s/065.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=20724s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-028",
+      "speechSeq": 66,
+      "extractSec": 21005,
+      "extractHMS": "05:50:05",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 85.37,
+      "sha256": "57ff3519dcb7adbf",
+      "captionMasked": false,
+      "sprite": 65,
+      "paths": {
+        "lg": "assets/images/voices/066.webp",
+        "s": "assets/images/voices/s/066.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=21005s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-029",
+      "speechSeq": 67,
+      "extractSec": 21051,
+      "extractHMS": "05:50:51",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 86.93,
+      "sha256": "ec7065f15d118617",
+      "captionMasked": false,
+      "sprite": 66,
+      "paths": {
+        "lg": "assets/images/voices/067.webp",
+        "s": "assets/images/voices/s/067.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=21051s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-030",
+      "speechSeq": 68,
+      "extractSec": 21187,
+      "extractHMS": "05:53:07",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 87.59,
+      "sha256": "3c4dbe38e26bd7c8",
+      "captionMasked": false,
+      "sprite": 67,
+      "paths": {
+        "lg": "assets/images/voices/068.webp",
+        "s": "assets/images/voices/s/068.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=21187s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-031",
+      "speechSeq": 69,
+      "extractSec": 21307,
+      "extractHMS": "05:55:07",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 85.99,
+      "sha256": "d413b90b4ccf86e9",
+      "captionMasked": false,
+      "sprite": 68,
+      "paths": {
+        "lg": "assets/images/voices/069.webp",
+        "s": "assets/images/voices/s/069.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=21307s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-032",
+      "speechSeq": 70,
+      "extractSec": 21400,
+      "extractHMS": "05:56:40",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 90.65,
+      "sha256": "03d70c2575b88d61",
+      "captionMasked": false,
+      "sprite": 69,
+      "paths": {
+        "lg": "assets/images/voices/070.webp",
+        "s": "assets/images/voices/s/070.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=21400s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-20",
+      "speechSeq": 71,
+      "extractSec": 21561,
+      "extractHMS": "05:59:21",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 88.3,
+      "sha256": "b6a7492946a6f9f7",
+      "captionMasked": false,
+      "sprite": 70,
+      "paths": {
+        "lg": "assets/images/voices/071.webp",
+        "s": "assets/images/voices/s/071.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=21561s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-033",
+      "speechSeq": 72,
+      "extractSec": 21763,
+      "extractHMS": "06:02:43",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 82.59,
+      "sha256": "31f98ff0c8624355",
+      "captionMasked": false,
+      "sprite": 71,
+      "paths": {
+        "lg": "assets/images/voices/072.webp",
+        "s": "assets/images/voices/s/072.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=21763s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-06",
+      "speechSeq": 73,
+      "extractSec": 21869,
+      "extractHMS": "06:04:29",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 78.16,
+      "sha256": "47548e70b755c0b6",
+      "captionMasked": false,
+      "sprite": 72,
+      "paths": {
+        "lg": "assets/images/voices/073.webp",
+        "s": "assets/images/voices/s/073.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=21869s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-12",
+      "speechSeq": 74,
+      "extractSec": 21960,
+      "extractHMS": "06:06:00",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 86.73,
+      "sha256": "7cfb4466c0f7e797",
+      "captionMasked": false,
+      "sprite": 73,
+      "paths": {
+        "lg": "assets/images/voices/074.webp",
+        "s": "assets/images/voices/s/074.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=21960s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-034",
+      "speechSeq": 75,
+      "extractSec": 22049,
+      "extractHMS": "06:07:29",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 91.54,
+      "sha256": "bbecb2f02c954be0",
+      "captionMasked": false,
+      "sprite": 74,
+      "paths": {
+        "lg": "assets/images/voices/075.webp",
+        "s": "assets/images/voices/s/075.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=22049s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-035",
+      "speechSeq": 76,
+      "extractSec": 22168,
+      "extractHMS": "06:09:28",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 94.76,
+      "sha256": "152021335db07302",
+      "captionMasked": false,
+      "sprite": 75,
+      "paths": {
+        "lg": "assets/images/voices/076.webp",
+        "s": "assets/images/voices/s/076.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=22168s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-036",
+      "speechSeq": 77,
+      "extractSec": 22237,
+      "extractHMS": "06:10:37",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 90.85,
+      "sha256": "5a850c67a0c3582a",
+      "captionMasked": false,
+      "sprite": 76,
+      "paths": {
+        "lg": "assets/images/voices/077.webp",
+        "s": "assets/images/voices/s/077.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=22237s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-037",
+      "speechSeq": 78,
+      "extractSec": 22334,
+      "extractHMS": "06:12:14",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 87.23,
+      "sha256": "97fdfc3229cbaec6",
+      "captionMasked": false,
+      "sprite": 77,
+      "paths": {
+        "lg": "assets/images/voices/078.webp",
+        "s": "assets/images/voices/s/078.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=22334s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-23",
+      "speechSeq": 79,
+      "extractSec": 22531,
+      "extractHMS": "06:15:31",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 95.38,
+      "sha256": "d5d824aedec48f5e",
+      "captionMasked": false,
+      "sprite": 78,
+      "paths": {
+        "lg": "assets/images/voices/079.webp",
+        "s": "assets/images/voices/s/079.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=22531s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-038",
+      "speechSeq": 80,
+      "extractSec": 22713,
+      "extractHMS": "06:18:33",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 97.44,
+      "sha256": "bd7f1f94132f5293",
+      "captionMasked": false,
+      "sprite": 79,
+      "paths": {
+        "lg": "assets/images/voices/080.webp",
+        "s": "assets/images/voices/s/080.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=22713s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-039",
+      "speechSeq": 81,
+      "extractSec": 22804,
+      "extractHMS": "06:20:04",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 89.43,
+      "sha256": "365cd6329fc05c1b",
+      "captionMasked": false,
+      "sprite": 80,
+      "paths": {
+        "lg": "assets/images/voices/081.webp",
+        "s": "assets/images/voices/s/081.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=22804s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-040",
+      "speechSeq": 82,
+      "extractSec": 22830,
+      "extractHMS": "06:20:30",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 91.13,
+      "sha256": "d1884beefe0c6bbc",
+      "captionMasked": false,
+      "sprite": 81,
+      "paths": {
+        "lg": "assets/images/voices/082.webp",
+        "s": "assets/images/voices/s/082.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=22830s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-11",
+      "speechSeq": 83,
+      "extractSec": 22927,
+      "extractHMS": "06:22:07",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 97.5,
+      "sha256": "bbec3fe6438d6395",
+      "captionMasked": false,
+      "sprite": 82,
+      "paths": {
+        "lg": "assets/images/voices/083.webp",
+        "s": "assets/images/voices/s/083.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=22927s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-041",
+      "speechSeq": 84,
+      "extractSec": 22990,
+      "extractHMS": "06:23:10",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 93.43,
+      "sha256": "fac3592f3cc11d38",
+      "captionMasked": false,
+      "sprite": 83,
+      "paths": {
+        "lg": "assets/images/voices/084.webp",
+        "s": "assets/images/voices/s/084.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=22990s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-07",
+      "speechSeq": 85,
+      "extractSec": 23066,
+      "extractHMS": "06:24:26",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 94.25,
+      "sha256": "8fec0bb73a9a16a9",
+      "captionMasked": false,
+      "sprite": 84,
+      "paths": {
+        "lg": "assets/images/voices/085.webp",
+        "s": "assets/images/voices/s/085.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=23066s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-clip-16",
+      "speechSeq": 86,
+      "extractSec": 23202,
+      "extractHMS": "06:26:42",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 89.59,
+      "sha256": "35646b88b78e7989",
+      "captionMasked": false,
+      "sprite": 85,
+      "paths": {
+        "lg": "assets/images/voices/086.webp",
+        "s": "assets/images/voices/s/086.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=23202s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-chair",
+      "speechSeq": 87,
+      "extractSec": 23721,
+      "extractHMS": "06:35:21",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 81.83,
+      "sha256": "8e799ef85a73ed3f",
+      "captionMasked": false,
+      "sprite": 86,
+      "paths": {
+        "lg": "assets/images/voices/087.webp",
+        "s": "assets/images/voices/s/087.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=23721s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-jhpark",
+      "speechSeq": 88,
+      "extractSec": 24960,
+      "extractHMS": "06:56:00",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 82.56,
+      "sha256": "30998738883dba31",
+      "captionMasked": false,
+      "sprite": 87,
+      "paths": {
+        "lg": "assets/images/voices/088.webp",
+        "s": "assets/images/voices/s/088.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=24960s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-con2",
+      "speechSeq": 89,
+      "extractSec": 25533,
+      "extractHMS": "07:05:33",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 87.42,
+      "sha256": "1c1b14a7ad8301eb",
+      "captionMasked": false,
+      "sprite": 88,
+      "paths": {
+        "lg": "assets/images/voices/089.webp",
+        "s": "assets/images/voices/s/089.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=25533s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-sangjun",
+      "speechSeq": 90,
+      "extractSec": 25916,
+      "extractHMS": "07:11:56",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 42.83,
+      "sha256": "035fbfab6499e3e2",
+      "captionMasked": true,
+      "sprite": 89,
+      "paths": {
+        "lg": "assets/images/voices/090.webp",
+        "s": "assets/images/voices/s/090.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=25916s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-wooseok",
+      "speechSeq": 91,
+      "extractSec": 26186,
+      "extractHMS": "07:16:26",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 78.62,
+      "sha256": "d21f72c973e1d521",
+      "captionMasked": false,
+      "sprite": 90,
+      "paths": {
+        "lg": "assets/images/voices/091.webp",
+        "s": "assets/images/voices/s/091.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=26186s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-closure",
+      "speechSeq": 92,
+      "extractSec": 26831,
+      "extractHMS": "07:27:11",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 82.99,
+      "sha256": "b58cf19fac0ae8e4",
+      "captionMasked": false,
+      "sprite": 91,
+      "paths": {
+        "lg": "assets/images/voices/092.webp",
+        "s": "assets/images/voices/s/092.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=26831s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-042",
+      "speechSeq": 93,
+      "extractSec": 27186,
+      "extractHMS": "07:33:06",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 47.05,
+      "sha256": "a686eb9b26a51c5d",
+      "captionMasked": false,
+      "sprite": 92,
+      "paths": {
+        "lg": "assets/images/voices/093.webp",
+        "s": "assets/images/voices/s/093.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=27186s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-043",
+      "speechSeq": 94,
+      "extractSec": 27259,
+      "extractHMS": "07:34:19",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 44.88,
+      "sha256": "508945e31bf8ceb7",
+      "captionMasked": false,
+      "sprite": 93,
+      "paths": {
+        "lg": "assets/images/voices/094.webp",
+        "s": "assets/images/voices/s/094.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=27259s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-044",
+      "speechSeq": 95,
+      "extractSec": 27602,
+      "extractHMS": "07:40:02",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 85.48,
+      "sha256": "bf9ad01cba502182",
+      "captionMasked": false,
+      "sprite": 94,
+      "paths": {
+        "lg": "assets/images/voices/095.webp",
+        "s": "assets/images/voices/s/095.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=27602s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-minjae",
+      "speechSeq": 96,
+      "extractSec": 27966,
+      "extractHMS": "07:46:06",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 45.02,
+      "sha256": "e2aef229baa2f6b6",
+      "captionMasked": true,
+      "sprite": 95,
+      "paths": {
+        "lg": "assets/images/voices/096.webp",
+        "s": "assets/images/voices/s/096.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=27966s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-045",
+      "speechSeq": 97,
+      "extractSec": 31567,
+      "extractHMS": "08:46:07",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 45.12,
+      "sha256": "46ac88573e8dd855",
+      "captionMasked": false,
+      "sprite": 96,
+      "paths": {
+        "lg": "assets/images/voices/097.webp",
+        "s": "assets/images/voices/s/097.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=31567s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "v-kutv-046",
+      "speechSeq": 98,
+      "extractSec": 31670,
+      "extractHMS": "08:47:50",
+      "nativeWidth": 640,
+      "nativeHeight": 360,
+      "score": 42.86,
+      "sha256": "da1bdee5a7082bdb",
+      "captionMasked": false,
+      "sprite": 97,
+      "paths": {
+        "lg": "assets/images/voices/098.webp",
+        "s": "assets/images/voices/s/098.webp"
+      },
+      "w": 640,
+      "h": 360,
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=31670s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "01",
+      "slug": "convene",
+      "eventClock": "12/17 18:30경",
+      "startSec": 690,
+      "endSec": 780,
+      "title": "학생총회 소집과 첫 준비",
+      "desc": "영하권 기온과 기말고사 기간, 중앙광장에 학생들이 모이기 시작하며 방송·음향 점검과 입장이 진행됐다.",
+      "extractSec": 775,
+      "extractHMS": "00:12:55",
+      "paths": {
+        "lg": "assets/images/timeline/01.webp",
+        "s": "assets/images/timeline/s/01.webp"
+      },
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=775s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "02",
+      "slug": "early-wait",
+      "eventClock": "12/17 19:00경",
+      "startSec": 2264,
+      "endSec": 2350,
+      "title": "초반 참석 인원 부족 광장",
+      "desc": "첫 성원 안내 당시 약 510명이 모인 상태로, 정족수 2,000명에 크게 못 미친 채 대기가 이어졌다.",
+      "extractSec": 2312,
+      "extractHMS": "00:38:32",
+      "paths": {
+        "lg": "assets/images/timeline/02.webp",
+        "s": "assets/images/timeline/s/02.webp"
+      },
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=2312s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "03",
+      "slug": "open-mic-start",
+      "eventClock": "12/17 20:58경",
+      "startSec": 9310,
+      "endSec": 9490,
+      "title": "자유발언을 이어가는 학생들",
+      "desc": "대기 시간 중 오픈마이크가 열려 학번과 학과를 넘나드는 첫 학생 발언이 시작됐다.",
+      "extractSec": 9315,
+      "extractHMS": "02:35:15",
+      "paths": {
+        "lg": "assets/images/timeline/03.webp",
+        "s": "assets/images/timeline/s/03.webp"
+      },
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=9315s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "04",
+      "slug": "after-exam",
+      "eventClock": "12/17 23:00경",
+      "startSec": 16460,
+      "endSec": 16560,
+      "title": "기말고사를 마치고 합류하는 학생들",
+      "desc": "오후 11시 무렵 대형 강의 시험 종료 이후 학생들이 속속 광장으로 돌아와 자리가 채워졌다.",
+      "extractSec": 16542,
+      "extractHMS": "04:35:42",
+      "paths": {
+        "lg": "assets/images/timeline/04.webp",
+        "s": "assets/images/timeline/s/04.webp"
+      },
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=16542s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "05",
+      "slug": "support-goods",
+      "eventClock": "12/18 00:12경",
+      "startSec": 20935,
+      "endSec": 21000,
+      "title": "졸업생·익명의 간식과 핫팩 지원",
+      "desc": "선배와 후원자들의 커피·간식·핫팩 전달 안내가 이어지며 추위 속 대기를 지탱했다.",
+      "extractSec": 20940,
+      "extractHMS": "05:49:00",
+      "paths": {
+        "lg": "assets/images/timeline/05.webp",
+        "s": "assets/images/timeline/s/05.webp"
+      },
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=20940s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "06",
+      "slug": "cheering",
+      "eventClock": "12/17 19:48경",
+      "startSec": 5110,
+      "endSec": 5200,
+      "title": "학생들의 응원가와 현장 분위기",
+      "desc": "개의를 기다리는 동안 응원가와 교가가 울려 퍼지며 추위 속 연대를 다졌다.",
+      "extractSec": 5138,
+      "extractHMS": "01:25:38",
+      "paths": {
+        "lg": "assets/images/timeline/06.webp",
+        "s": "assets/images/timeline/s/06.webp"
+      },
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=5138s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "07",
+      "slug": "midnight",
+      "eventClock": "12/18 00:00경",
+      "startSec": 20129,
+      "endSec": 20200,
+      "title": "자정을 넘긴 중앙광장",
+      "desc": "자정 집계에서 1,532명을 기록하며, 막차를 포기하고 남은 학생들의 발길이 이어졌다.",
+      "extractSec": 20160,
+      "extractHMS": "05:36:00",
+      "paths": {
+        "lg": "assets/images/timeline/07.webp",
+        "s": "assets/images/timeline/s/07.webp"
+      },
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=20160s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "08",
+      "slug": "quorum-near",
+      "eventClock": "12/18 00:52경",
+      "startSec": 23290,
+      "endSec": 23460,
+      "title": "정족수 2,000명 충족 직전 정렬",
+      "desc": "오픈마이크가 마무리되고 정확한 인원 집계와 표결을 위한 착석·오와열 정돈이 진행됐다.",
+      "extractSec": 23409,
+      "extractHMS": "06:30:09",
+      "paths": {
+        "lg": "assets/images/timeline/08.webp",
+        "s": "assets/images/timeline/s/08.webp"
+      },
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=23409s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "09",
+      "slug": "opening",
+      "eventClock": "12/18 01:04",
+      "startSec": 23681,
+      "endSec": 23730,
+      "title": "2,151명 출석·공식 개의 선언",
+      "desc": "소집 약 6시간 반 만인 오전 1시 4분, 출석 2,151명으로 학생총회 성사와 개의가 선언됐다.",
+      "extractSec": 23697,
+      "extractHMS": "06:34:57",
+      "paths": {
+        "lg": "assets/images/timeline/09.webp",
+        "s": "assets/images/timeline/s/09.webp"
+      },
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=23697s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "10",
+      "slug": "debate",
+      "eventClock": "12/18 01:20경",
+      "startSec": 24711,
+      "endSec": 24925,
+      "title": "안건 발의 및 찬반 토론",
+      "desc": "대표 소집 요구인의 안건 설명과 질의응답에 이어 찬성과 반대 토론이 번갈아 진행됐다.",
+      "extractSec": 24716,
+      "extractHMS": "06:51:56",
+      "paths": {
+        "lg": "assets/images/timeline/10.webp",
+        "s": "assets/images/timeline/s/10.webp"
+      },
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=24716s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "11",
+      "slug": "voting",
+      "eventClock": "12/18 02:46경",
+      "startSec": 29470,
+      "endSec": 29720,
+      "title": "제1안건 거수 표결 진행",
+      "desc": "찬반 토론 종결 후 참석자들이 피켓을 들어 거수 표결에 참여하고 집행부가 집계했다.",
+      "extractSec": 29509,
+      "extractHMS": "08:11:49",
+      "paths": {
+        "lg": "assets/images/timeline/11.webp",
+        "s": "assets/images/timeline/s/11.webp"
+      },
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=29509s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "12",
+      "slug": "result",
+      "eventClock": "12/18 02:58경",
+      "startSec": 30187,
+      "endSec": 30220,
+      "title": "제1안건 가결 결과 발표",
+      "desc": "총원 2,201명 중 찬성 2,166표, 반대 9표, 기권 26표로 규탄 결의안 가결이 발표됐다.",
+      "extractSec": 30213,
+      "extractHMS": "08:23:33",
+      "paths": {
+        "lg": "assets/images/timeline/12.webp",
+        "s": "assets/images/timeline/s/12.webp"
+      },
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=30213s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    },
+    {
+      "id": "13",
+      "slug": "closing",
+      "eventClock": "12/18 03:36경",
+      "startSec": 32466,
+      "endSec": 32585,
+      "title": "학생총회 종료와 현장 정리",
+      "desc": "제2안건까지 가결(2,009:3:22)된 뒤 산회 선언과 함께 학생들이 자발적으로 뒷정리에 나섰다.",
+      "extractSec": 32564,
+      "extractHMS": "09:02:44",
+      "paths": {
+        "lg": "assets/images/timeline/13.webp",
+        "s": "assets/images/timeline/s/13.webp"
+      },
+      "kutvUrlAtFrame": "https://www.youtube.com/watch?v=y66tYxay3q0&t=32564s",
+      "credit": "영상·사진 출처 | 고려대학교 교육TV방송국 KUTV"
+    }
+  ]
+}

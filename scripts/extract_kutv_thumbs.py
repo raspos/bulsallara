@@ -292,6 +292,11 @@ def evaluate_image(path: Path) -> dict:
     small = np.asarray(im.resize((32, 18), Image.Resampling.BILINEAR).convert("L"), dtype=np.float32)
 
     total = round(100.0 * (0.34 * sharp_score + 0.22 * exp_score + 0.18 * con_score + 0.26 * subj_score), 2)
+    # 이름 자막(하단 붉은 상자)이 있으면 크게 감점: 실명 비공개 원칙상 자막 없는 장면 우선
+    ai = arr.astype(np.int16); lb = ai[int(h*.70):int(h*.88), int(w*.33):int(w*.67)]
+    caption = float(((lb[...,0] > 140) & (lb[...,1] < 90) & (lb[...,2] < 110) & (lb[...,0] - lb[...,1] > 70)).mean())
+    if caption >= 0.01:
+        total = round(total - 40.0, 2)
     return {
         "file": str(path),
         "name": path.name,
@@ -302,6 +307,7 @@ def evaluate_image(path: Path) -> dict:
         "lumaStd": round(std_l, 1),
         "skinRatio": round(skin_ratio, 4),
         "score": total,
+        "caption": round(caption, 3),
         "_small": small,
     }
 
@@ -413,7 +419,7 @@ def mode_score(only_id: Optional[str]):
                 x = 220 + ci * (tw + 10)
                 im = Image.open(cand["file"]).convert("RGB").resize((tw, th), Image.Resampling.LANCZOS)
                 sheet.paste(im, (x, y))
-                dr.text((x + 2, y + th + 3), f"{ci+1}. {cand['extractHMS']}  점수 {cand['score']}", fill=(215, 210, 200), font=f_sub)
+                dr.text((x + 2, y + th + 3), f"{ci+1}. {cand['extractHMS']}  점수 {cand['score']}" + ("  [자막]" if cand.get("caption", 0) >= 0.01 else ""), fill=(215, 210, 200), font=f_sub)
         sp_path = SHEET_DIR / f"candidates_page_{pi//per_page + 1:02d}.png"
         sheet.save(sp_path)
     print(f"[SHEETS] {(len(items) + per_page - 1)//per_page}장 생성 -> {SHEET_DIR}")
@@ -470,6 +476,13 @@ def save_webp_sizes(im: Image.Image, p_lg: Path, p_m: Optional[Path] = None, p_s
         out.save(dest, "WEBP", quality=q, method=6)
 
 
+def mask_name_caption(im: Image.Image) -> Image.Image:
+    """이름 자막 칸만 단색으로 덮는다(실명 비공개). 워터마크·화면비는 그대로."""
+    im = im.copy(); w, h = im.size
+    ImageDraw.Draw(im).rounded_rectangle([int(w * .30), int(h * .695), int(w * .70), int(h * .935)], radius=6, fill=(24, 14, 15))
+    return im
+
+
 def mode_finalize(auto_select: bool = False):
     if not SCORED_PATH.exists():
         raise SystemExit("scored_candidates.json이 없습니다. 먼저 --mode score를 실행하세요.")
@@ -501,7 +514,11 @@ def mode_finalize(auto_select: bool = False):
         cand = next((c for c in info.get("candidates", []) if c["name"] == pick_name), None)
         if not cand:
             continue
-        im = gentle_documentary_enhance(Image.open(cand["file"]).convert("RGB"))
+        src = Image.open(cand["file"]).convert("RGB")
+        masked = vid in selected.get("masked", [])
+        if masked:
+            src = mask_name_caption(src)
+        im = gentle_documentary_enhance(src)
         f_lg = OUT_VOICES / f"{seq:03d}.webp"
         f_m = OUT_VOICES_M / f"{seq:03d}.webp"
         f_s = OUT_VOICES_S / f"{seq:03d}.webp"
@@ -520,6 +537,8 @@ def mode_finalize(auto_select: bool = False):
             "nativeHeight": cand["h"],
             "score": cand["score"],
             "sha256": sha,
+            "captionMasked": masked,
+            "sprite": len(mosaic_imgs) - 1,
             "paths": {
                 "lg": f"assets/images/voices/{seq:03d}.webp",
                 "s": f"assets/images/voices/s/{seq:03d}.webp",
@@ -537,6 +556,9 @@ def mode_finalize(auto_select: bool = False):
         info = scored.get("timeline", {}).get(tid, {})
         pick_name = selected.get("timeline", {}).get(tid)
         cand = next((c for c in info.get("candidates", []) if c["name"] == pick_name), None)
+        if not cand and pick_name and (TL_CAND_DIR / tid / pick_name).exists():
+            m = re.search(r"_(\d+)s\.jpg$", pick_name); sec = int(m.group(1))
+            cand = {"file": str(TL_CAND_DIR / tid / pick_name), "extractSec": sec, "extractHMS": fmt_hms(sec)}
         if not cand:
             continue
         im = gentle_documentary_enhance(Image.open(cand["file"]).convert("RGB"))
@@ -576,8 +598,15 @@ def mode_finalize(auto_select: bool = False):
             og.paste(thumb.resize((tw, th), Image.Resampling.LANCZOS), (c * tw, r * th))
         og.save(OUT_VOICES / "mosaic-og.jpg", "JPEG", quality=88)
 
+        # 모자이크 스프라이트(14열×7행, 타일 160×90): 페이지가 한 장만 내려받게
+        sp_img = Image.new("RGB", (14 * 160, 7 * 90), (20, 12, 14))
+        for i, (_, _, thumb) in enumerate(mosaic_imgs[:98]):
+            r, c = divmod(i, 14)
+            sp_img.paste(thumb, (c * 160, r * 90))
+        sp_img.save(OUT_VOICES / "mosaic-sprite.webp", "WEBP", quality=82, method=6)
+
     MANIFEST_PATH.write_text(
-        json.dumps({"asOf": "2026-12-19", "videoId": KUTV_VIDEO_ID, "credit": KUTV_CREDIT, "voices": manifest_items, "timeline": tl_manifest}, ensure_ascii=False, indent=2),
+        json.dumps({"asOf": "2026-12-19", "videoId": KUTV_VIDEO_ID, "credit": KUTV_CREDIT, "mosaicSprite": {"src": "assets/images/voices/mosaic-sprite.webp", "cols": 14, "rows": 7, "tileW": 160, "tileH": 90}, "voices": manifest_items, "timeline": tl_manifest}, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
     print(f"[FINALIZE] 완료: voices={len(manifest_items)}, timeline={len(tl_manifest)}, manifest={MANIFEST_PATH}")

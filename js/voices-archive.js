@@ -549,18 +549,18 @@
     // Folded unverified backlog
     if ($("#vUnverified") && UV) {
       $("#vUnverified").innerHTML = `<details class="fold" style="margin-top:26px">
-        <summary>미확인 자료 및 중복 점검 목록 (남은 발언자 약 ${UV.summary.remainingSpeakersEstimate}명 · 음성 대조 대기)</summary>
+        <summary>미확인 자료 및 중복 점검 목록 (남은 발언자 약 ${((UV.summary || {}).remainingSpeakersEstimate ?? "?")}명 · 음성 대조 대기)</summary>
         <div class="fold-body">
           <p><b>중복 점검 완료</b></p>
-          <ul class="v-unver-list">${UV.dedupAudit.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
-          <p><b>개별 발언자 썸네일 미확보 → 텍스트 표지 적용 (${UV.missingThumbnails.length}건)</b></p>
-          <ul class="v-unver-list">${UV.missingThumbnails.map((x) => `<li><b>${esc(x.label)}</b> — ${esc(x.status)}</li>`).join("")}</ul>
-          <p><b>학과·학번 및 음성 전문 대조 대기 (${UV.pendingDeptAndTranscript.length}건)</b></p>
-          <ul class="v-unver-list">${UV.pendingDeptAndTranscript.map((x) => `<li><a href="voices/${esc(x.id)}.html">${esc(x.headline)}</a> <span class="muted">(${esc(x.videoId)})</span></li>`).join("")}</ul>
-          <p><b>영상 위치 확인 중 (${UV.pendingVideo.length}건)</b></p>
-          <ul class="v-unver-list">${UV.pendingVideo.map((x) => `<li><b>${esc(x.dept)}</b> — ${esc(x.needs)}</li>`).join("")}</ul>
+          <ul class="v-unver-list">${(UV.dedupAudit || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+          <p><b>개별 발언자 썸네일 미확보 → 텍스트 표지 적용 (${(UV.missingThumbnails || []).length}건)</b></p>
+          <ul class="v-unver-list">${(UV.missingThumbnails || []).map((x) => `<li><b>${esc(x.label)}</b> — ${esc(x.status)}</li>`).join("")}</ul>
+          <p><b>학과·학번 및 음성 전문 대조 대기 (${(UV.pendingDeptAndTranscript || []).length}건)</b></p>
+          <ul class="v-unver-list">${(UV.pendingDeptAndTranscript || []).map((x) => `<li><a href="voices/${esc(x.id)}.html">${esc(x.headline)}</a> <span class="muted">(${esc(x.videoId)})</span></li>`).join("")}</ul>
+          <p><b>영상 위치 확인 중 (${(UV.pendingVideo || []).length}건)</b></p>
+          <ul class="v-unver-list">${(UV.pendingVideo || []).map((x) => `<li><b>${esc(x.dept)}</b> — ${esc(x.needs)}</li>`).join("")}</ul>
           <p><b>SNS 추가 탐색 과제</b></p>
-          <ul class="v-unver-list">${UV.pendingSocialSearch.map((x) => `<li><b>${esc(x.platform)}</b> — ${esc(x.status)}</li>`).join("")}</ul>
+          <ul class="v-unver-list">${(UV.pendingSocialSearch || []).map((x) => `<li><b>${esc(x.platform)}</b> — ${esc(x.status)}</li>`).join("")}</ul>
         </div>
       </details>`;
     }

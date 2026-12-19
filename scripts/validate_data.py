@@ -180,7 +180,7 @@ if v102:
             if tf == "y66tYxay3q0":
                 err(f"voices102: {vid_id} uses prohibited y66tYxay3q0 common thumbnail")
                 bad_thumb += 1
-            if not tf and v["kutv"].get("thumb") != "none":
+            if not tf and v["kutv"].get("thumb") != "none" and not v.get("kthumb"):
                 err(f"voices102: {vid_id} KUTV entry missing thumbFrom or thumb='none'")
                 bad_thumb += 1
             if tf:
