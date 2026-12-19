@@ -90,9 +90,30 @@
     let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { layout(); draw(done ? 2 : 0); }, 150); }, { passive: true });
   }
 
+  // 숫자 카운트업: 화면에 들어오면 0에서 올라가 원래 표기(쉼표·소수점 그대로)에서 멈춘다
+  function countUp() {
+    const els = [...document.querySelectorAll(".nums .num .v")].map((v) => {
+      const n = [...v.childNodes].find((x) => x.nodeType === 3 && x.textContent.trim());
+      if (!n || !/^[\d,]+(\.\d+)?$/.test(n.textContent.trim())) return null;
+      const orig = n.textContent, s = orig.trim(), dec = (s.split(".")[1] || "").length, target = parseFloat(s.replace(/,/g, ""));
+      const fmt = (x) => x.toLocaleString("ko-KR", { minimumFractionDigits: dec, maximumFractionDigits: dec });
+      n.textContent = fmt(0);
+      return { v, n, orig, target, fmt };
+    }).filter(Boolean);
+    const o = new IntersectionObserver((es) => es.forEach((e) => {
+      if (!e.isIntersecting) return; o.unobserve(e.target);
+      const it = els.find((x) => x.v === e.target), t0 = performance.now(), dur = 1600;
+      const f = (now) => { const k = Math.min(1, (now - t0) / dur), ease = 1 - Math.pow(1 - k, 3);
+        if (k < 1) { it.n.textContent = it.fmt(it.target * ease); requestAnimationFrame(f); } else it.n.textContent = it.orig; };
+      requestAnimationFrame(f);
+    }), { threshold: 0.4 });
+    els.forEach((x) => o.observe(x.v));
+  }
+
   document.addEventListener("site:ready", () => {
     gather();
     if (still) return;
+    countUp();
     reveal(".nums .num", 110);
     reveal(".vgrid .vcard", 120);
     reveal(".clips .clip, .scenes > *, .cats .cat", 100);
