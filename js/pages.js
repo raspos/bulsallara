@@ -99,7 +99,7 @@
   function voiceCard(v, opt = {}) {
     const SR = D.sources.sources;
     const who = [v.dept, v.year ? v.year + "학번" : ""].filter(Boolean).join(" ") || v.who || "";
-    const main = v.kutv ? { id: v.kutv.id, start: v.kutv.start, end: v.kutv.end, outlet: "KUTV 생중계", kutv: true, duration: v.kutv.end ? hms(v.kutv.end - v.kutv.start) : "" } : v.video || null;
+    const main = v.kutv ? { id: v.kutv.id, start: v.kutv.start, end: v.kutv.end, outlet: "KUTV 생중계", kutv: true, duration: v.kutv.end ? hms(v.kutv.end - v.kutv.start) : "", thumbFrom: v.kutv.thumbFrom, cap: v.kutv.thumbFrom ? "" : who, capSub: v.kutv.thumbFrom ? "" : "KUTV 생중계 " + hms(v.kutv.start) + "부터" } : v.video || null;
     const player = main ? frame(main) + credit(main) + (v.kutv ? `<div class="tc">생중계 ${hms(v.kutv.start)}부터${v.kutv.end ? " " + hms(v.kutv.end) + "까지" : ""}</div>` : "") : v.threads ? threadsFrame(v.threads) : "";
     const lines = (v.lines || []).map((l) => `<li><p>“${esc(l.text)}”</p><span>${esc((SR[l.src] || {}).outlet || l.src)}${l.at ? " · " + esc(l.at) : ""}</span></li>`).join("");
     const rel = (v.related || []).map((r) => `<li><a href="${esc(r.url || "https://www.youtube.com/watch?v=" + r.id + (r.start ? "&t=" + r.start + "s" : ""))}" target="_blank" rel="noopener">${esc(r.outlet)}${r.note ? " — " + esc(r.note) : ""} ↗</a>${r.edited ? '<span class="tag">편집본</span>' : ""}</li>`).join("");

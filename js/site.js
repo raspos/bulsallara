@@ -69,9 +69,10 @@
 
   // 유튜브: 누르면 불러오는 가벼운 플레이어
   function frame(v) {
-    const bg = v.thumb === "none" ? "" : `background-image:url(https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg)`;
+    const bg = v.thumb === "none" ? "" : `background-image:url(https://i.ytimg.com/vi/${esc(v.thumbFrom || v.id)}/hqdefault.jpg)`;
+    const cap = v.cap ? `<span class="cap">${esc(v.cap)}${v.capSub ? `<small>${esc(v.capSub)}</small>` : ""}</span>` : "";
     const cover = v.thumb === "none" ? `<span class="cover">${esc(v.outlet)}<br><b>${esc(v.coverText || "")}</b></span>` : "";
-    return `<div class="frame" data-yt="${esc(v.id)}" data-start="${v.start || 0}" data-end="${v.end || ""}"><button class="lite ${v.thumb === "none" ? "plain" : ""}" style="${bg}" aria-label="영상 재생">${cover}<span class="pl"></span></button></div>`;
+    return `<div class="frame" data-yt="${esc(v.id)}" data-start="${v.start || 0}" data-end="${v.end || ""}"><button class="lite ${v.thumb === "none" ? "plain" : ""}" style="${bg}" aria-label="영상 재생">${cover}<span class="pl"></span>${cap}</button></div>`;
   }
   // 스레드: 누르면 공식 임베드를 불러온다(자동으로 불러오지 않음)
   function threadsFrame(t) {

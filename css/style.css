@@ -279,7 +279,7 @@ footer ul{padding-left:1.1em}
 .era-head small{font-size:13px;font-weight:800;color:var(--muted)}
 .ev{scroll-margin-top:120px}
 .ev-fig{margin:14px 0 6px;max-width:720px}
-.ev-fig img{width:100%;height:auto;max-height:520px;object-fit:contain;background:#111;filter:grayscale(.15) contrast(1.05)}
+.ev-fig img{width:100%;height:auto;max-height:520px;object-fit:contain;background:#111}
 .ev-fig figcaption{font-size:13px;margin-top:6px;line-height:1.5}
 .ev-fig figcaption span{display:block;font-size:11px;opacity:.65}
 .ev-fig figcaption a{color:inherit}
@@ -323,3 +323,36 @@ a.lite{text-decoration:none;color:var(--ivory)}
 .field ul{list-style:none;margin:0;padding:0}
 .field li{margin:3px 0;font-size:14px}
 .field a{color:var(--crimson);font-weight:700}
+/* ---------- 절제된 모션 ---------- */
+/* 포스터: 1.2초 페이드인(인트로 화면 없음), 천 위를 천천히 지나가는 빛과 그림자 */
+.poster{overflow:hidden;isolation:isolate}
+.poster img{animation:poster-in 1.2s ease-out both}
+@keyframes poster-in{from{opacity:0}to{opacity:1}}
+.poster::before,.poster::after{content:"";position:absolute;inset:-20%;pointer-events:none;z-index:1}
+.poster::before{background:radial-gradient(40% 32% at 30% 35%,rgba(255,214,190,.16),transparent 70%);mix-blend-mode:soft-light;animation:light-drift 18s ease-in-out infinite alternate}
+.poster::after{background:repeating-linear-gradient(115deg,transparent 0 9%,rgba(20,0,4,.16) 14%,transparent 19%);mix-blend-mode:multiply;animation:fold-drift 24s ease-in-out infinite alternate;opacity:.8}
+@keyframes light-drift{from{transform:translate(-6%,-3%)}to{transform:translate(14%,8%)}}
+@keyframes fold-drift{from{transform:translateX(-4%) skewX(-2deg)}to{transform:translateX(4%) skewX(2deg)}}
+/* 등장: JS 가 html.m 을 붙였을 때만 숨긴다(스크립트가 없으면 그대로 보임) */
+.m .rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+.m .rv.in{opacity:1;transform:none}
+.m .ev.rv .ev-fig{transition:opacity 1.1s ease .15s}
+.m .ev.rv:not(.in) .ev-fig{opacity:0}
+/* 연대기 세로선이 스크롤만큼 자란다 */
+.chron.grow{border-left-color:transparent;position:relative}
+.chron.grow::before{content:"";position:absolute;left:-3px;top:0;width:3px;height:100%;background:var(--ink);transform-origin:top;transform:scaleY(var(--p,0))}
+/* 집결 시각화 */
+.gather{margin:0 0 26px}
+.gather canvas{display:block;width:100%}
+.gather figcaption{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:12px;font-size:14px;font-weight:700}
+.gather figcaption b{font-size:20px;font-weight:900}
+.gather figcaption small{opacity:.6;font-weight:500;margin-left:4px}
+.gather i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px;vertical-align:1px}
+.g-q i{background:#e0485a}.g-n i{background:#e3b35c}
+.m .gather figcaption{opacity:0;transition:opacity .8s ease}
+.m .gather.done figcaption{opacity:1}
+/* 발언 카드 표지: 학과·학번과 시작 시각 */
+.lite .cap{position:absolute;left:0;right:0;bottom:0;padding:9px 12px;background:rgba(22,6,7,.92);border-top:2px solid var(--crimson);color:var(--ivory);font-size:13px;font-weight:800;text-align:left;line-height:1.35}
+.lite .cap small{display:block;font-weight:600;opacity:.75;font-size:11px}
+@media (prefers-reduced-motion:reduce){.poster img,.poster::before,.poster::after{animation:none}}
+@media(min-width:860px){.num .v{font-size:clamp(40px,5.6vw,72px)}}
