@@ -9,7 +9,7 @@ ALLOWED_ORIGIN = "https://ku.databrew.co.kr"
 [[d1_databases]]
 binding = "DB"
 database_name = "bulsallara-board"
-database_id = "REPLACE_AFTER_D1_CREATE"
+database_id = "e416172c-6877-4e41-b7e2-d41520497b98"
 
 # 비밀 값은 파일에 적지 않는다:
 #   wrangler secret put ADMIN_TOKEN   (16자 이상 무작위 문자열)

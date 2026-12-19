@@ -4,3 +4,5 @@ node_modules/
 .dev.vars
 worker/.dev.vars
 .claude/
+worker/.admin-token.txt
+.admin-token.txt
