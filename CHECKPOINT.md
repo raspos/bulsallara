@@ -84,12 +84,12 @@
    - 해결 완료: 1986년 농구 중단 무승부(25:21 → `D`) 및 2019년 태풍 2종목 취소 종합 무효(`overallStatus: "void"`) 반영으로 원자료 자동 계산이 고려대 공식 보도(2025년 `21승 11무 20패` → 2026년 `22승 11무 20패`) 및 5개 종목 합계와 100% 일치. 2014년 사상 최초 5전 전승 정정 완료. 서울 2028 `계열적합전형`(면접 폐지 → 서류 100% 일괄선발) 정정 완료.
    - 미확인 잔여: 1965~2023 개별 경기 일자·구장, 1925~1945 보전·연전 기록, 2026 고대신문 야구·럭비 개별 `idxno`, Photo KU·SPORTS KU·고대신문 사진 직접 게재 허락(현재 원문 링크 연결만 수행).
 6. **102개의 목소리**: 남은 발언자(약 84명) 수집, 원본 음성 직접 대조, `wZUiGWFTzjY` 단서 35명 KUTV 원본 교차 검증.
-7. **2026-12-19 5개 신문 1면 재게시 허락 현황** (`data/frontpages.json`, 허락 확인 시 해당 언론사만 `permissionCleared: true`로 전환):
-   - 국민일보: 대기 (`https://www.kmib.co.kr/article/20261218500517`)
-   - 동아일보: 대기 (`https://www.donga.com/news/Society/article/all/20261219/135229048/2`)
-   - 조선일보: 대기 (`https://www.chosun.com/national/national_general/2026/12/19/CMAYPSDLTZGAVMRDLCD3PEWNQQ/`)
-   - 중앙SUNDAY: 대기 (`https://www.joongang.co.kr/article/25488977`)
-   - 한국일보: 대기 (`https://www.hankookilbo.com/news/article/A2026121815150003900`, 고대 총회 별도 기사: `A2026121809310001281`)
+7. **2026-12-19 5개 신문 1면 재게시 허락 현황** (`data/frontpages.json`, 사용자 확인 완료 `2026-12-19` → 전 5개 언론사 `permissionCleared: true`):
+   - 국민일보: 확인 완료 (`https://www.kmib.co.kr/article/20261218500517`)
+   - 동아일보: 확인 완료 (`https://www.donga.com/news/Society/article/all/20261219/135229048/2`)
+   - 조선일보: 확인 완료 (`https://www.chosun.com/national/national_general/2026/12/19/CMAYPSDLTZGAVMRDLCD3PEWNQQ/`)
+   - 중앙SUNDAY: 확인 완료 (`https://www.joongang.co.kr/article/25488977`)
+   - 한국일보: 확인 완료 (`https://www.hankookilbo.com/news/article/A2026121815150003900`, 고대 총회 별도 기사: `A2026121809310001281`)
 
 ## 6. 다음 작업
 1. 사용자 검토 후 운영 배포 승인 시 `main` 병합 및 푸시.
@@ -99,7 +99,7 @@
 ## 7. 검증 결과
 - `scripts/validate_data.py`: **0 errors, 0 warnings** (1965~2025 `21승 11무 20패`, 1965~2026 `22승 11무 20패` assert 통과).
   - 전 17개 `data/*.json` 유효 JSON 통과.
-  - `frontpages.json` 5개 언론사·이미지 실측 크기·`index.html` 순서(`homeNums < homeFrontpages < homeClips`)·`assembly.html` 포함·`permissionCleared` boolean 통과 (`cleared=0/5`).
+  - `frontpages.json` 5개 언론사·이미지 실측 크기·`index.html` 순서(`homeNums < homeFrontpages < homeClips`)·`assembly.html` 포함·`permissionCleared` boolean 통과 (`cleared=5/5`).
   - `ANAM 1905` 공개 파일 0건.
   - `css/style.css` `dc22f13` 대비 0줄 변경 확인.
   - `history.json` vs `chronicle.json` 2011/2016 일치 확인.
@@ -120,4 +120,4 @@
 ## 8. 배포 상태
 - **사용자 배포 승인 완료 (`2026-12-19`) → `feat/2.0-step1` → `main` 병합 및 `origin/main` 푸시 (GitHub Pages: `https://ku.databrew.co.kr/`)**.
 - `worker/` 및 운영 D1 미변경(게시판 읽기 전용 검수만 수행).
-- **신문 1면 재게시 허락 게이트 유지**: 5개 언론사 모두 `permissionCleared: false`이므로 공개 도메인에서는 허락 확인 전까지 지면 `<img>` 대신 제목·원문 링크 안내 카드만 표시됨.
+- **신문 1면 공개 표시 활성화 (`2026-12-19`)**: 사용자 재게시 허락 확인에 따라 5개 언론사 모두 `permissionCleared: true` (`재게시 허락 확인 완료`)로 전환해 `https://ku.databrew.co.kr/` 공개 화면에 지면 이미지 표시 반영.

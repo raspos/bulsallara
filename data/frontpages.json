@@ -27,8 +27,8 @@
       "image": "assets/frontpages/kmib-20261219.jpg",
       "width": 327,
       "height": 312,
-      "permissionCleared": false,
-      "permissionStatus": "재게시 허락 확인 대기",
+      "permissionCleared": true,
+      "permissionStatus": "재게시 허락 확인 완료",
       "sourceIds": ["fp_kmib_20261219"]
     },
     {
@@ -43,8 +43,8 @@
       "image": "assets/frontpages/donga-20261219.jpg",
       "width": 336,
       "height": 335,
-      "permissionCleared": false,
-      "permissionStatus": "재게시 허락 확인 대기",
+      "permissionCleared": true,
+      "permissionStatus": "재게시 허락 확인 완료",
       "sourceIds": ["fp_donga_20261219"]
     },
     {
@@ -59,8 +59,8 @@
       "image": "assets/frontpages/chosun-20261219.jpg",
       "width": 335,
       "height": 335,
-      "permissionCleared": false,
-      "permissionStatus": "재게시 허락 확인 대기",
+      "permissionCleared": true,
+      "permissionStatus": "재게시 허락 확인 완료",
       "sourceIds": ["fp_chosun_20261219"]
     },
     {
@@ -75,8 +75,8 @@
       "image": "assets/frontpages/joongang-sunday-20261219.jpg",
       "width": 336,
       "height": 334,
-      "permissionCleared": false,
-      "permissionStatus": "재게시 허락 확인 대기",
+      "permissionCleared": true,
+      "permissionStatus": "재게시 허락 확인 완료",
       "sourceIds": ["fp_joongang_sunday_20261219"]
     },
     {
@@ -95,8 +95,8 @@
       "image": "assets/frontpages/hankookilbo-20261219.jpg",
       "width": 314,
       "height": 312,
-      "permissionCleared": false,
-      "permissionStatus": "재게시 허락 확인 대기",
+      "permissionCleared": true,
+      "permissionStatus": "재게시 허락 확인 완료",
       "sourceIds": ["fp_hankookilbo_20261219", "fp_hankookilbo_ku_20261219"]
     }
   ]
