@@ -415,3 +415,110 @@
 @media(prefers-reduced-motion:reduce){
   .v-hero-tab,.v-toggle,.v-share-btn,.v-detail-nav a{transition:none}
 }
+
+
+/* ───────────────────────────────────────────────
+   v6 디지털 다큐멘터리 사진집 (KUTV 생중계 영상 갈무리)
+   사진 위 텍스트·그라데이션 없음 · 순번/재생시간은 HTML 배지
+   ─────────────────────────────────────────────── */
+.vk-grid{display:grid;grid-template-columns:1fr;gap:22px 14px}
+@media(min-width:380px){.vk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:768px){.vk-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 18px}}
+@media(min-width:1280px){.vk-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.vk-grid.home-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:379px){.vk-grid.home-grid{grid-template-columns:1fr}}
+@media(min-width:1020px){.vk-grid.home-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+.vk-card{display:flex;flex-direction:column;min-width:0;scroll-margin-top:90px}
+.vk-card:target .vk-photo{outline:2px solid var(--ochre);outline-offset:3px}
+
+.vk-photo{position:relative;aspect-ratio:16/9;background:#0e0506;overflow:hidden;margin:0}
+.vk-photo>button,.vk-photo>a{display:block;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer;position:relative;color:inherit}
+.vk-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.vk-photo>button:focus-visible{outline:2px solid var(--ochre);outline-offset:2px}
+.vk-seq,.vk-dur{
+  position:absolute;z-index:2;
+  font:800 11px/1 var(--f-sans);letter-spacing:.02em;
+  padding:4px 6px;background:rgba(14,5,6,.78);color:var(--ivory);
+  pointer-events:none;
+}
+.vk-seq{left:6px;top:6px}
+.vk-dur{right:6px;bottom:6px;font-variant-numeric:tabular-nums}
+.vk-pl{
+  position:absolute;z-index:2;left:50%;top:50%;width:52px;height:52px;margin:-26px 0 0 -26px;
+  border-radius:50%;background:rgba(155,27,42,.9);opacity:0;transition:opacity .18s ease;pointer-events:none;
+}
+.vk-pl::after{content:"";position:absolute;left:21px;top:16px;border-left:15px solid var(--ivory);border-top:10px solid transparent;border-bottom:10px solid transparent}
+.vk-photo>button:hover .vk-pl,.vk-photo>button:focus-visible .vk-pl{opacity:1}
+@media(hover:none){.vk-dur::before{content:"▶ ";font-size:9px}}
+.vk-photo.on{background:#000}
+.vk-photo .vk-player,.vk-photo iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vk-fallback{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:12px;text-align:center;font-size:12px;color:var(--ivory);background:#160607}
+.vk-fallback a{color:#f2b6aa;font-weight:800}
+
+.vk-credit{display:flex;justify-content:space-between;gap:6px;margin-top:5px;font-size:10.5px;line-height:1.4;color:rgba(241,235,223,.55)}
+.vk-credit a{color:inherit;white-space:nowrap}
+.vk-body{display:flex;flex-direction:column;gap:5px;padding-top:8px;min-width:0}
+.vk-who{font-size:13px;font-weight:800;color:#f2b6aa;word-break:keep-all}
+.vk-line{margin:0;font-family:var(--f-serif);font-weight:700;font-size:15px;line-height:1.5;color:var(--ivory);word-break:keep-all;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.vk-line a{text-decoration:none}
+.vk-line a:hover{text-decoration:underline}
+.vk-line.sum{font-family:var(--f-sans);font-weight:500;font-size:13.5px;color:rgba(241,235,223,.86)}
+.vk-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:2px;font-size:11px;color:rgba(241,235,223,.6)}
+.vk-meta .v-badge{font-size:10px;padding:1px 6px}
+.vk-meta .v-share-btn{margin-left:auto;padding:2px 7px;font-size:10.5px}
+@media(max-width:520px){
+  .vk-grid{gap:18px 10px}
+  .vk-line{font-size:13.5px;-webkit-line-clamp:4}
+  .vk-who{font-size:12px}
+  .vk-credit span:first-child{display:none}
+}
+
+/* 대체 표지 (실제 발언자 이미지 미확보 시 · AI/타인 사진 미사용) */
+.vk-cover{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:4px;padding:10px 12px;background:#1d0709;border:1px solid rgba(241,235,223,.12);text-align:left}
+.vk-cover b{font-family:var(--f-serif);font-size:clamp(12px,1.6vw,15px);line-height:1.4;color:rgba(241,235,223,.9);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.vk-cover small{font-size:10.5px;color:rgba(241,235,223,.55)}
+
+/* 「102개의 목소리」 사진 모자이크 */
+.vk-mosaic-wrap{margin:0 0 30px}
+.vk-mosaic-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 14px;margin-bottom:10px}
+.vk-mosaic-head h2{margin:0;font-family:var(--f-serif);font-size:clamp(20px,3vw,26px);color:var(--ivory)}
+.vk-mosaic-head p{margin:0;font-size:12px;color:rgba(241,235,223,.66)}
+.vk-mosaic{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;background:#0b0304}
+@media(min-width:600px){.vk-mosaic{grid-template-columns:repeat(10,minmax(0,1fr))}}
+@media(min-width:1000px){.vk-mosaic{grid-template-columns:repeat(14,minmax(0,1fr))}}
+.vk-tile{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#1d0709}
+.vk-tile img{display:block;width:100%;height:100%;object-fit:cover}
+.vk-tile.blank{display:flex;align-items:center;justify-content:center;font:800 10px/1 var(--f-sans);color:rgba(241,235,223,.4)}
+.vk-tile .vk-tip{display:none}
+@media(hover:hover){
+  .vk-tile .vk-tip{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:4px 5px;background:rgba(14,5,6,.86);color:var(--ivory);font-size:10px;line-height:1.3;opacity:0;transition:opacity .15s}
+  .vk-tile .vk-tip b{font-size:10px;color:#e2c07e}
+  .vk-tile:hover .vk-tip,.vk-tile:focus-visible .vk-tip{opacity:1}
+}
+.vk-tile:focus-visible{outline:2px solid var(--ochre);outline-offset:-2px}
+.vk-mosaic-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;margin-top:6px;font-size:11px;color:rgba(241,235,223,.55)}
+.vk-mosaic-foot a{color:inherit}
+
+/* 「광장의 9시간」 사진 타임라인 */
+.vk-tl-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0 22px;border-top:2px solid var(--ivory);padding-top:14px}
+.vk-tl-sum b{display:block;font-size:clamp(20px,4vw,30px);font-weight:900;color:var(--ivory);line-height:1.1;font-variant-numeric:tabular-nums}
+.vk-tl-sum span{display:block;margin-top:4px;font-size:12px;font-weight:800;color:#f2b6aa}
+.vk-tl-sum small{display:block;font-size:11px;color:rgba(241,235,223,.6);line-height:1.4}
+.vk-tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:20px}
+@media(min-width:640px){.vk-tl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){.vk-tl{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.vk-tl li{min-width:0;border-top:1px solid var(--line-inv);padding-top:10px}
+.vk-tl-clock{display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:800;color:#e2c07e;margin-bottom:6px}
+.vk-tl-clock a{color:rgba(241,235,223,.66);font-weight:600;font-variant-numeric:tabular-nums}
+.vk-tl h3{margin:8px 0 4px;font-size:15px;font-weight:800;color:var(--ivory);word-break:keep-all}
+.vk-tl p{margin:0;font-size:13px;line-height:1.55;color:rgba(241,235,223,.78);word-break:keep-all}
+
+/* 상세 페이지 구간 재생 도구 */
+.vk-tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.vk-tools a,.vk-tools button{font-size:12px;font-weight:800;padding:6px 10px;border:1px solid var(--line-inv);background:none;color:var(--ivory);text-decoration:none;cursor:pointer}
+.vk-tools a:hover,.vk-tools button:hover{border-color:#f2b6aa;color:#f2b6aa}
+.vk-attrib{margin-top:28px;padding-top:14px;border-top:1px solid var(--line-inv);font-size:12px;line-height:1.7;color:rgba(241,235,223,.66)}
+.vk-attrib a{color:inherit}
+
+@media(prefers-reduced-motion:reduce){.vk-pl,.vk-tile .vk-tip{transition:none}}

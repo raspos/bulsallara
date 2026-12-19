@@ -418,6 +418,27 @@ def mode_score(only_id: Optional[str]):
         sheet.save(sp_path)
     print(f"[SHEETS] {(len(items) + per_page - 1)//per_page}장 생성 -> {SHEET_DIR}")
 
+    # Timeline contact sheet (all 8 candidates per scene, chronological by file)
+    if tl_results and not only_id:
+        tw2, th2 = 200, 112
+        rows = TIMELINE_SCENES
+        cw = 240 + 8 * (tw2 + 6) + 10
+        ch = 12 + len(rows) * (th2 + 26)
+        sheet = Image.new("RGB", (cw, ch), (22, 18, 18))
+        dr = ImageDraw.Draw(sheet)
+        for ri, sc in enumerate(rows):
+            y = 8 + ri * (th2 + 26)
+            dr.text((10, y + 20), f"TL {sc['id']} {sc['eventClock']}", fill=(255, 220, 140), font=f_hdr)
+            dr.text((10, y + 44), sc["title"][:16], fill=(240, 235, 225), font=f_sub)
+            files = sorted((TL_CAND_DIR / sc["id"]).glob("*.jpg"))
+            for ci, fp in enumerate(files[:8]):
+                x = 240 + ci * (tw2 + 6)
+                im = Image.open(fp).convert("RGB").resize((tw2, th2), Image.Resampling.LANCZOS)
+                sheet.paste(im, (x, y))
+                dr.text((x + 2, y + th2 + 2), fp.name, fill=(215, 210, 200), font=f_sub)
+        sheet.save(SHEET_DIR / "timeline_candidates.png")
+        print("[SHEETS] timeline_candidates.png 생성")
+
 
 def gentle_documentary_enhance(im: Image.Image) -> Image.Image:
     """허용 범위 내 최소 보정: 미세 자동대비(35% 혼합) + 약한 자연 샤프닝. AI/워터마크 제거 없음."""
@@ -428,12 +449,17 @@ def gentle_documentary_enhance(im: Image.Image) -> Image.Image:
     return blended
 
 
-def save_webp_sizes(im: Image.Image, p_lg: Path, p_m: Path, p_s: Optional[Path] = None):
+def save_webp_sizes(im: Image.Image, p_lg: Path, p_m: Optional[Path] = None, p_s: Optional[Path] = None):
     nw, nh = im.size
-    # Never upscale above native dimensions!
-    targets = [(p_lg, 1280, 720, 88), (p_m, 640, 360, 84)]
+    # Never upscale above native dimensions! 원본이 640x360 이하이면 lg(원본 크기)+s(480x270)만 생성.
+    if nw <= 640:
+        targets = [(p_lg, 640, 360, 90)]
+    else:
+        targets = [(p_lg, 1280, 720, 88)]
+        if p_m is not None:
+            targets.append((p_m, 640, 360, 84))
     if p_s is not None:
-        targets.append((p_s, 480, 270, 82))
+        targets.append((p_s, 480, 270, 84))
     for dest, max_w, max_h, q in targets:
         dest.parent.mkdir(parents=True, exist_ok=True)
         tw, th = min(nw, max_w), min(nh, max_h)
@@ -479,7 +505,7 @@ def mode_finalize(auto_select: bool = False):
         f_lg = OUT_VOICES / f"{seq:03d}.webp"
         f_m = OUT_VOICES_M / f"{seq:03d}.webp"
         f_s = OUT_VOICES_S / f"{seq:03d}.webp"
-        save_webp_sizes(im, f_lg, f_m, f_s)
+        save_webp_sizes(im, f_lg, None, f_s)
         sha = hashlib.sha256(f_lg.read_bytes()).hexdigest()[:16]
         if sha in seen_sha:
             raise SystemExit(f"중복 해시 감지: {vid} == {seen_sha[sha]} ({sha})")
@@ -496,9 +522,10 @@ def mode_finalize(auto_select: bool = False):
             "sha256": sha,
             "paths": {
                 "lg": f"assets/images/voices/{seq:03d}.webp",
-                "m": f"assets/images/voices/m/{seq:03d}.webp",
                 "s": f"assets/images/voices/s/{seq:03d}.webp",
             },
+            "w": min(640, cand["w"]),
+            "h": min(360, cand["h"]),
             "kutvUrlAtFrame": f"https://www.youtube.com/watch?v={KUTV_VIDEO_ID}&t={cand['extractSec']}s",
             "credit": KUTV_CREDIT,
         })
@@ -514,13 +541,13 @@ def mode_finalize(auto_select: bool = False):
             continue
         im = gentle_documentary_enhance(Image.open(cand["file"]).convert("RGB"))
         f_lg = OUT_TIMELINE / f"{tid}.webp"
-        f_m = OUT_TIMELINE_M / f"{tid}.webp"
-        save_webp_sizes(im, f_lg, f_m)
+        f_s = OUT_TIMELINE / "s" / f"{tid}.webp"
+        save_webp_sizes(im, f_lg, None, f_s)
         tl_manifest.append({
             **sc,
             "extractSec": cand["extractSec"],
             "extractHMS": cand["extractHMS"],
-            "paths": {"lg": f"assets/images/timeline/{tid}.webp", "m": f"assets/images/timeline/m/{tid}.webp"},
+            "paths": {"lg": f"assets/images/timeline/{tid}.webp", "s": f"assets/images/timeline/s/{tid}.webp"},
             "kutvUrlAtFrame": f"https://www.youtube.com/watch?v={KUTV_VIDEO_ID}&t={cand['extractSec']}s",
             "credit": KUTV_CREDIT,
         })

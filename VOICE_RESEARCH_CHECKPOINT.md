@@ -77,3 +77,9 @@
   - 추출·품질 평가·Contact Sheet·WebP(`1280×720`/`640×360`/`480×270`)·모자이크·「광장의 9시간」 13장면 파이프라인 작성·컴파일 완료: `scripts/extract_kutv_thumbs.py`
   - **차단 사유**: 현재 네트워크에서 `youtube.com/watch?v=y66tYxay3q0` 접근 시 Google 봇 확인(`google.com/sorry`, HTTP 429) 반환 → 우회 금지 원칙 준수
   - **재개 조건**: 사용자가 KUTV 1080p 원본 영상을 `research/video_cache/y66tYxay3q0.mp4`(또는 `.mkv`/`.webm`)에 배치하거나 브라우저에서 Google 확인을 해제 후 알려주면 즉시 후보 프레임 추출 → 품질 평가 → Contact Sheet 육안 검수 → WebP 제작 → 다큐멘터리 UI/모자이크/타임라인 → 5개 뷰포트 QA → 운영 배포 진행
+
+
+## 2026-12-19 15:05 인수인계 (KUTV 썸네일 단계)
+- 원본: C:\Users\kimwo\Downloads\videoplayback.mp4 (640x360, 09:07:40). 후보 추출 진행 중(재실행 시 이어서 추출): python scripts/extract_kutv_thumbs.py --video <경로> --mode extract
+- 다음: --mode score → Contact Sheet 전수 육안 검수 → research/kutv_selected_frames.json → --build-final(스프라이트·compare_top10 구현 필요) → apply_kutv_thumbs.py(voices_timeline.json 필수) → voices.html(#vMosaic/#vTimeline, v6) → 페이지/OG 재생성 → 검증 → QA → 배포.
+- UI 코드(css/voices.css v6 블록, js/voices-archive.js 사진집·IFrame API·모자이크·타임라인)는 WIP 커밋됨, 데이터 적용 전 미검증.

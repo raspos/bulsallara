@@ -23,7 +23,7 @@
     $("#homeNums").innerHTML = numsHTML(false) + `<a class="more" href="assembly.html">그날의 숫자와 시간 전체 보기</a>`;
     if (window.FRONTPAGES && $("#homeFrontpages")) await window.FRONTPAGES.render("#homeFrontpages");
     const homeCard = window.VOICES_ARCHIVE ? (v) => window.VOICES_ARCHIVE.voiceCard(v, { short: true }) : (v) => voiceCard(v, { short: true });
-    $("#homeClips").innerHTML = `<div class="v-doc-grid home-grid">${pick(D.voices102.voices, D.voices102.home).map(homeCard).join("")}</div><a class="more" href="voices.html">102개의 목소리 전체 보기</a>`;
+    $("#homeClips").innerHTML = `<div class="vk-grid home-grid">${pick(D.voices102.voices, D.voices102.home).map(homeCard).join("")}</div><a class="more" href="voices.html">102개의 목소리 전체 보기</a>`;
     $("#homeScenes").innerHTML = `<div class="scenes">${pick(D.scenes.scenes, ["s-cold", "s-count", "s-pass"]).map(sceneHTML).join("")}</div><a class="more" href="assembly.html#scenes">장면 더 보기</a>`;
     $("#homeNews").innerHTML = newsRows(D.news.items.slice(0, 5)) + `<a class="more" href="today.html">고려대 TODAY</a>`;
     const r = D.rankings.headline;
