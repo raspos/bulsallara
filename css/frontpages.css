@@ -160,6 +160,11 @@
 .detail:has(.fp-modal) .bar>span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .detail:has(.fp-modal) .bar>div{display:flex;gap:6px;flex:none}
 .detail:has(.fp-modal) .bar button{padding:5px 10px;font-size:13px;white-space:nowrap}
+@media(max-width:600px){
+  .detail:has(.fp-modal) .bar>span{white-space:normal;overflow:visible}
+  .fp-headline,.fp-modal-title,.fp-modal-web{text-wrap:balance}
+  .fp-nav-btns{flex-wrap:wrap}
+}
 .detail:has(.fp-modal) .body{max-width:980px}
 .fp-modal-head{margin-bottom:14px}
 .fp-modal-sub{font-size:13px;font-weight:700;color:var(--crimson);margin-bottom:4px}

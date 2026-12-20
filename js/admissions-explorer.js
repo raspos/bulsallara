@@ -325,7 +325,10 @@
           <select id="adYear" aria-label="학년도"><option value="all" ${st.year === "all" ? "selected" : ""}>전체 학년도</option>${yearsAvail.slice().reverse().map((y) => `<option value="${y}" ${st.year === y ? "selected" : ""}>${y}학년도${y === 2027 ? " (수시)" : ""}</option>`).join("")}</select>
           <select id="adStage" aria-label="모집시기"><option value="all" ${st.stage === "all" ? "selected" : ""}>수시·정시 전체</option><option value="수시" ${st.stage === "수시" ? "selected" : ""}>수시</option><option value="정시" ${st.stage === "정시" ? "selected" : ""}>정시</option></select>
           <select id="adCollege" aria-label="단과대학"><option value="all" ${st.college === "all" ? "selected" : ""}>전체 단과대학</option>${colleges.map((c) => `<option value="${esc(c)}" ${st.college === c ? "selected" : ""}>${esc(c)}</option>`).join("")}</select>
-          <select id="adTrack" aria-label="전형"><option value="all" ${st.track === "all" ? "selected" : ""}>전체 전형</option>${tracksForFilter.map((t) => `<option value="${esc(t)}" ${st.track === t ? "selected" : ""}>${esc(t)}</option>`).join("")}</select>
+          <label class="dh-track">
+            <span aria-hidden="true">${tracksForFilter.includes(st.track) ? esc(st.track).replaceAll("(", "<wbr>(") : "전체 전형"}</span>
+            <select id="adTrack" aria-label="전형"><option value="all" ${st.track === "all" ? "selected" : ""}>전체 전형</option>${tracksForFilter.map((t) => `<option value="${esc(t)}" ${st.track === t ? "selected" : ""}>${esc(t)}</option>`).join("")}</select>
+          </label>
           <select id="adSort" aria-label="정렬">
             <option value="dept_asc" ${st.sort === "dept_asc" ? "selected" : ""}>학과명순</option>
             <option value="rate_desc" ${st.sort === "rate_desc" ? "selected" : ""}>경쟁률 높은순</option>
@@ -333,7 +336,7 @@
             <option value="year_desc" ${st.sort === "year_desc" ? "selected" : ""}>최신 학년도순</option>
           </select>
         </div>
-        <label class="search"><span class="sr">학과 검색</span><input id="adSearch" type="search" value="${esc(st.q)}" placeholder="학과명 · 단과대학 · 전형명 검색 (예: 경제학과, 반도체, 약학과)"></label>
+        <label class="search"><span class="sr">학과 검색</span><input id="adSearch" type="search" value="${esc(st.q)}" placeholder="학과명 · 단과대학 · 전형명 검색${root.clientWidth < 520 ? "" : " (예: 경제학과, 반도체, 약학과)"}"></label>
         <p class="small muted">검색 결과 <b>${fmt(filtered.length)}건</b> · 학과명을 누르면 상세 페이지로 이동하며, 체크박스로 최대 4개 학과를 비교할 수 있다. 공개된 등록자 성적 지표(70%컷·평균·백분위)는 아직 공식 원문 미파싱 상태여서 혼용 없이 결측(‘미공개’)으로 둔다.</p>
 
         ${cmpHTML}

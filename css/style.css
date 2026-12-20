@@ -356,3 +356,37 @@ a.lite{text-decoration:none;color:var(--ivory)}
 .lite .cap small{display:block;font-weight:600;opacity:.75;font-size:11px}
 @media (prefers-reduced-motion:reduce){.poster img,.poster::before,.poster::after{animation:none}}
 @media(min-width:860px){.num .v{font-size:clamp(40px,5.6vw,72px)}}
+
+@media(max-width:859px){
+  .h1,.h2,.h3,.dedication p,.page-head p,.cat .t,.scene .t,.rows a.t,.ev h3,.ev-date,
+  .num .l,.metrics .l,.log .ttl,.cheer-band b,.drawer a.item,details.fold>summary{
+    text-wrap:balance
+  }
+  .page-head .h1,.h2,.ev.big .ev-date,.era-head span{line-height:1.24}
+  .wrap p,.num .d,.metrics .d,footer li{ text-wrap:pretty }
+  .num .v{
+    font-size:min(9.5vw,66px);
+    min-height:min(9.5vw,66px);
+    display:flex;align-items:baseline;white-space:nowrap
+  }
+  .num .v:not(:has(small)){font-size:min(7.2vw,54px);align-items:center}
+  .menu-btn,.detail .bar button,.btn-row .btn{white-space:nowrap}
+  .detail .bar{flex-wrap:wrap;gap:6px 10px;z-index:2}
+  .detail .bar>span{min-width:0;text-wrap:balance}
+  .detail .bar>div{display:flex;gap:6px;margin-left:auto}
+  .detail .bar button{font-size:14px;padding:6px 10px}
+  .tools select,.tools input,.pform>*{min-width:0;max-width:100%}
+  .pform{grid-template-columns:minmax(0,1fr)}
+  .pform .row{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pform input,.pform select,.pform textarea{min-width:0}
+  #bForm{scroll-margin-top:74px}
+  .tbl td{overflow-wrap:normal}
+}
+@media(max-width:500px){
+  .pform .row{grid-template-columns:1fr}
+  .pform{padding:14px}
+  .cheer-band .wrap>span{text-wrap:balance}
+  .cheer-band a{white-space:nowrap}
+  .era-head{row-gap:6px}
+  .era-nav{top:63px}
+}

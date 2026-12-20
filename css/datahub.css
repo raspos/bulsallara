@@ -118,3 +118,40 @@ table.hm{width:100%;border-collapse:separate;border-spacing:3px;min-width:600px;
 .dh-empty{padding:22px;border:1px dashed var(--line);color:var(--muted);text-align:center;font-size:14px}
 .dh-note-box{border-left:4px solid var(--crimson);background:rgba(155,27,42,.05);padding:10px 14px;font-size:14px;margin:12px 0}
 .dh-pager{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-top:14px;font-size:13px}
+
+.dh-track{display:contents}
+.dh-track>span{display:none}
+@media(max-width:859px){
+  .dh-kpi b{line-height:1.2;font-size:min(7.3vw,34px);white-space:nowrap}
+  .dh-kpi span,.dh-kpi small,.dh-card h3,.dh-sc-head,.dh-chart-legend span{text-wrap:balance}
+  [data-page="koyonjeon"] .dh-kpi:nth-child(-n+2) b{font-size:min(5.3vw,32px)}
+  .dh-chart{overflow-x:auto}
+  .dh-chart svg{min-width:660px}
+  .dh-tbl td,.dh-tbl button.link{word-break:keep-all;overflow-wrap:normal}
+  .dh-tbl button.link{min-width:8em}
+  .dh-tbl td.small{min-width:7em}
+  .dh-kv{grid-template-columns:minmax(5em,25%) minmax(0,1fr)}
+  #adTrack,#adCollege{max-width:100%;min-width:0}
+}
+@media(max-width:520px){
+  .dh-kpi{padding-right:6px}
+  .dh-switch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .dh-switch .more{grid-column:1/-1}
+  .dh-switch .btn{min-width:0;padding:8px 4px}
+  .dh-switch .btn small{display:block}
+  #adTrack,#adCollege,#adSort{width:100%}
+  /* 긴 전형명은 여러 줄로 표시하고 선택 동작은 기본 select에 맡긴다. */
+  .dh-track{display:block;position:relative;width:100%}
+  .dh-track>span{
+    display:block;padding:8px 28px 8px 10px;border:1px solid var(--ink);
+    background:#fffdf8;font-size:14px;line-height:1.5;text-wrap:balance
+  }
+  .dh-track>span::after{
+    content:"";position:absolute;right:10px;top:calc(50% - 5px);
+    width:6px;height:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)
+  }
+  .dh-track>select{position:absolute;inset:0;width:100%;height:100%;opacity:0}
+  .dh-track:focus-within{outline:3px solid var(--ochre);outline-offset:2px}
+}
+@media(max-width:355px){#adYear,#adStage{width:100%}}
+.hm td.yr small{max-width:9em;white-space:normal;word-break:keep-all;line-height:1.4}

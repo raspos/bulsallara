@@ -258,7 +258,7 @@
             const ys = stats.yearSummary[y.year];
             const hostTxt = y.status === "held" && y.host ? `${y.host} 주최` : (y.cancelReason || "미개최");
             return `<tr>
-              <td class="yr"><button type="button" data-yr="${y.year}">${y.year}</button><small>${esc(hostTxt.slice(0, 10))}</small></td>
+              <td class="yr"><button type="button" data-yr="${y.year}">${y.year}</button><small>${esc(hostTxt)}</small></td>
               ${SPORTS.map((s) => {
                 const ct = cellText(y.matches[s.id]);
                 const dim = sportFocus !== "all" && sportFocus !== s.id ? " dim" : "";

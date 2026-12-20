@@ -26,7 +26,7 @@
     [v.dept, v.year ? v.year + "학번" : ""].filter(Boolean).join(" ") || v.who || "재학생";
   const hasMedia = (v) => Boolean(v.kutv || v.video || v.threads);
   const titleText = (v) =>
-    v.quote ? `“${v.quote}”` : v.headline || `${speakerLabel(v)}의 발언`;
+    v.quote ? `“${v.quote}”` : v.headline || `${speakerLabel(v)}의\u00a0발언`;
   const firstSpeech = (v) => v.firstStartSec ?? v.kutv?.start ?? Infinity;
   const bySpeech = (a, b) => firstSpeech(a) - firstSpeech(b) || (a.speechSeq ?? Infinity) - (b.speechSeq ?? Infinity);
   const summaryLabel = (v) => (v.lines || []).some((l) => l.src === "kutv_asr_audit" && l.text === v.headline)
@@ -461,9 +461,13 @@
       const index = Number(t.dataset.vhero);
       if (index !== heroIdx) {
         if (active && $("#vFeatured").contains(active.fig)) resetActive();
+        const tabOffset = t.parentElement.scrollLeft;
         heroIdx = index;
         drawHero();
-        $(`[data-vhero="${heroIdx}"]`).focus({ preventScroll: true });
+        const selected = $(`[data-vhero="${heroIdx}"]`);
+        selected.parentElement.scrollLeft = tabOffset;
+        selected.focus({ preventScroll: true });
+        selected.scrollIntoView({ block: "nearest", inline: "nearest" });
       }
       const photo = $("#vFeatured .vk-photo[data-yt]");
       if (photo) playFigure(photo);
