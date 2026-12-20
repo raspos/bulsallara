@@ -188,10 +188,9 @@
 
     host.innerHTML = `
       <div class="fp-meta">
-        <span>${esc(data.lead)}</span>
         <span class="fp-order">${esc(data.orderNote)}</span>
       </div>
-      <p class="fp-hint">좌우로 넘겨 5개 신문 보기 · 지면을 누르면 확대</p>
+      <p class="fp-hint">좌우로 넘겨 보기 · 지면을 누르면 확대</p>
       <div class="fp-stand" role="list" aria-label="2026년 12월 19일 5개 신문 1면">
         ${data.papers.map((p, i) => cardHTML(p, i, local)).join("")}
       </div>

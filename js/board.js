@@ -22,7 +22,6 @@
     const yearOpts = ['<option value="">전체 학번</option>'].concat(Array.from({ length: 2026 - 1950 + 1 }, (_, i) => 2026 - i).map((y) => `<option value="${String(y).slice(2)}">${String(y).slice(2)}학번 (${y})</option>`)).join("");
     $("#boardApp").innerHTML = `
       <p class="notice">회원가입·로그인 없이 닉네임으로 쓴다. 실명·이메일·전화번호는 받지 않는다. 학번과 학과는 선택이다. 글을 고치거나 지우려면 쓸 때 정한 비밀번호가 필요하다. <b>교우 인증을 하지 않는 열린 게시판</b>이다. 다른 사람의 개인정보를 쓰거나 남을 사칭하는 글은 지운다.</p>
-      <div id="bHighlights"></div>
       <div class="chips" id="bCats" role="toolbar" aria-label="게시판 분류"></div>
       <div class="tools">
         <select id="bSort" aria-label="정렬"><option value="latest">최신순</option><option value="likes">공감순</option></select>
@@ -46,18 +45,6 @@
       <p class="notice">로그인 없이 닉네임으로 쓰는 열린 게시판이다. 실명·이메일·전화번호는 받지 않고, 고치거나 지울 때는 글쓴이가 정한 비밀번호를 쓴다. 교우 인증은 하지 않는다.</p>
       <div class="chips">${CATS.map((c) => `<span class="chip">${c}</span>`).join("")}</div>
       <div class="offline"><b>게시판 서버 연결 전</b><br>모든 방문자가 같은 글을 보도록 서버 데이터베이스에 저장하는 게시판이다. 서버를 공개하면 이곳에서 바로 글을 쓸 수 있다.<br><span class="small">미리 만든 글이나 가상의 교우 글은 싣지 않는다.</span></div>`;
-  }
-
-  async function highlights() {
-    try {
-      const h = await api("/api/highlights");
-      const li = (p) => `<li class="post" data-id="${p.id}"><div class="pt">${A.esc(p.title)}</div><div class="pm">${A.esc(p.cat)} · ${who(p)} · 공감 ${p.likes}</div></li>`;
-      if (!h.latest.length) { $("#bHighlights").innerHTML = `<p class="muted">아직 글이 없다. 첫 글을 남겨 주세요.</p>`; return; }
-      $("#bHighlights").innerHTML = `<div class="clips">
-        <div><h3 class="h3">최신 글</h3><ul class="posts">${h.latest.map(li).join("")}</ul></div>
-        <div><h3 class="h3">공감이 많은 글</h3><ul class="posts">${h.top.map(li).join("") || '<p class="muted">아직 공감한 글이 없다.</p>'}</ul></div></div>`;
-      $("#bHighlights").onclick = (e) => { const p = e.target.closest(".post"); if (p) location.hash = "#/post/" + p.dataset.id; };
-    } catch (e) { $("#bHighlights").innerHTML = ""; }
   }
 
   async function load(reset) {
@@ -100,7 +87,7 @@
           ? await api("/api/posts/" + edit.id, { method: "PUT", body: d })
           : await api("/api/posts", { method: "POST", body: d });
         A.toast(edit ? "고쳤다" : "올렸다");
-        load(true); highlights();
+        load(true);
         if ($("#pf") !== e.target) return;
         f.innerHTML = "";
         if (request !== postRequest || location.hash.startsWith("#/post/")) return;
@@ -134,7 +121,7 @@
         <div class="support-mini"><span>모교와 후배를 응원합니다</span><a href="https://www.kuaa.or.kr/member/service/payment1.do" target="_blank" rel="noopener">교우회비 ↗</a><a href="https://give.korea.ac.kr/sites/give/index.do" target="_blank" rel="noopener">발전기금 ↗</a></div>`);
       $("#dLike").onclick = async () => { try { const r = await api(`/api/posts/${p.id}/like`, { method: "POST" }); if (current()) $("#dLike").textContent = "공감 " + r.likes; } catch (e) { A.toast(e.message); } };
       $("#dEdit").onclick = () => { A.closeDetail(); form(p); };
-      $("#dDel").onclick = async () => { const pw = prompt("글 비밀번호"); if (!pw) return; try { await api("/api/posts/" + p.id, { method: "DELETE", body: { password: pw } }); A.toast("지웠다"); if (current()) A.closeDetail(); load(true); highlights(); } catch (e) { A.toast(e.message); } };
+      $("#dDel").onclick = async () => { const pw = prompt("글 비밀번호"); if (!pw) return; try { await api("/api/posts/" + p.id, { method: "DELETE", body: { password: pw } }); A.toast("지웠다"); if (current()) A.closeDetail(); load(true); } catch (e) { A.toast(e.message); } };
       const report = async (type, rid) => { const reason = prompt("신고 사유 (개인정보 노출, 사칭, 욕설·혐오, 도배 등)"); if (!reason) return; try { await api("/api/report", { method: "POST", body: { type, id: rid, reason } }); A.toast("신고를 접수했다"); } catch (e) { A.toast(e.message); } };
       $("#dReport").onclick = () => report("post", p.id);
       $("#detailBody").onclick = async (e) => {
@@ -151,7 +138,7 @@
     if (!API) { el.innerHTML = `<div class="offline"><b>게시판 서버 연결 전</b><br>공개 승인 뒤 교우들이 쓴 글이 이곳에 뜬다. 미리 만든 글이나 가상의 교우 글은 싣지 않는다.</div>`; return; }
     try {
       const h = await api("/api/highlights");
-      el.innerHTML = h.latest.length ? `<ul class="posts">${h.latest.slice(0, 5).map((p) => `<li class="post" onclick="location.href='board.html#/post/${p.id}'"><div class="pt">${A.esc(p.title)}</div><div class="pm">${A.esc(p.cat)} · ${who(p)}</div></li>`).join("")}</ul>` : `<p class="muted">아직 글이 없다. 첫 글을 남겨 주세요.</p>`;
+      el.innerHTML = h.latest.length ? `<ul class="posts">${h.latest.slice(0, 3).map((p) => `<li class="post" onclick="location.href='board.html#/post/${p.id}'"><div class="pt">${A.esc(p.title)}</div><div class="pm">${A.esc(p.cat)} · ${who(p)}</div></li>`).join("")}</ul>` : `<p class="muted">아직 글이 없다. 첫 글을 남겨 주세요.</p>`;
     } catch (e) { el.innerHTML = `<p class="muted">게시판을 불러오지 못했다.</p>`; }
   }
 
@@ -160,7 +147,7 @@
     if ($("#homeBoard")) homeMini();
     if (!$("#boardApp")) return;
     if (!API) { offline(); return; }
-    shell(); highlights(); load(true);
+    shell(); load(true);
     const go = () => {
       if (location.hash.startsWith("#/post/")) openPost(location.hash.slice(7));
       else { ++postRequest; A.closeDetail(); }

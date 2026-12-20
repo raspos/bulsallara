@@ -36,7 +36,6 @@
     return v.headline ? `<span class="v-badge basis-summary">${summaryLabel(v)}</span>` : "";
   }
   const detailHref = (v) => `${ROOT}voices/${encodeURIComponent(v.id)}.html`;
-  const canonicalUrl = (v) => `https://ku.databrew.co.kr/voices/${encodeURIComponent(v.id)}.html`;
 
   /* ── KUTV 생중계 영상 갈무리 사진 + YouTube IFrame Player API(지연 로드·단일 플레이어) ── */
   const KUTV_ID = "y66tYxay3q0";
@@ -172,7 +171,7 @@
 
     if (v.kutv && v.kthumb) {
       return {
-        html: photoFigure(v, { eager: opt.eager, sizes: opt.sizes || "(min-width:920px) 600px, 100vw" }) + photoCredit(v),
+        html: photoFigure(v, { eager: opt.eager, sizes: opt.sizes || "(min-width:920px) 600px, 100vw" }) + (opt.detail ? "" : photoCredit(v)),
         tc: `KUTV 생중계 ${hms(v.kutv.start)}${v.kutv.end ? " ~ " + hms(v.kutv.end) : ""} · ${durText(v)}`,
         matched: true,
       };
@@ -257,11 +256,13 @@
   }
 
   function relatedHTML(v) {
+    const cited = new Set((v.sources || []).map((id) => D.sources?.sources?.[id]?.url).filter(Boolean));
     const items = (v.related || []).map((r) => {
       const href = r.url || `https://www.youtube.com/watch?v=${r.id}${r.start ? "&t=" + r.start + "s" : ""}`;
+      if (!r.edited && !r.note && !r.start && cited.has(href)) return "";
       return `<li><a href="${esc(href)}" target="_blank" rel="noopener">${esc(r.outlet)}${r.note ? " — " + esc(r.note) : ""} ↗</a>${r.edited ? '<span class="tag">편집본</span>' : ""}</li>`;
-    }).join("");
-    return items ? `<ul class="srcs">${items}</ul>` : "";
+    }).filter(Boolean);
+    return items.length ? `<details class="fold"><summary>다른 매체·관련 영상 (${items.length})</summary><div class="fold-body"><ul class="srcs">${items.join("")}</ul></div></details>` : "";
   }
 
   function verifyNoteHTML(v) {
@@ -274,11 +275,22 @@
     return `<p class="small muted" style="margin:0 0 8px">${esc(bits.join(" · "))}</p>`;
   }
 
-  function sourceLinksHTML(ids) {
+  function sourceLinksHTML(ids, playerUrl) {
     const SR = (D.sources && D.sources.sources) || {};
-    const items = (ids || [])
-      .map((id) => SR[id] ? `<li><a href="${esc(SR[id].url)}" target="_blank" rel="noopener">${esc(SR[id].outlet)} — ${esc(SR[id].title)}</a> <span class="muted">${esc(SR[id].date)}</span></li>` : "")
-      .join("");
+    // 동일 생중계와 자막 대조 기록은 상세한 출처명으로 한 번만 표기한다.
+    const sources = new Map();
+    for (const id of ids || []) {
+      const source = SR[id];
+      if (!source) continue;
+      const key = source.url && source.date ? `${source.url}\n${source.date}` : id;
+      const prior = sources.get(key);
+      if (!prior || source.title.length > prior.title.length) sources.set(key, source);
+    }
+    const items = Array.from(sources.values(), (source) => {
+      const label = `${esc(source.outlet)} — ${esc(source.title)}`;
+      const citation = source.url === playerUrl ? label : `<a href="${esc(source.url)}" target="_blank" rel="noopener">${label}</a>`;
+      return `<li>${citation} <span class="muted">${esc(source.date)}</span></li>`;
+    }).join("");
     return items ? `<ul class="srcs">${items}</ul>` : "";
   }
 
@@ -322,7 +334,7 @@
         <div class="v-doc-tc">${esc(media.tc)}</div>
       </div>
       ${tr ? `<details class="fold"><summary>발언 전문 · 요약 보기</summary><div class="fold-body">${tr}<p class="muted small">전체 발언은 위 영상에서 들을 수 있다.</p></div></details>` : ""}
-      ${rel ? `<details class="fold"><summary>다른 매체·관련 영상 (${(v.related || []).length})</summary><div class="fold-body">${rel}</div></details>` : ""}
+      ${rel}
       <details class="fold"><summary>출처 및 검증 보기</summary><div class="fold-body">${srcBody}</div></details>
       <div class="v-doc-foot">
         <a class="v-detail-link" href="${detailHref(v)}">상세 페이지 ↗</a>
@@ -413,7 +425,7 @@
         return `<a class="vk-tile blank" href="${detailHref(v)}" aria-label="${esc(lab)} (사진 미확보)" title="${esc(lab)}">${pad3(v.speechSeq)}${tip}</a>`;
       }).join("");
       $("#vMosaic").innerHTML = `<div class="vk-mosaic-wrap">
-        <div class="vk-mosaic-head"><h2>「102개의 목소리」 — 마이크를 잡은 순서대로</h2><p>단상 발언 ${floorAll.length}건(고유 발언자 기준) · 실제 발언 장면 ${floorPhoto.length}장 · 사진을 누르면 개별 발언으로 이동</p></div>
+        <div class="vk-mosaic-head"><h2>마이크를 잡은 순서대로</h2><p>사진을 누르면 개별 발언으로 이동</p></div>
         <div class="vk-mosaic">${tiles}</div>
         <div class="vk-mosaic-foot"><span>사진 | KUTV 생중계 영상 갈무리 · ${esc(KUTV_CREDIT)}</span><a href="${ROOT}assets/images/voices/mosaic-og.jpg" target="_blank" rel="noopener">공유용 모자이크 이미지 ↗</a></div>
       </div>`;
@@ -603,7 +615,8 @@
 
     const who = speakerLabel(v);
     const kLabel = kindLabel(v.kind);
-    const media = buildPlayer(v, { showCap: false, eager: true });
+    const media = buildPlayer(v, { showCap: false, eager: true, detail: true });
+    const playerUrl = v.kutv ? ytWatch(v.kutv.id, 0) : v.video ? ytWatch(v.video.id, v.video.start) : "";
     // 이전·다음: 총회 발언은 실제 발언 순서(KUTV 시각), 그 외는 기존 배열 순서
     const ordered = all.filter((x) => x.group === "floor").sort((a, b) => (a.speechSeq || 999) - (b.speechSeq || 999)).concat(all.filter((x) => x.group !== "floor"));
     const oi = ordered.indexOf(v);
@@ -613,10 +626,10 @@
     const tools = v.kutv ? `<div class="vk-tools">
         <button type="button" data-vk-segment>▶ 이 발언 구간 재생 (${esc(hms(v.kutv.start))}${v.kutv.end ? "–" + esc(hms(v.kutv.end)) : ""})</button>
         <a href="${esc(ytWatch(v.kutv.id, v.kutv.start))}" target="_blank" rel="noopener">유튜브 해당 시점 ↗</a>
-        <a href="${esc(ytWatch(v.kutv.id, 0))}" target="_blank" rel="noopener">전체 생중계 원본 ↗</a>
+        <a href="${esc(playerUrl)}" target="_blank" rel="noopener">전체 생중계 원본 ↗</a>
         <button type="button" data-vk-copy="${esc(ytWatch(v.kutv.id, v.kutv.start))}">원본 시점 링크 복사</button>
       </div>` : "";
-    const attrib = v.kutv ? `<div class="vk-attrib">${esc(KUTV_CREDIT)}<br>원본 영상 | <a href="${esc(ytWatch(KUTV_ID, 0))}" target="_blank" rel="noopener">[KUTV LIVE] 2026 고려대학교 학생총회</a><br>${v.kthumb ? `사진 | KUTV 생중계 영상 갈무리 (${esc(v.kthumb.hms)} 시점)` : "사진 | 실제 발언 장면 이미지 미확보 — 텍스트 표지"}</div>` : "";
+    const attrib = v.kutv ? `<div class="vk-attrib">${esc(KUTV_CREDIT)}<br>${v.kthumb ? `사진 | KUTV 생중계 영상 갈무리 (${esc(v.kthumb.hms)} 시점)` : "사진 | 실제 발언 장면 이미지 미확보 — 텍스트 표지"}</div>` : "";
     const matchBadge = media.matched ? `<span class="v-badge matched">발언자 썸네일 일치</span>` : "";
     const tr = linesHTML(v);
     const rel = relatedHTML(v);
@@ -625,7 +638,7 @@
       <div class="v-detail-layout">
         <div class="v-detail-player">
           ${media.html}
-          <p class="v-doc-tc" style="margin:8px 0 0">${esc(media.tc)}</p>
+          ${v.kutv && v.kthumb ? "" : `<p class="v-doc-tc" style="margin:8px 0 0">${esc(media.tc)}</p>`}
           ${tools}
           ${attrib}
         </div>
@@ -642,9 +655,8 @@
             <a class="btn ghost" href="${ROOT}voices.html#${esc(v.id)}">목록에서 보기</a>
           </div>
           ${tr ? `<details class="fold"><summary>발언 인용 · 요약</summary><div class="fold-body">${tr}${v.kutv ? '<p class="muted small">전체 발언은 영상에서 들을 수 있다.</p>' : ""}</div></details>` : ""}
-          ${rel ? `<details class="fold"><summary>다른 매체·관련 영상 (${(v.related || []).length})</summary><div class="fold-body">${rel}</div></details>` : ""}
-          <details class="fold"><summary>출처 및 검증 내역</summary><div class="fold-body">${verifyNoteHTML(v)}${sourceLinksHTML(v.sources || [])}</div></details>
-          <p class="small muted" style="margin-top:16px">공유 주소: <a href="${esc(canonicalUrl(v))}" style="color:inherit">${esc(canonicalUrl(v))}</a></p>
+          ${rel}
+          <details class="fold"><summary>출처 및 검증 내역</summary><div class="fold-body">${verifyNoteHTML(v)}${sourceLinksHTML(v.sources, playerUrl)}</div></details>
         </div>
       </div>
       <nav class="v-detail-nav" aria-label="이전·다음 발언">

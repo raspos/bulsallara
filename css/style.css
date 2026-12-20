@@ -56,6 +56,7 @@ button{font:inherit;cursor:pointer}
 .h2{font-weight:900;font-size:clamp(26px,5.6vw,40px);line-height:1.15;letter-spacing:-.03em;margin:0 0 20px}
 .h3{font-weight:900;font-size:20px;letter-spacing:-.02em;margin:0 0 6px}
 .lead{font-size:18px;max-width:38em;margin:0 0 24px}
+#homeNums .more{margin-right:18px}
 .more{display:inline-block;margin-top:18px;font-weight:800;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:1px}
 .dark{background:var(--card);color:var(--ivory)}
 .dark .kick{color:#e8a096}
@@ -148,6 +149,8 @@ details.fold .fold-body{font-size:14px;padding-bottom:10px}
 @media(min-width:860px){.cats{grid-template-columns:repeat(3,1fr)}}
 .cat{display:block;text-decoration:none;padding:22px 20px 26px 0;border-bottom:1px solid var(--line)}
 @media(min-width:860px){.cat{border-right:1px solid var(--line);padding-left:20px}.cat:first-child{padding-left:0}.cat:last-child{border-right:0}}
+.cat .t a{text-decoration:none}
+a.cat:hover .t,.cat .t a:hover{text-decoration:underline}
 .cat .k{font-size:13px;font-weight:800;color:var(--crimson)}
 .cat .t{font-weight:900;font-size:24px;line-height:1.25;letter-spacing:-.03em;margin:6px 0}
 .cat p{margin:0;font-size:14px;color:var(--muted)}
@@ -222,12 +225,6 @@ table.tbl{width:100%;border-collapse:collapse;font-size:14px;min-width:620px}
 .pform textarea{min-height:140px}
 .offline{padding:26px;border:2px dashed rgba(22,6,7,.3);text-align:center;color:var(--muted)}
 .comment{padding:12px 0;border-bottom:1px solid var(--line)}
-
-/* 응원 띠 */
-.cheer-band{background:var(--blood);color:var(--ivory);padding:26px 0}
-.cheer-band .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between}
-.cheer-band b{font-weight:900;font-size:20px;letter-spacing:-.02em}
-.cheer-band a{font-weight:800}
 
 /* 상세 오버레이(게시글) */
 .detail{position:fixed;inset:0;z-index:80;background:var(--paper);overflow:auto;display:none}
@@ -355,11 +352,15 @@ a.lite{text-decoration:none;color:var(--ivory)}
 .lite .cap{position:absolute;left:0;right:0;bottom:0;padding:9px 12px;background:rgba(22,6,7,.92);border-top:2px solid var(--crimson);color:var(--ivory);font-size:13px;font-weight:800;text-align:left;line-height:1.35}
 .lite .cap small{display:block;font-weight:600;opacity:.75;font-size:11px}
 @media (prefers-reduced-motion:reduce){.poster img,.poster::before,.poster::after{animation:none}}
-@media(min-width:860px){.num .v{font-size:clamp(40px,5.6vw,72px)}}
+@media(min-width:860px){
+  .nums{--number-size:clamp(40px,5.6vw,72px)}
+  .nums .num .v{font-size:var(--number-size)}
+  .nums .num .v:not(:has(small)){font-size:min(3.9vw,46px);line-height:var(--number-size)}
+}
 
 @media(max-width:859px){
   .h1,.h2,.h3,.dedication p,.page-head p,.cat .t,.scene .t,.rows a.t,.ev h3,.ev-date,
-  .num .l,.metrics .l,.log .ttl,.cheer-band b,.drawer a.item,details.fold>summary{
+  .num .l,.metrics .l,.log .ttl,.drawer a.item,details.fold>summary{
     text-wrap:balance
   }
   .page-head .h1,.h2,.ev.big .ev-date,.era-head span{line-height:1.24}
@@ -385,8 +386,6 @@ a.lite{text-decoration:none;color:var(--ivory)}
 @media(max-width:500px){
   .pform .row{grid-template-columns:1fr}
   .pform{padding:14px}
-  .cheer-band .wrap>span{text-wrap:balance}
-  .cheer-band a{white-space:nowrap}
   .era-head{row-gap:6px}
   .era-nav{top:63px}
 }

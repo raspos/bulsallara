@@ -22,7 +22,7 @@
     const nav = NAV.map(([k, l, h, c]) => `<a href="${ROOT}${h}" class="${c || ""}" ${k === page || (k === "voices" && page === "voice-detail") ? 'aria-current="page"' : ""}>${l}</a>`).join("");
     document.body.insertAdjacentHTML("afterbegin", `
       <header class="mast"><div class="mast-in">
-        <a class="logo" href="${ROOT}index.html"><b>압제를 불살라라</b><small>한 졸업생이 고려대학교에 바치는 헌사</small></a>
+        <a class="logo" href="${ROOT}index.html"><b>압제를 불살라라</b>${page === "home" ? "" : "<small>한 졸업생이 고려대학교에 바치는 헌사</small>"}</a>
         <nav class="nav" aria-label="주 메뉴">${nav}</nav>
         <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drawer">메뉴</button>
       </div></header>
@@ -34,12 +34,11 @@
     document.body.insertAdjacentHTML("beforeend", `
       <footer><div class="wrap">
         <div class="name">압제를 불살라라</div>
-        <p>한 졸업생이 고려대학교에 바치는 헌사. 고려대학교와 교우회의 공식 사이트가 아닌 개인의 비영리 기록이다. 광고를 싣지 않는다.</p>
+        <p>졸업생이 광고 없이 운영하는 비영리 기록이다. 고려대학교·교우회의 공식 사이트가 아니다.</p>
         <ul>
-          <li>영상은 각 원 게시처의 유튜브 플레이어로만 보여 준다. KUTV 영상: 출처 고려대학교 교육TV방송국 KUTV.</li>
-          <li>「102개의 목소리」 발언 장면 사진과 「광장의 9시간」 사진은 KUTV 생중계 영상 갈무리다. 영상·사진 출처 | 고려대학교 교육TV방송국 KUTV · 원본 영상 | <a href="https://www.youtube.com/watch?v=y66tYxay3q0" target="_blank" rel="noopener">2026 고려대학교 학생총회</a></li>
+          <li>영상은 원 게시처의 유튜브 플레이어로 재생한다. 「102개의 목소리」와 「광장의 9시간」의 현장 사진은 생중계 갈무리다. 영상·사진 출처 | 고려대학교 교육TV방송국 KUTV · 원본 | <a href="https://www.youtube.com/watch?v=y66tYxay3q0" target="_blank" rel="noopener">2026 고려대학교 학생총회</a></li>
           <li>발언자는 학과·학번으로 적는다. 실명은 공개 기록과 본인 동의 범위에서만 쓴다. 정정·삭제 요청은 안암광장 신고 기능으로 받는다.</li>
-          <li>모교와 후배를 응원합니다 — <a href="https://www.kuaa.or.kr/member/service/payment1.do" target="_blank" rel="noopener">교우회비 납부</a> · <a href="https://give.korea.ac.kr/sites/give/index.do" target="_blank" rel="noopener">고려대학교 발전기금</a> (이 사이트는 돈을 받지 않는다)</li>
+          <li><a href="https://www.kuaa.or.kr/member/service/payment1.do" target="_blank" rel="noopener">교우회비 납부</a> · <a href="https://give.korea.ac.kr/sites/give/index.do" target="_blank" rel="noopener">고려대학교 발전기금</a> (이 사이트는 돈을 받지 않는다)</li>
         </ul>
         <p><a href="${ROOT}about.html">이 사이트에 대하여</a> · 데이터 기준 2026년 12월 19일</p>
         <p class="made">만든 곳 <a href="https://databrew.co.kr" target="_blank" rel="noopener">databrew</a><span class="pv" hidden> · 방문 <b data-pv></b>회</span></p>
