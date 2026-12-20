@@ -1,4 +1,4 @@
-/* 안암광장 — 교우 게시판 클라이언트. 서버는 worker/ (Cloudflare Worker + D1). */
+/* 중앙광장 — 교우 게시판 클라이언트. 서버는 worker/ (Cloudflare Worker + D1). */
 (function () {
   "use strict";
   const CATS = ["후배들에게", "나의 고대", "학생총회에 대한 생각", "교우 소식", "입시·진로 이야기", "자유게시판"];
@@ -108,7 +108,7 @@
     try {
       const p = await api("/api/posts/" + encodeURIComponent(id));
       if (!current()) return;
-      A.openDetail("안암광장 · " + p.cat, `
+      A.openDetail("중앙광장 · " + p.cat, `
         <h2 id="detailTitle">${A.esc(p.title)}</h2>
         <p class="pm src">${who(p)} · ${dt(p.created_at)}${p.updated_at ? " (수정됨)" : ""}</p>
         <div style="white-space:pre-wrap;font-size:17px;line-height:1.85">${A.esc(p.body)}</div>

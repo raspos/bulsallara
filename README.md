@@ -16,7 +16,7 @@
   - `tasks.json`: 수집 과제
   - `sources.json`: 출처 목록
 - 콘텐츠를 추가할 때는 JSON에 항목을 넣으면 목록과 상세(`#/video/ID`, `#/voice/ID`, `#/post/ID`)가 함께 갱신됩니다.
-- `js/board.js`와 `worker/`: 안암광장 게시판입니다(Cloudflare Worker + D1). `js/config.js`의 `apiBase`가 비어 있으면 '서버 연결 전' 화면이 나옵니다.
+- `js/board.js`와 `worker/`: 중앙광장 게시판입니다(Cloudflare Worker + D1). `js/config.js`의 `apiBase`가 비어 있으면 '서버 연결 전' 화면이 나옵니다.
 - `admin.html`: 게시판 운영자 페이지입니다. 신고 처리, 숨기기·삭제를 합니다.
 - `research/`: 수집 원자료입니다. 유튜브 메타데이터와 중앙일보 원문 HTML이 들어 있습니다.
 

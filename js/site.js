@@ -8,7 +8,7 @@
     ["koyonjeon", "고연전", "koyonjeon.html"],
     ["admission", "우리 아이 고대 보내기", "admission.html"],
     ["today", "고려대 TODAY", "today.html"],
-    ["board", "안암광장", "board.html"],
+    ["board", "중앙광장", "board.html"],
     ["support", "모교 응원하기", "support.html", "cheer"],
   ];
   const $ = (s, r = document) => r.querySelector(s);
@@ -37,7 +37,7 @@
         <p>졸업생이 광고 없이 운영하는 비영리 기록이다. 고려대학교·교우회의 공식 사이트가 아니다.</p>
         <ul>
           <li>영상은 원 게시처의 유튜브 플레이어로 재생한다. 「102개의 목소리」와 「광장의 9시간」의 현장 사진은 생중계 갈무리다. 영상·사진 출처 | 고려대학교 교육TV방송국 KUTV · 원본 | <a href="https://www.youtube.com/watch?v=y66tYxay3q0" target="_blank" rel="noopener">2026 고려대학교 학생총회</a></li>
-          <li>발언자는 학과·학번으로 적는다. 실명은 공개 기록과 본인 동의 범위에서만 쓴다. 정정·삭제 요청은 안암광장 신고 기능으로 받는다.</li>
+          <li>발언자는 학과·학번으로 적는다. 실명은 공개 기록과 본인 동의 범위에서만 쓴다. 정정·삭제 요청은 중앙광장 신고 기능으로 받는다.</li>
           <li><a href="https://www.kuaa.or.kr/member/service/payment1.do" target="_blank" rel="noopener">교우회비 납부</a> · <a href="https://give.korea.ac.kr/sites/give/index.do" target="_blank" rel="noopener">고려대학교 발전기금</a> (이 사이트는 돈을 받지 않는다)</li>
         </ul>
         <p><a href="${ROOT}about.html">이 사이트에 대하여</a> · 데이터 기준 2026년 12월 19일</p>
