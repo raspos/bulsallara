@@ -27,7 +27,7 @@
 
     sorted.forEach((y) => {
       const dec = Math.floor(y.year / 10) * 10;
-      decades[dec] = decades[dec] || { decade: dec, ku: 0, draw: 0, yu: 0, cancelled: 0 };
+      decades[dec] = decades[dec] || { decade: dec, ku: 0, draw: 0, yu: 0, cancelled: 0, voidYears: 0 };
       if (y.status !== "held") {
         overall.cancelledYears++;
         decades[dec].cancelled++;
@@ -62,7 +62,7 @@
 
       if (y.overallStatus === "void") {
         overall.voidYears++;
-        decades[dec].cancelled++;
+        decades[dec].voidYears++;
         yearSummary[y.year] = { result: "X", ku: kw, draw: dw, yu: yw, label: `무효 (${kw}-${yw})` };
         // 종합 무효 해는 연승/연패 카운트를 끊지 않고 건너뛴다(공식 종합 판정 기준).
         return;
@@ -122,7 +122,8 @@
         if (val > 0) g += `<text x="${cx + dx}" y="${yTop - 4}" text-anchor="middle" font-size="10" font-weight="800" fill="${col}">${val}</text>`;
       });
       g += `<text x="${cx}" y="${H - B + 16}" text-anchor="middle" font-size="12" font-weight="800" fill="#160607">${d.decade}s</text>`;
-      if (d.cancelled) g += `<text x="${cx}" y="${H - B + 30}" text-anchor="middle" font-size="10" fill="#6b5a55">미개최 ${d.cancelled}</text>`;
+      const note = [d.cancelled && `미개최 ${d.cancelled}`, d.voidYears && `무효 ${d.voidYears}`].filter(Boolean).join(" · ");
+      if (note) g += `<text x="${cx}" y="${H - B + 30}" text-anchor="middle" font-size="10" fill="#6b5a55">${note}</text>`;
     });
     return `<div class="dh-chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="시대별 정기 고연전 종합 성적">${g}</svg>
       <div class="dh-chart-legend"><span><i style="background:#9b1b2a"></i>고려대 종합 승</span><span><i style="background:#76726e"></i>무승부</span><span><i style="background:#1d4e89"></i>연세대 종합 승</span></div></div>`;
@@ -221,7 +222,7 @@
             return `<div class="dh-card">
               <h3>${esc(sp.name)}</h3>
               <p style="font-weight:900;font-variant-numeric:tabular-nums"><span style="color:#9b1b2a">${st.ku}승</span> · ${st.draw}무 · <span style="color:#1d4e89">${st.yu}패</span></p>
-              <div class="dh-bar" role="img" aria-label="${sp.name} 고려대 ${st.ku}승 무승부 ${st.draw} 연세대 ${st.yu}패">
+              <div class="dh-bar" role="img" aria-label="${sp.name} 고려대 ${st.ku}승 무승부 ${st.draw} 연세대 ${st.yu}승">
                 <i class="ku" style="flex:${st.ku / tot}"></i><i class="dr" style="flex:${st.draw / tot}"></i><i class="yu" style="flex:${st.yu / tot}"></i>
               </div>
               <p class="small muted">최다 연승 ${st.maxWin.n} (${fmtStreak(st.maxWin)})<br>최다 연패 ${st.maxLoss.n} (${fmtStreak(st.maxLoss)})<br>취소·미개최 ${st.cancelled}경기</p>

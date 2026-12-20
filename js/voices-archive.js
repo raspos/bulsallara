@@ -27,6 +27,14 @@
   const hasMedia = (v) => Boolean(v.kutv || v.video || v.threads);
   const titleText = (v) =>
     v.quote ? `“${v.quote}”` : v.headline || `${speakerLabel(v)}의 발언`;
+  const firstSpeech = (v) => v.firstStartSec ?? v.kutv?.start ?? Infinity;
+  const bySpeech = (a, b) => firstSpeech(a) - firstSpeech(b) || (a.speechSeq ?? Infinity) - (b.speechSeq ?? Infinity);
+  const summaryLabel = (v) => (v.lines || []).some((l) => l.src === "kutv_asr_audit" && l.text === v.headline)
+    ? "자동자막 요약" : "기사 요약";
+  function basisBadge(v) {
+    if (v.quote) return '<span class="v-badge basis-quote">직접 인용</span>';
+    return v.headline ? `<span class="v-badge basis-summary">${summaryLabel(v)}</span>` : "";
+  }
   const detailHref = (v) => `${ROOT}voices/${encodeURIComponent(v.id)}.html`;
   const canonicalUrl = (v) => `https://ku.databrew.co.kr/voices/${encodeURIComponent(v.id)}.html`;
 
@@ -43,13 +51,20 @@
     ytApi = new Promise((resolve, reject) => {
       if (window.YT && window.YT.Player) return resolve(window.YT);
       const prev = window.onYouTubeIframeAPIReady;
-      window.onYouTubeIframeAPIReady = () => { if (prev) try { prev(); } catch (_) {} resolve(window.YT); };
+      const timer = setTimeout(() => reject(new Error("yt timeout")), 12000);
+      window.onYouTubeIframeAPIReady = () => {
+        clearTimeout(timer);
+        if (prev) try { prev(); } catch (_) {}
+        resolve(window.YT);
+      };
       const s = document.createElement("script");
       s.src = "https://www.youtube.com/iframe_api";
       s.async = true;
-      s.onerror = () => { ytApi = null; reject(new Error("yt api")); };
+      s.onerror = () => { clearTimeout(timer); reject(new Error("yt api")); };
       document.head.appendChild(s);
-      setTimeout(() => reject(new Error("yt timeout")), 12000);
+    }).catch((err) => {
+      ytApi = null;
+      throw err;
     });
     return ytApi;
   }
@@ -61,15 +76,19 @@
     active.fig.classList.remove("on");
     active = null;
   }
+  document.addEventListener("site:stop-playback", resetActive);
   function fallbackHTML(id, s) {
     return `<div class="vk-fallback"><span>이 화면에서는 영상을 불러오지 못했다.</span><a href="${esc(ytWatch(id, s))}" target="_blank" rel="noopener">유튜브에서 해당 시점부터 보기 ↗</a></div>`;
   }
   async function playFigure(fig) {
-    if (active && active.fig === fig) return;
-    resetActive();
     const id = fig.dataset.yt;
     const s = +fig.dataset.start || 0;
     const e = +fig.dataset.end || 0;
+    const segment = { videoId: id, startSeconds: s, endSeconds: e || undefined };
+    if (active?.fig === fig && active.player && fig.querySelector("iframe")) {
+      try { active.player.loadVideoById(segment); return; } catch (_) {}
+    }
+    document.dispatchEvent(new Event("site:stop-playback"));
     active = { fig, cover: fig.innerHTML, player: null };
     fig.classList.add("on");
     const holder = document.createElement("div");
@@ -85,7 +104,7 @@
         videoId: id,
         playerVars: { autoplay: 1, rel: 0, playsinline: 1, start: s, end: e || undefined },
         events: {
-          onReady: (ev) => { try { ev.target.loadVideoById({ videoId: id, startSeconds: s, endSeconds: e || undefined }); } catch (_) {} },
+          onReady: (ev) => { if (active === mine) try { ev.target.loadVideoById(segment); } catch (_) {} },
           onError: () => { if (active === mine) fig.innerHTML = fallbackHTML(id, s); },
         },
       });
@@ -134,16 +153,14 @@
   }
   // 카드 본문: 소속 · 한 문장(검증된 직접 인용만 따옴표) · 분류
   function photoCard(v, opt = {}) {
-    const line = v.quote
-      ? `<p class="vk-line"><a href="${detailHref(v)}">“${esc(v.quote)}”</a></p>`
-      : `<p class="vk-line sum"><a href="${detailHref(v)}">${esc(v.headline || "")}</a></p>`;
+    const line = `<p class="vk-line${v.quote ? "" : " sum"}"><a href="${detailHref(v)}">${esc(titleText(v))}</a></p>`;
     return `<article class="vk-card" data-kind="${esc(v.kind)}" id="${esc(v.id)}">
       ${photoFigure(v, opt)}
       ${photoCredit(v)}
       <div class="vk-body">
         <div class="vk-who">${esc(speakerLabel(v))}</div>
         ${line}
-        <div class="vk-meta"><span class="v-badge ${esc(v.kind)}">${esc(kindLabel(v.kind))}</span>${v.quote ? "" : "<span>요약</span>"}${opt.short ? "" : `<button type="button" class="v-share-btn" data-vshare="${esc(v.id)}">공유</button>`}</div>
+        <div class="vk-meta"><span class="v-badge ${esc(v.kind)}">${esc(kindLabel(v.kind))}</span>${!v.quote && v.headline ? `<span>${summaryLabel(v)}</span>` : ""}${opt.short ? "" : `<button type="button" class="v-share-btn" data-vshare="${esc(v.id)}">공유</button>`}</div>
       </div>
     </article>`;
   }
@@ -233,7 +250,8 @@
     const rows = (v.lines || []).map((l) => {
       const isSum = l.type === "summary";
       const srcName = (SR[l.src] || {}).outlet || l.src;
-      return `<li><p><span class="v-line-tag ${isSum ? "summary" : ""}">${isSum ? "기사 요약" : "직접 인용"}</span>${isSum ? esc(l.text) : `“${esc(l.text)}”`}</p><span>${esc(srcName)}${l.at ? " · " + esc(l.at) : ""}</span></li>`;
+      const label = l.src === "kutv_asr_audit" ? "자동자막 요약" : "기사 요약";
+      return `<li><p><span class="v-line-tag ${isSum ? "summary" : ""}">${isSum ? label : "직접 인용"}</span>${isSum ? esc(l.text) : `“${esc(l.text)}”`}</p><span>${esc(srcName)}${l.at ? " · " + esc(l.at) : ""}</span></li>`;
     }).join("");
     return rows ? `<ul class="vlines">${rows}</ul>` : "";
   }
@@ -270,9 +288,6 @@
     const media = buildPlayer(v, { showCap: false });
     const title = titleText(v);
     const seq = v.order ? `발언 순서 ${v.order}` : (v.kutv ? hms(v.kutv.start) : "");
-    const basisTag = v.quote
-      ? `<span class="v-badge basis-quote">직접 인용</span>`
-      : `<span class="v-badge basis-summary">기사 요약</span>`;
     const matchTag = media.matched ? `<span class="v-badge matched">개별 썸네일</span>` : "";
 
     if (opt.short) {
@@ -301,7 +316,7 @@
       </div>
       ${media.html}
       <div class="v-doc-body">
-        <div class="v-doc-basis">${basisTag}${matchTag}</div>
+        <div class="v-doc-basis">${basisBadge(v)}${matchTag}</div>
         <h3 class="v-doc-quote"><a href="${detailHref(v)}">${esc(title)}</a></h3>
         <div class="v-doc-who">${esc(who)}${v.role ? `<span>${esc(v.role)}</span>` : ""}</div>
         <div class="v-doc-tc">${esc(media.tc)}</div>
@@ -321,9 +336,6 @@
     if (!v) return "";
     const who = speakerLabel(v);
     const media = buildPlayer(v, { showCap: false });
-    const basisBadge = v.quote
-      ? `<span class="v-badge basis-quote">직접 인용</span>`
-      : `<span class="v-badge basis-summary">기사 요약</span>`;
     const tabs = featured.map((fv, i) =>
       `<button type="button" role="tab" class="v-hero-tab" data-vhero="${i}" aria-selected="${i === activeIdx}">${esc(speakerLabel(fv))}<small>${esc(kindLabel(fv.kind))}</small></button>`
     ).join("");
@@ -334,7 +346,7 @@
         <div class="v-hero-body">
           <div class="v-hero-badges">
             <span class="v-badge ${esc(v.kind)}">${esc(kindLabel(v.kind))}${v.order ? ` · 순서 ${v.order}` : ""}</span>
-            ${basisBadge}
+            ${basisBadge(v)}
             ${media.matched ? `<span class="v-badge matched">발언자 썸네일 일치</span>` : ""}
           </div>
           <blockquote class="v-hero-quote">${esc(titleText(v))}</blockquote>
@@ -359,7 +371,7 @@
       const id = b.dataset.vshare;
       const url = `https://ku.databrew.co.kr/voices/${encodeURIComponent(id)}.html`;
       try {
-        if (navigator.share) {
+        if (navigator.share && b.classList.contains("v-share-btn")) {
           await navigator.share({ title: "102개의 목소리 — 압제를 불살라라", url });
         } else if (navigator.clipboard) {
           await navigator.clipboard.writeText(url);
@@ -367,7 +379,9 @@
         } else {
           prompt("공유 링크", url);
         }
-      } catch (_) {}
+      } catch (err) {
+        if (err.name !== "AbortError") prompt("공유 링크", url);
+      }
     });
   }
 
@@ -385,7 +399,7 @@
 
     // 「102개의 목소리」 사진 모자이크 (단일 스프라이트 이미지 · 시간순 · 사진 복제 없음)
     if ($("#vMosaic")) {
-      const seqd = floorAll.slice().sort((a, b) => (a.kutv ? a.kutv.start : 1e9) - (b.kutv ? b.kutv.start : 1e9));
+      const seqd = floorAll.slice().sort(bySpeech);
       const sp = V.mosaicSprite || {};
       const cols = sp.cols || 14, rows = sp.rows || 7;
       const tiles = seqd.map((v) => {
@@ -435,6 +449,7 @@
 
     // Featured hero switcher
     const featured = (V.featured || []).map((id) => all.find((x) => x.id === id)).filter(Boolean);
+    const featuredRank = new Map(featured.map((v, i) => [v.id, i]));
     let heroIdx = 0;
     const drawHero = () => {
       $("#vFeatured").innerHTML = heroHTML(featured, heroIdx);
@@ -443,8 +458,15 @@
     $("#vFeatured").onclick = (e) => {
       const t = e.target.closest("[data-vhero]");
       if (!t) return;
-      heroIdx = Number(t.dataset.vhero);
-      drawHero();
+      const index = Number(t.dataset.vhero);
+      if (index !== heroIdx) {
+        if (active && $("#vFeatured").contains(active.fig)) resetActive();
+        heroIdx = index;
+        drawHero();
+        $(`[data-vhero="${heroIdx}"]`).focus({ preventScroll: true });
+      }
+      const photo = $("#vFeatured .vk-photo[data-yt]");
+      if (photo) playFigure(photo);
     };
 
     // Controls state
@@ -481,12 +503,6 @@
     `;
 
     const norm = (s) => String(s || "").toLowerCase();
-    const chronoKey = (v) => {
-      if (v.kutv && typeof v.kutv.start === "number") return [0, v.kutv.start];
-      if (typeof v.floorSeq === "number") return [0, v.floorSeq];
-      if (typeof v.order === "number") return [1, v.order];
-      return [2, all.indexOf(v)];
-    };
 
     const drawList = () => {
       const match = (v) => {
@@ -494,7 +510,7 @@
         if (dept && v.dept !== dept) return false;
         if (onlyVideo && !hasMedia(v)) return false;
         if (q) {
-          const hay = [v.quote, v.headline, v.dept, v.year, v.who, v.role, (v.lines || []).map((l) => l.text).join(" ")].join(" ");
+          const hay = [v.quote, v.headline, speakerLabel(v), v.who, v.role, (v.lines || []).map((l) => l.text).join(" ")].join(" ");
           if (!norm(hay).includes(norm(q))) return false;
         }
         return true;
@@ -502,18 +518,17 @@
 
       const floorList = floorAll.filter(match);
       if (sortMode === "chrono") {
-        floorList.sort((a, b) => {
-          const ka = chronoKey(a);
-          const kb = chronoKey(b);
-          return ka[0] - kb[0] || ka[1] - kb[1];
-        });
+        floorList.sort(bySpeech);
+      } else {
+        floorList.sort((a, b) => (featuredRank.get(a.id) ?? featured.length) - (featuredRank.get(b.id) ?? featured.length));
       }
       const sepList = otherAll.filter(match);
+      if (active && !$("#vFeatured").contains(active.fig)) resetActive();
 
       $("#vList").innerHTML = `
         <div class="v-result-bar">
           <span>총회 단상 발언 <b>${floorList.length}건</b>${sortMode === "chrono" ? " · KUTV 생중계 시각순(미확인 클립은 후순위)" : ""}</span>
-          <span>${onlyVideo ? "영상 보유만 표시 중" : "전체 기록 표시 중"}</span>
+          <span>${onlyVideo ? "영상 보유만 표시 중" : q || dept || kind !== "all" ? "조건에 맞는 기록 표시 중" : "전체 기록 표시 중"}</span>
         </div>
         ${floorList.length ? `<div class="vk-grid">${floorList.map((v) => photoCard(v)).join("")}</div>` : `<p class="muted">조건에 맞는 총회 발언이 없다.</p>`}
       `;
@@ -549,18 +564,16 @@
     // Folded unverified backlog
     if ($("#vUnverified") && UV) {
       $("#vUnverified").innerHTML = `<details class="fold" style="margin-top:26px">
-        <summary>미확인 자료 및 중복 점검 목록 (남은 발언자 약 ${((UV.summary || {}).remainingSpeakersEstimate ?? "?")}명 · 음성 대조 대기)</summary>
+        <summary>미확인 자료 및 중복 점검 목록 (보도 인원과의 차이 ${fmt(V.total - floorAll.length)}명 · 음성 대조 대기)</summary>
         <div class="fold-body">
           <p><b>중복 점검 완료</b></p>
           <ul class="v-unver-list">${(UV.dedupAudit || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
           <p><b>개별 발언자 썸네일 미확보 → 텍스트 표지 적용 (${(UV.missingThumbnails || []).length}건)</b></p>
           <ul class="v-unver-list">${(UV.missingThumbnails || []).map((x) => `<li><b>${esc(x.label)}</b> — ${esc(x.status)}</li>`).join("")}</ul>
-          <p><b>학과·학번 및 음성 전문 대조 대기 (${(UV.pendingDeptAndTranscript || []).length}건)</b></p>
-          <ul class="v-unver-list">${(UV.pendingDeptAndTranscript || []).map((x) => `<li><a href="voices/${esc(x.id)}.html">${esc(x.headline)}</a> <span class="muted">(${esc(x.videoId)})</span></li>`).join("")}</ul>
-          <p><b>영상 위치 확인 중 (${(UV.pendingVideo || []).length}건)</b></p>
-          <ul class="v-unver-list">${(UV.pendingVideo || []).map((x) => `<li><b>${esc(x.dept)}</b> — ${esc(x.needs)}</li>`).join("")}</ul>
+          <p><b>학과·학번 대조 대기 (${(UV.pendingDeptYear || []).length}건)</b></p>
+          <ul class="v-unver-list">${(UV.pendingDeptYear || []).map((x) => `<li><a href="${detailHref(x)}">${esc([x.dept, x.year].filter(Boolean).join(" ") || "확인 중")}</a> <span class="muted">(${esc(x.startHMS)})</span></li>`).join("")}</ul>
           <p><b>SNS 추가 탐색 과제</b></p>
-          <ul class="v-unver-list">${(UV.pendingSocialSearch || []).map((x) => `<li><b>${esc(x.platform)}</b> — ${esc(x.status)}</li>`).join("")}</ul>
+          <ul class="v-unver-list">${(UV.pendingSocialSearch || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
         </div>
       </details>`;
     }
@@ -600,9 +613,6 @@
         <button type="button" data-vk-copy="${esc(ytWatch(v.kutv.id, v.kutv.start))}">원본 시점 링크 복사</button>
       </div>` : "";
     const attrib = v.kutv ? `<div class="vk-attrib">${esc(KUTV_CREDIT)}<br>원본 영상 | <a href="${esc(ytWatch(KUTV_ID, 0))}" target="_blank" rel="noopener">[KUTV LIVE] 2026 고려대학교 학생총회</a><br>${v.kthumb ? `사진 | KUTV 생중계 영상 갈무리 (${esc(v.kthumb.hms)} 시점)` : "사진 | 실제 발언 장면 이미지 미확보 — 텍스트 표지"}</div>` : "";
-    const basisBadge = v.quote
-      ? `<span class="v-badge basis-quote">직접 인용</span>`
-      : `<span class="v-badge basis-summary">기사 요약</span>`;
     const matchBadge = media.matched ? `<span class="v-badge matched">발언자 썸네일 일치</span>` : "";
     const tr = linesHTML(v);
     const rel = relatedHTML(v);
@@ -618,7 +628,7 @@
         <div>
           <div class="v-hero-badges">
             <span class="v-badge ${esc(v.kind)}">${esc(kLabel)}${v.order ? ` · 발언 순서 ${v.order}` : ""}</span>
-            ${basisBadge}
+            ${basisBadge(v)}
             ${matchBadge}
           </div>
           <h1 class="v-detail-title">${esc(titleText(v))}</h1>
@@ -627,7 +637,7 @@
             <button type="button" class="btn" data-vshare="${esc(v.id)}">공유 링크 복사</button>
             <a class="btn ghost" href="${ROOT}voices.html#${esc(v.id)}">목록에서 보기</a>
           </div>
-          ${tr ? `<details class="fold"><summary>발언 전문 · 기사 요약</summary><div class="fold-body">${tr}<p class="muted small">전체 발언은 왼쪽 영상에서 들을 수 있다.</p></div></details>` : ""}
+          ${tr ? `<details class="fold"><summary>발언 인용 · 요약</summary><div class="fold-body">${tr}${v.kutv ? '<p class="muted small">전체 발언은 영상에서 들을 수 있다.</p>' : ""}</div></details>` : ""}
           ${rel ? `<details class="fold"><summary>다른 매체·관련 영상 (${(v.related || []).length})</summary><div class="fold-body">${rel}</div></details>` : ""}
           <details class="fold"><summary>출처 및 검증 내역</summary><div class="fold-body">${verifyNoteHTML(v)}${sourceLinksHTML(v.sources || [])}</div></details>
           <p class="small muted" style="margin-top:16px">공유 주소: <a href="${esc(canonicalUrl(v))}" style="color:inherit">${esc(canonicalUrl(v))}</a></p>

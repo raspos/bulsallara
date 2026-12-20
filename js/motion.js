@@ -6,7 +6,7 @@
   if (!still) document.documentElement.classList.add("m");
 
   // 화면에 들어오면 한 번 나타난다
-  const io = new IntersectionObserver((es) => es.forEach((e) => {
+  const io = !still && new IntersectionObserver((es) => es.forEach((e) => {
     if (!e.isIntersecting) return;
     e.target.classList.add("in");
     io.unobserve(e.target);

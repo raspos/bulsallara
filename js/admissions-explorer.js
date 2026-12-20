@@ -212,6 +212,7 @@
     const S = AE.sources;
     const st = getStateFromUrl();
     const PER_PAGE = 25;
+    let searchTimer;
 
     function openDept(deptId, updateHash = true) {
       const dept = AE.departments.find((d) => d.id === deptId);
@@ -221,6 +222,7 @@
     }
 
     function render() {
+      clearTimeout(searchTimer);
       syncUrl(st);
       const campusObj = AE.campuses.find((c) => c.id === st.campus);
       const campusDepts = AE.departments.filter((d) => d.campus === st.campus);
@@ -405,6 +407,7 @@
 
       // Wire events
       root.querySelectorAll("[data-campus]").forEach((b) => (b.onclick = () => {
+        if (st.campus === b.dataset.campus) return;
         st.campus = b.dataset.campus;
         st.college = "all"; st.track = "all"; st.page = 1; st.compare = [];
         render();
@@ -414,11 +417,27 @@
       $("#adCollege").onchange = (e) => { st.college = e.target.value; st.page = 1; render(); };
       $("#adTrack").onchange = (e) => { st.track = e.target.value; st.page = 1; render(); };
       $("#adSort").onchange = (e) => { st.sort = e.target.value; st.page = 1; render(); };
-      let qt;
-      $("#adSearch").oninput = (e) => {
-        clearTimeout(qt);
-        qt = setTimeout(() => { st.q = e.target.value.trim(); st.page = 1; render(); $("#adSearch").focus(); }, 250);
+      const search = $("#adSearch");
+      const queueSearch = () => {
+        clearTimeout(searchTimer);
+        st.q = search.value.trim();
+        st.page = 1;
+        searchTimer = setTimeout(() => {
+          const focused = document.activeElement === search;
+          const { value, selectionStart, selectionEnd } = search;
+          render();
+          if (focused) {
+            const next = $("#adSearch");
+            next.value = value;
+            next.focus({ preventScroll: true });
+            next.setSelectionRange(selectionStart, selectionEnd);
+          }
+        }, 250);
       };
+      // 한글 조합 중에는 입력창을 교체하지 않는다.
+      search.oncompositionstart = () => clearTimeout(searchTimer);
+      search.oncompositionend = queueSearch;
+      search.oninput = (e) => { if (!e.isComposing) queueSearch(); };
       $("#adPrev").onclick = () => { if (st.page > 1) { st.page--; render(); root.scrollIntoView({ behavior: "smooth", block: "start" }); } };
       $("#adNext").onclick = () => { if (st.page < totalPages) { st.page++; render(); root.scrollIntoView({ behavior: "smooth", block: "start" }); } };
 

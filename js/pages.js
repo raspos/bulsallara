@@ -19,7 +19,7 @@
 
   /* ---------- 메인 ---------- */
   async function home() {
-    await load(["sources", "assembly", "voices102", "scenes", "news", "history", "rankings", "admissions", "admissions_explorer", "koyonjeon"]);
+    await load(["sources", "assembly", "voices102", "scenes", "news", "rankings", "koyonjeon"]);
     $("#homeNums").innerHTML = numsHTML(false) + `<a class="more" href="assembly.html">그날의 숫자와 시간 전체 보기</a>`;
     if (window.FRONTPAGES && $("#homeFrontpages")) await window.FRONTPAGES.render("#homeFrontpages");
     const homeCard = window.VOICES_ARCHIVE ? (v) => window.VOICES_ARCHIVE.voiceCard(v, { short: true }) : (v) => voiceCard(v, { short: true });
@@ -27,17 +27,19 @@
     $("#homeScenes").innerHTML = `<div class="scenes">${pick(D.scenes.scenes, ["s-cold", "s-count", "s-pass"]).map(sceneHTML).join("")}</div><a class="more" href="assembly.html#scenes">장면 더 보기</a>`;
     $("#homeNews").innerHTML = newsRows(D.news.items.slice(0, 5)) + `<a class="more" href="today.html">고려대 TODAY</a>`;
     const r = D.rankings.headline;
-    const AE = D.admissions_explorer;
-    const seoulDeptN = AE.departments.filter((d) => d.campus === "seoul").length;
-    const sejongDeptN = AE.departments.filter((d) => d.campus === "sejong").length;
     const kjStats = window.KOYONJEON_DB ? window.KOYONJEON_DB.computeStats(D.koyonjeon.regular) : null;
     const kjLine = kjStats ? `정기전(1965–2026) 원자료 기준 ${kjStats.overall.ku}승 ${kjStats.overall.draw}무 ${kjStats.overall.yu}패` : "1965–2026 연도별·종목별 기록";
     if ($("#homeHub")) {
       $("#homeHub").innerHTML = `<div class="cats">
-        <a class="cat" href="admission.html"><span class="k">우리 아이 고대 보내기</span><div class="t">최근 5개년 서울·세종 입시 데이터</div><p>서울 ${seoulDeptN}개 · 세종 ${sejongDeptN}개 모집단위, ${fmt(AE.records.length)}건 기록, 2028 시행계획 변경사항.</p></a>
+        <a class="cat" href="admission.html"><span class="k">우리 아이 고대 보내기</span><div class="t">최근 5개년 서울·세종 입시 데이터</div><p id="homeAdmission">2028 시행계획 변경사항.</p></a>
         <a class="cat" href="koyonjeon.html"><span class="k">고연전</span><div class="t">${esc(kjLine)}</div><p>야구·농구·아이스하키·럭비·축구 연도×종목 승패 히트맵과 SPORTS KU 영상.</p></a>
         <a class="cat" href="voices.html"><span class="k">102개의 목소리</span><div class="t">그날 밤 단상에 선 학생들의 기록</div><p>실제 총회 발언과 인터뷰를 구분해 집계하고 원 영상으로 연결.</p></a>
       </div>`;
+      // 입시 통계가 늦어져도 나머지 홈 섹션과 게시판은 바로 표시한다.
+      load(["admissions_explorer"]).then(({ admissions_explorer: ae }) => {
+        const count = (campus) => ae.departments.filter((d) => d.campus === campus).length;
+        $("#homeAdmission").textContent = `서울 ${count("seoul")}개 · 세종 ${count("sejong")}개 모집단위, ${fmt(ae.records.length)}건 기록, 2028 시행계획 변경사항.`;
+      }).catch((err) => console.warn("입시 통계", err));
     }
     $("#homeCats").innerHTML = `<div class="cats">
       <a class="cat" href="history.html"><span class="k">고대의 역사</span><div class="t">1960년 4월 18일, 3천여 명이 거리로</div><p>보성전문에서 2026년 학생총회까지. 학생들이 함께 결정한 순간들.</p></a>
@@ -250,6 +252,14 @@
     if (window.KOYONJEON_DB) await window.KOYONJEON_DB.init();
   }
 
+  // 표와 차트가 채워진 뒤에야 바로가기의 실제 위치가 정해진다.
+  document.addEventListener("site:ready", () => {
+    if (!["#roadmap", "#scenes", "#frontpages"].includes(location.hash)) return;
+    const section = $(location.hash);
+    if (!section) return;
+    section.style.scrollMarginTop = $(".mast").offsetHeight + "px";
+    section.scrollIntoView();
+  }, { once: true });
   const R = { home, assembly, voices, "voice-detail": voiceDetail, history: historyPage, today, admission, koyonjeon, support, about };
   (R[page] || (async () => {}))().catch((e) => { console.error(e); const m = document.querySelector("main"); m && m.insertAdjacentHTML("afterbegin", `<p class="notice wrap">데이터를 불러오지 못했다. 웹 서버로 열어야 한다.</p>`); }).finally(() => document.dispatchEvent(new Event("site:ready")));
 })();

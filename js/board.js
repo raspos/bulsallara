@@ -6,6 +6,7 @@
   const $ = (s, r = document) => r.querySelector(s);
   let A; // window.SITE
   const st = { cat: "", sort: "latest", year: "", q: "", cursor: null, items: [] };
+  let listRequest = 0, postRequest = 0;
 
   const dt = (s) => { const d = new Date(s); return isNaN(d) ? "" : d.toLocaleString("ko-KR", { year: "2-digit", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }); };
   const who = (p) => `${A.esc(p.nick)}${p.year ? " · " + A.esc(p.year) + "학번" : ""}${p.dept ? " · " + A.esc(p.dept) : ""}`;
@@ -60,15 +61,19 @@
   }
 
   async function load(reset) {
-    if (reset) { st.cursor = null; st.items = []; }
+    const request = ++listRequest;
+    if (reset) { st.cursor = null; st.items = []; $("#bMore").innerHTML = ""; }
     const qs = new URLSearchParams({ sort: st.sort }); if (st.cat) qs.set("cat", st.cat); if (st.year) qs.set("year", st.year); if (st.q) qs.set("q", st.q); if (st.cursor) qs.set("cursor", st.cursor);
     try {
       const r = await api("/api/posts?" + qs);
+      if (request !== listRequest) return;
       st.items = st.items.concat(r.posts); st.cursor = r.next;
       $("#bList").innerHTML = st.items.length ? st.items.map((p) => `<li class="post" data-id="${p.id}"><div class="pt">${A.esc(p.title)}</div><div class="pm">${A.esc(p.cat)} · ${who(p)} · ${dt(p.created_at)} · 공감 ${p.likes} · 댓글 ${p.comments}</div><div class="muted" style="font-size:14px">${A.esc(p.excerpt)}</div></li>`).join("") : `<p class="muted">조건에 맞는 글이 없다.</p>`;
       $("#bMore").innerHTML = st.cursor ? `<button class="btn ghost" id="bMoreBtn">더 보기</button>` : "";
       if (st.cursor) $("#bMoreBtn").onclick = () => load(false);
-    } catch (e) { $("#bList").innerHTML = `<p class="muted">게시판을 불러오지 못했다. (${A.esc(e.message)})</p>`; }
+    } catch (e) {
+      if (request === listRequest) $("#bList").innerHTML = `<p class="muted">게시판을 불러오지 못했다. (${A.esc(e.message)})</p>`;
+    }
   }
   document.addEventListener("click", (e) => { const p = e.target.closest("#bList .post"); if (p) location.hash = "#/post/" + p.dataset.id; });
 
@@ -89,18 +94,33 @@
     $("#pf").onsubmit = async (e) => {
       e.preventDefault();
       const d = Object.fromEntries(new FormData(e.target));
+      const request = postRequest;
       try {
-        if (edit) { await api("/api/posts/" + edit.id, { method: "PUT", body: d }); A.toast("고쳤다"); f.innerHTML = ""; openPost(edit.id); }
-        else { const r = await api("/api/posts", { method: "POST", body: d }); A.toast("올렸다"); f.innerHTML = ""; load(true); highlights(); location.hash = "#/post/" + r.id; }
+        const result = edit
+          ? await api("/api/posts/" + edit.id, { method: "PUT", body: d })
+          : await api("/api/posts", { method: "POST", body: d });
+        A.toast(edit ? "고쳤다" : "올렸다");
+        load(true); highlights();
+        if ($("#pf") !== e.target) return;
+        f.innerHTML = "";
+        if (request !== postRequest || location.hash.startsWith("#/post/")) return;
+        if (edit) openPost(edit.id);
+        else location.hash = "#/post/" + result.id;
       } catch (err) { A.toast(err.message); }
     };
     f.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
   async function openPost(id) {
+    const request = ++postRequest;
+    const hash = "#/post/" + id;
+    const current = () => request === postRequest && location.hash === hash;
     if (!API) { A.openDetail("게시글", `<p>게시판 서버 연결 전이다.</p>`); return; }
+    // 수정 후 다시 열 때는 같은 방문 기록에 상세 주소를 복원한다.
+    if (location.hash !== hash) history.replaceState(history.state, "", hash);
     try {
       const p = await api("/api/posts/" + encodeURIComponent(id));
+      if (!current()) return;
       A.openDetail("안암광장 · " + p.cat, `
         <h2 id="detailTitle">${A.esc(p.title)}</h2>
         <p class="pm src">${who(p)} · ${dt(p.created_at)}${p.updated_at ? " (수정됨)" : ""}</p>
@@ -112,18 +132,18 @@
         <form class="pform" id="cf"><div class="row"><input name="nick" required maxlength="20" placeholder="닉네임"><input name="password" type="password" required minlength="4" placeholder="삭제용 비밀번호"></div>
           <textarea name="body" required maxlength="1000" placeholder="댓글" style="min-height:80px"></textarea><input name="website" tabindex="-1" style="position:absolute;left:-9999px" aria-hidden="true"><div><button class="btn">댓글 달기</button></div></form>
         <div class="support-mini"><span>모교와 후배를 응원합니다</span><a href="https://www.kuaa.or.kr/member/service/payment1.do" target="_blank" rel="noopener">교우회비 ↗</a><a href="https://give.korea.ac.kr/sites/give/index.do" target="_blank" rel="noopener">발전기금 ↗</a></div>`);
-      $("#dLike").onclick = async () => { try { const r = await api(`/api/posts/${p.id}/like`, { method: "POST" }); $("#dLike").textContent = "공감 " + r.likes; } catch (e) { A.toast(e.message); } };
+      $("#dLike").onclick = async () => { try { const r = await api(`/api/posts/${p.id}/like`, { method: "POST" }); if (current()) $("#dLike").textContent = "공감 " + r.likes; } catch (e) { A.toast(e.message); } };
       $("#dEdit").onclick = () => { A.closeDetail(); form(p); };
-      $("#dDel").onclick = async () => { const pw = prompt("글 비밀번호"); if (!pw) return; try { await api("/api/posts/" + p.id, { method: "DELETE", body: { password: pw } }); A.toast("지웠다"); A.closeDetail(); load(true); highlights(); } catch (e) { A.toast(e.message); } };
+      $("#dDel").onclick = async () => { const pw = prompt("글 비밀번호"); if (!pw) return; try { await api("/api/posts/" + p.id, { method: "DELETE", body: { password: pw } }); A.toast("지웠다"); if (current()) A.closeDetail(); load(true); highlights(); } catch (e) { A.toast(e.message); } };
       const report = async (type, rid) => { const reason = prompt("신고 사유 (개인정보 노출, 사칭, 욕설·혐오, 도배 등)"); if (!reason) return; try { await api("/api/report", { method: "POST", body: { type, id: rid, reason } }); A.toast("신고를 접수했다"); } catch (e) { A.toast(e.message); } };
       $("#dReport").onclick = () => report("post", p.id);
       $("#detailBody").onclick = async (e) => {
         const d = e.target.closest("[data-cdel]"), r = e.target.closest("[data-crep]");
-        if (d) { const pw = prompt("댓글 비밀번호"); if (!pw) return; try { await api("/api/comments/" + d.dataset.cdel, { method: "DELETE", body: { password: pw } }); openPost(p.id); } catch (er) { A.toast(er.message); } }
+        if (d) { const pw = prompt("댓글 비밀번호"); if (!pw) return; try { await api("/api/comments/" + d.dataset.cdel, { method: "DELETE", body: { password: pw } }); if (current()) openPost(p.id); } catch (er) { A.toast(er.message); } }
         if (r) report("comment", r.dataset.crep);
       };
-      $("#cf").onsubmit = async (e) => { e.preventDefault(); try { await api(`/api/posts/${p.id}/comments`, { method: "POST", body: Object.fromEntries(new FormData(e.target)) }); openPost(p.id); } catch (er) { A.toast(er.message); } };
-    } catch (e) { A.openDetail("게시글", `<p>${A.esc(e.message)}</p>`); }
+      $("#cf").onsubmit = async (e) => { e.preventDefault(); try { await api(`/api/posts/${p.id}/comments`, { method: "POST", body: Object.fromEntries(new FormData(e.target)) }); if (current()) openPost(p.id); } catch (er) { A.toast(er.message); } };
+    } catch (e) { if (current()) A.openDetail("게시글", `<p>${A.esc(e.message)}</p>`); }
   }
 
   async function homeMini() {
@@ -141,7 +161,10 @@
     if (!$("#boardApp")) return;
     if (!API) { offline(); return; }
     shell(); highlights(); load(true);
-    const go = () => { if (location.hash.startsWith("#/post/")) openPost(location.hash.slice(7)); };
+    const go = () => {
+      if (location.hash.startsWith("#/post/")) openPost(location.hash.slice(7));
+      else { ++postRequest; A.closeDetail(); }
+    };
     addEventListener("hashchange", go); go();
   });
 })();

@@ -46,16 +46,51 @@
       </div></footer>
       <div class="detail" id="detail" role="dialog" aria-modal="true"><div class="bar"><span id="detailKind"></span><div><button id="detailShare">링크 복사</button> <button id="detailClose">닫기</button></div></div><div class="body" id="detailBody"></div></div>
       <div class="toast" id="toast" role="status"></div>`);
-    const dr = $("#drawer"), set = (o) => { dr.classList.toggle("open", o); $("#menuBtn").setAttribute("aria-expanded", o); document.body.style.overflow = o ? "hidden" : ""; };
-    $("#menuBtn").onclick = () => set(true); $("#menuClose").onclick = () => set(false);
+    const dr = $("#drawer"), menu = $("#menuBtn");
+    function setMenu(open) {
+      dr.classList.toggle("open", open);
+      menu.setAttribute("aria-expanded", open);
+      document.body.style.overflow = open || $("#detail").classList.contains("open") ? "hidden" : "";
+      (open ? $("#menuClose") : menu).focus({ preventScroll: true });
+    }
+    menu.onclick = () => setMenu(true);
+    $("#menuClose").onclick = () => setMenu(false);
+    window.matchMedia("(min-width:1080px)").addEventListener?.("change", (e) => {
+      if (e.matches && dr.classList.contains("open")) setMenu(false);
+    });
     $("#detailClose").onclick = closeDetail;
     $("#detailShare").onclick = () => { const u = location.href; (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => toast("링크를 복사했다"), () => prompt("링크", u)); };
-    document.addEventListener("keydown", (e) => { if (e.key === "Escape") { set(false); closeDetail(); } });
+    document.addEventListener("keydown", (e) => {
+      if (e.key !== "Escape") return;
+      if (dr.classList.contains("open")) setMenu(false);
+      else closeDetail();
+    });
   }
 
   function toast(m) { const t = $("#toast"); t.textContent = m; t.style.display = "block"; clearTimeout(toast.t); toast.t = setTimeout(() => (t.style.display = "none"), 2200); }
-  function openDetail(kind, html) { $("#detailKind").textContent = kind; $("#detailBody").innerHTML = html; $("#detail").classList.add("open"); document.body.style.overflow = "hidden"; }
-  function closeDetail() { if (!$("#detail").classList.contains("open")) return; $("#detail").classList.remove("open"); document.body.style.overflow = ""; if (location.hash.startsWith("#/")) history.replaceState(null, "", location.pathname + location.search); }
+  let returnFocus;
+  function openDetail(kind, html) {
+    const detail = $("#detail");
+    if (!detail.classList.contains("open")) returnFocus = document.activeElement;
+    $("#detailKind").textContent = kind;
+    $("#detailBody").innerHTML = html;
+    detail.classList.add("open");
+    detail.scrollTop = 0;
+    document.body.style.overflow = "hidden";
+    $("#detailClose").focus({ preventScroll: true });
+  }
+  function closeDetail() {
+    const detail = $("#detail");
+    if (!detail.classList.contains("open")) return;
+    detail.classList.remove("open");
+    $("#detailBody").replaceChildren();
+    document.body.style.overflow = $("#drawer").classList.contains("open") ? "hidden" : "";
+    if (/^#(?:\/(?:post|paper)|dept|year|match)\//.test(location.hash)) {
+      history.replaceState(history.state, "", location.pathname + location.search);
+    }
+    returnFocus?.focus({ preventScroll: true });
+    returnFocus = null;
+  }
 
   async function load(names) {
     await Promise.all(names.filter((n) => !D[n]).map((n) => fetch(`${ROOT}data/${n}.json`).then((r) => { if (!r.ok) throw new Error(n); return r.json(); }).then((j) => (D[n] = j))));
@@ -88,12 +123,18 @@
     return `<div class="frame"><a class="lite plain" href="${esc(t.url)}" target="_blank" rel="noopener" aria-label="스레드에서 영상 보기(새 창)"><span class="cover">Threads · ${esc(t.handle)}<br><b>${esc(t.coverText || "")}</b><br><small>스레드에서 보기 ↗</small></span></a></div>`;
   }
   // 한 번에 하나만 재생: 새 영상을 열면 다른 플레이어는 표지로 되돌린다
-  function stopOthers(keep) {
-    document.querySelectorAll(".frame.on").forEach((f) => { if (f !== keep && f._cover) { f.innerHTML = f._cover; f.classList.remove("on"); } });
-  }
+  document.addEventListener("site:stop-playback", () => {
+    document.querySelectorAll(".frame.on").forEach((f) => {
+      if (f._cover) f.innerHTML = f._cover;
+      f.classList.remove("on");
+    });
+  });
   document.addEventListener("click", (e) => {
     const b = e.target.closest(".frame button.lite"); if (!b) return;
-    const f = b.parentElement; f._cover = f.innerHTML; stopOthers(f); f.classList.add("on");
+    const f = b.parentElement;
+    document.dispatchEvent(new Event("site:stop-playback"));
+    f._cover = f.innerHTML;
+    f.classList.add("on");
     const s = +f.dataset.start;
     f.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(f.dataset.yt)}?autoplay=1&rel=0&playsinline=1${s ? "&start=" + s : ""}${f.dataset.end ? "&end=" + f.dataset.end : ""}" title="영상" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
   });
